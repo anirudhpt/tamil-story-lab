@@ -150,6 +150,27 @@ def split_points(x, rate, max_s=20.0, min_s=6.0):
     return [(a * hop, b * hop) for a, b in zip(cuts[:-1], cuts[1:]) if b > a]
 
 
+def asr_transcribe(model, x, rate):
+    """x: mono float32 at 16 kHz. Returns {"ctc", "rnnt", "chunks"} for Tamil."""
+    import torch
+    res = {"chunks": []}
+    cuts = split_points(x, rate)
+    for mode in ("ctc", "rnnt"):
+        texts = []
+        for k, (a, b) in enumerate(cuts):
+            seg = torch.from_numpy(x[a:b]).unsqueeze(0)
+            with torch.no_grad():
+                t = model(seg, "ta", mode)
+            t = str(t[0] if isinstance(t, (list, tuple)) else t)
+            texts.append(t)
+            if mode == "ctc":
+                res["chunks"].append({"start": round(a / rate, 2), "end": round(b / rate, 2), "ctc": t})
+            else:
+                res["chunks"][k]["rnnt"] = t
+        res[mode] = " ".join(texts)
+    return res
+
+
 def asr_worker(inp, out):
     import numpy as np
     import soundfile as sf
@@ -162,20 +183,7 @@ def asr_worker(inp, out):
         json.dump({"ok": True}, open(out, "w"))
         return
     x, rate = sf.read(job["wav"], dtype="float32")
-    res = {"chunks": []}
-    for mode in ("ctc", "rnnt"):
-        texts = []
-        for a, b in split_points(x, rate):
-            seg = torch.from_numpy(x[a:b]).unsqueeze(0)
-            with torch.no_grad():
-                t = model(seg, "ta", mode)
-            t = t[0] if isinstance(t, (list, tuple)) else t
-            texts.append(str(t))
-            if mode == "ctc":
-                res["chunks"].append({"start": round(a / rate, 2), "end": round(b / rate, 2), "ctc": str(t)})
-            else:
-                res["chunks"][len(texts) - 1]["rnnt"] = str(t)
-        res[mode] = " ".join(texts)
+    res = asr_transcribe(model, x, rate)
     json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False)
 
 
