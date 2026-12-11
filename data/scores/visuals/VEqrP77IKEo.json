@@ -1,0 +1,149 @@
+{
+ "id": "VEqrP77IKEo",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/VEqrP77IKEo.mp4",
+ "fps": 30.0,
+ "duration_s": 46.7,
+ "n_shots": 28,
+ "cuts_per_10s": 5.78,
+ "shot_median_s": 1.05,
+ "shot_mean_s": 1.67,
+ "shot_max_s": 8.47,
+ "shot_cv": 1.04,
+ "first_cut_s": 3.33,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 4.67,
+ "share_shots_over_5s": 0.04,
+ "motion_total": 1.16,
+ "motion_camera": 0.32,
+ "motion_subject": 1.08,
+ "subject_share": 0.94,
+ "static_share": 0.39,
+ "zoom_share": 0.05,
+ "pan_share": 0.03,
+ "kenburns_share": 0.02,
+ "bright_mean": 13.001,
+ "contrast_mean": 17.946,
+ "sat_mean": 0.533,
+ "warm_mean": 1.419,
+ "bright_jump": 4.797,
+ "contrast_jump": 2.092,
+ "sat_jump": 0.073,
+ "warm_jump": 0.865,
+ "palette_jump": 0.226,
+ "palette_spread": 0.345,
+ "letterbox_share": 0.06,
+ "shots": [
+  [
+   0.0,
+   3.33
+  ],
+  [
+   3.33,
+   5.4
+  ],
+  [
+   5.4,
+   8.67
+  ],
+  [
+   8.67,
+   10.27
+  ],
+  [
+   10.27,
+   11.03
+  ],
+  [
+   11.03,
+   11.5
+  ],
+  [
+   11.5,
+   12.03
+  ],
+  [
+   12.03,
+   20.5
+  ],
+  [
+   20.5,
+   20.93
+  ],
+  [
+   20.93,
+   21.2
+  ],
+  [
+   21.2,
+   21.53
+  ],
+  [
+   21.53,
+   22.53
+  ],
+  [
+   22.53,
+   23.13
+  ],
+  [
+   23.13,
+   23.6
+  ],
+  [
+   23.6,
+   24.27
+  ],
+  [
+   24.27,
+   25.13
+  ],
+  [
+   25.13,
+   26.87
+  ],
+  [
+   26.87,
+   30.53
+  ],
+  [
+   30.53,
+   34.97
+  ],
+  [
+   34.97,
+   36.27
+  ],
+  [
+   36.27,
+   38.53
+  ],
+  [
+   38.53,
+   39.63
+  ],
+  [
+   39.63,
+   40.03
+  ],
+  [
+   40.03,
+   41.8
+  ],
+  [
+   41.8,
+   42.93
+  ],
+  [
+   42.93,
+   43.23
+  ],
+  [
+   43.23,
+   46.13
+  ],
+  [
+   46.13,
+   46.7
+  ]
+ ]
+}

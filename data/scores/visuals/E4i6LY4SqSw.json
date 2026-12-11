@@ -1,0 +1,65 @@
+{
+ "id": "E4i6LY4SqSw",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/E4i6LY4SqSw.mp4",
+ "fps": 30.0,
+ "duration_s": 42.17,
+ "n_shots": 7,
+ "cuts_per_10s": 1.42,
+ "shot_median_s": 6.04,
+ "shot_mean_s": 6.02,
+ "shot_max_s": 12.23,
+ "shot_cv": 0.5,
+ "first_cut_s": 12.23,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 0.67,
+ "share_shots_over_5s": 0.57,
+ "motion_total": 1.27,
+ "motion_camera": 0.25,
+ "motion_subject": 1.29,
+ "subject_share": 1.01,
+ "static_share": 0.17,
+ "zoom_share": 0.0,
+ "pan_share": 0.0,
+ "kenburns_share": 0.0,
+ "bright_mean": 43.384,
+ "contrast_mean": 19.71,
+ "sat_mean": 0.539,
+ "warm_mean": 20.436,
+ "bright_jump": 10.446,
+ "contrast_jump": 4.578,
+ "sat_jump": 0.095,
+ "warm_jump": 4.718,
+ "palette_jump": 0.511,
+ "palette_spread": 0.409,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   12.23
+  ],
+  [
+   12.23,
+   18.27
+  ],
+  [
+   18.27,
+   24.97
+  ],
+  [
+   24.97,
+   29.23
+  ],
+  [
+   29.23,
+   31.43
+  ],
+  [
+   31.43,
+   38.63
+  ],
+  [
+   38.63,
+   42.17
+  ]
+ ]
+}

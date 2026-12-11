@@ -1,0 +1,121 @@
+{
+ "id": "XU-Y5NBvfvM",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/XU-Y5NBvfvM.mp4",
+ "fps": 24.0,
+ "duration_s": 65.71,
+ "n_shots": 21,
+ "cuts_per_10s": 3.04,
+ "shot_median_s": 2.74,
+ "shot_mean_s": 3.13,
+ "shot_max_s": 8.54,
+ "shot_cv": 0.73,
+ "first_cut_s": 2.12,
+ "cuts_first_3s": 1,
+ "cuts_per_10s_first_15s": 3.33,
+ "share_shots_over_5s": 0.19,
+ "motion_total": 4.53,
+ "motion_camera": 3.76,
+ "motion_subject": 2.49,
+ "subject_share": 0.55,
+ "static_share": 0.02,
+ "zoom_share": 0.53,
+ "pan_share": 0.56,
+ "kenburns_share": 0.1,
+ "bright_mean": 50.505,
+ "contrast_mean": 20.419,
+ "sat_mean": 0.466,
+ "warm_mean": 6.647,
+ "bright_jump": 11.484,
+ "contrast_jump": 3.2,
+ "sat_jump": 0.148,
+ "warm_jump": 18.341,
+ "palette_jump": 0.59,
+ "palette_spread": 0.464,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   2.12
+  ],
+  [
+   2.12,
+   4.38
+  ],
+  [
+   4.38,
+   5.58
+  ],
+  [
+   5.58,
+   8.42
+  ],
+  [
+   8.42,
+   12.08
+  ],
+  [
+   12.08,
+   20.62
+  ],
+  [
+   20.62,
+   25.38
+  ],
+  [
+   25.38,
+   28.12
+  ],
+  [
+   28.12,
+   30.62
+  ],
+  [
+   30.62,
+   30.96
+  ],
+  [
+   30.96,
+   38.75
+  ],
+  [
+   38.75,
+   41.96
+  ],
+  [
+   41.96,
+   42.92
+  ],
+  [
+   42.92,
+   43.21
+  ],
+  [
+   43.21,
+   46.62
+  ],
+  [
+   46.62,
+   47.79
+  ],
+  [
+   47.79,
+   51.0
+  ],
+  [
+   51.0,
+   57.58
+  ],
+  [
+   57.58,
+   58.58
+  ],
+  [
+   58.58,
+   64.04
+  ],
+  [
+   64.04,
+   65.71
+  ]
+ ]
+}

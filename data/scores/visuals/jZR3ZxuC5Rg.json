@@ -1,0 +1,125 @@
+{
+ "id": "jZR3ZxuC5Rg",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/jZR3ZxuC5Rg.mp4",
+ "fps": 29.97,
+ "duration_s": 56.92,
+ "n_shots": 22,
+ "cuts_per_10s": 3.69,
+ "shot_median_s": 1.74,
+ "shot_mean_s": 2.59,
+ "shot_max_s": 13.94,
+ "shot_cv": 1.09,
+ "first_cut_s": 4.7,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 4.0,
+ "share_shots_over_5s": 0.09,
+ "motion_total": 4.92,
+ "motion_camera": 2.68,
+ "motion_subject": 3.69,
+ "subject_share": 0.75,
+ "static_share": 0.19,
+ "zoom_share": 0.27,
+ "pan_share": 0.17,
+ "kenburns_share": 0.05,
+ "bright_mean": 29.115,
+ "contrast_mean": 21.823,
+ "sat_mean": 0.374,
+ "warm_mean": -4.694,
+ "bright_jump": 10.592,
+ "contrast_jump": 11.397,
+ "sat_jump": 0.167,
+ "warm_jump": 15.964,
+ "palette_jump": 0.662,
+ "palette_spread": 0.517,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   4.7
+  ],
+  [
+   4.7,
+   6.51
+  ],
+  [
+   6.51,
+   7.57
+  ],
+  [
+   7.57,
+   9.04
+  ],
+  [
+   9.04,
+   11.54
+  ],
+  [
+   11.54,
+   14.38
+  ],
+  [
+   14.38,
+   15.45
+  ],
+  [
+   15.45,
+   17.12
+  ],
+  [
+   17.12,
+   17.45
+  ],
+  [
+   17.45,
+   20.72
+  ],
+  [
+   20.72,
+   22.79
+  ],
+  [
+   22.79,
+   26.53
+  ],
+  [
+   26.53,
+   32.13
+  ],
+  [
+   32.13,
+   33.5
+  ],
+  [
+   33.5,
+   33.77
+  ],
+  [
+   33.77,
+   36.54
+  ],
+  [
+   36.54,
+   39.37
+  ],
+  [
+   39.37,
+   40.71
+  ],
+  [
+   40.71,
+   41.67
+  ],
+  [
+   41.67,
+   41.98
+  ],
+  [
+   41.98,
+   42.98
+  ],
+  [
+   42.98,
+   56.92
+  ]
+ ]
+}

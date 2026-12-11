@@ -1,0 +1,93 @@
+{
+ "id": "KrW5x180xAA",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/KrW5x180xAA.mp4",
+ "fps": 30.0,
+ "duration_s": 36.93,
+ "n_shots": 14,
+ "cuts_per_10s": 3.52,
+ "shot_median_s": 1.95,
+ "shot_mean_s": 2.64,
+ "shot_max_s": 7.14,
+ "shot_cv": 0.69,
+ "first_cut_s": 1.43,
+ "cuts_first_3s": 1,
+ "cuts_per_10s_first_15s": 2.67,
+ "share_shots_over_5s": 0.14,
+ "motion_total": 6.74,
+ "motion_camera": 1.37,
+ "motion_subject": 6.36,
+ "subject_share": 0.94,
+ "static_share": 0.0,
+ "zoom_share": 0.19,
+ "pan_share": 0.16,
+ "kenburns_share": 0.0,
+ "bright_mean": 18.965,
+ "contrast_mean": 15.332,
+ "sat_mean": 0.402,
+ "warm_mean": -4.654,
+ "bright_jump": 4.164,
+ "contrast_jump": 2.565,
+ "sat_jump": 0.105,
+ "warm_jump": 2.15,
+ "palette_jump": 0.354,
+ "palette_spread": 0.272,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   1.43
+  ],
+  [
+   1.43,
+   8.57
+  ],
+  [
+   8.57,
+   10.0
+  ],
+  [
+   10.0,
+   13.57
+  ],
+  [
+   13.57,
+   15.33
+  ],
+  [
+   15.33,
+   17.47
+  ],
+  [
+   17.47,
+   18.43
+  ],
+  [
+   18.43,
+   20.67
+  ],
+  [
+   20.67,
+   23.4
+  ],
+  [
+   23.4,
+   24.8
+  ],
+  [
+   24.8,
+   26.5
+  ],
+  [
+   26.5,
+   27.47
+  ],
+  [
+   27.47,
+   30.7
+  ],
+  [
+   30.7,
+   36.93
+  ]
+ ]
+}

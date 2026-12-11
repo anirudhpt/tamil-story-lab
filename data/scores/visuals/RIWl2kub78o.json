@@ -1,0 +1,113 @@
+{
+ "id": "RIWl2kub78o",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/RIWl2kub78o.mp4",
+ "fps": 25.0,
+ "duration_s": 46.96,
+ "n_shots": 19,
+ "cuts_per_10s": 3.83,
+ "shot_median_s": 2.08,
+ "shot_mean_s": 2.47,
+ "shot_max_s": 9.64,
+ "shot_cv": 0.78,
+ "first_cut_s": 3.76,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 4.0,
+ "share_shots_over_5s": 0.05,
+ "motion_total": 4.07,
+ "motion_camera": 2.46,
+ "motion_subject": 3.53,
+ "subject_share": 0.87,
+ "static_share": 0.04,
+ "zoom_share": 0.31,
+ "pan_share": 0.32,
+ "kenburns_share": 0.02,
+ "bright_mean": 14.44,
+ "contrast_mean": 16.691,
+ "sat_mean": 0.472,
+ "warm_mean": -4.824,
+ "bright_jump": 3.923,
+ "contrast_jump": 3.162,
+ "sat_jump": 0.177,
+ "warm_jump": 6.044,
+ "palette_jump": 0.752,
+ "palette_spread": 0.52,
+ "letterbox_share": 0.14,
+ "shots": [
+  [
+   0.0,
+   3.76
+  ],
+  [
+   3.76,
+   5.84
+  ],
+  [
+   5.84,
+   7.2
+  ],
+  [
+   7.2,
+   9.68
+  ],
+  [
+   9.68,
+   12.16
+  ],
+  [
+   12.16,
+   13.6
+  ],
+  [
+   13.6,
+   15.96
+  ],
+  [
+   15.96,
+   17.8
+  ],
+  [
+   17.8,
+   19.0
+  ],
+  [
+   19.0,
+   20.92
+  ],
+  [
+   20.92,
+   21.44
+  ],
+  [
+   21.44,
+   25.08
+  ],
+  [
+   25.08,
+   27.84
+  ],
+  [
+   27.84,
+   30.04
+  ],
+  [
+   30.04,
+   33.8
+  ],
+  [
+   33.8,
+   34.8
+  ],
+  [
+   34.8,
+   36.44
+  ],
+  [
+   36.44,
+   37.32
+  ],
+  [
+   37.32,
+   46.96
+  ]
+ ]
+}

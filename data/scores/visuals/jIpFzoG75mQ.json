@@ -1,0 +1,149 @@
+{
+ "id": "jIpFzoG75mQ",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/jIpFzoG75mQ.mp4",
+ "fps": 24.0,
+ "duration_s": 78.38,
+ "n_shots": 28,
+ "cuts_per_10s": 3.44,
+ "shot_median_s": 2.61,
+ "shot_mean_s": 2.8,
+ "shot_max_s": 9.58,
+ "shot_cv": 0.76,
+ "first_cut_s": 3.25,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 3.33,
+ "share_shots_over_5s": 0.11,
+ "motion_total": 6.26,
+ "motion_camera": 4.6,
+ "motion_subject": 4.61,
+ "subject_share": 0.74,
+ "static_share": 0.08,
+ "zoom_share": 0.46,
+ "pan_share": 0.47,
+ "kenburns_share": 0.04,
+ "bright_mean": 35.819,
+ "contrast_mean": 18.467,
+ "sat_mean": 0.451,
+ "warm_mean": -3.81,
+ "bright_jump": 23.103,
+ "contrast_jump": 7.971,
+ "sat_jump": 0.22,
+ "warm_jump": 6.455,
+ "palette_jump": 0.642,
+ "palette_spread": 0.501,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   3.25
+  ],
+  [
+   3.25,
+   4.71
+  ],
+  [
+   4.71,
+   5.96
+  ],
+  [
+   5.96,
+   10.25
+  ],
+  [
+   10.25,
+   13.54
+  ],
+  [
+   13.54,
+   17.62
+  ],
+  [
+   17.62,
+   18.62
+  ],
+  [
+   18.62,
+   20.96
+  ],
+  [
+   20.96,
+   26.46
+  ],
+  [
+   26.46,
+   27.42
+  ],
+  [
+   27.42,
+   27.96
+  ],
+  [
+   27.96,
+   31.08
+  ],
+  [
+   31.08,
+   33.75
+  ],
+  [
+   33.75,
+   35.21
+  ],
+  [
+   35.21,
+   37.88
+  ],
+  [
+   37.88,
+   40.92
+  ],
+  [
+   40.92,
+   48.5
+  ],
+  [
+   48.5,
+   49.92
+  ],
+  [
+   49.92,
+   51.79
+  ],
+  [
+   51.79,
+   52.12
+  ],
+  [
+   52.12,
+   55.54
+  ],
+  [
+   55.54,
+   60.54
+  ],
+  [
+   60.54,
+   63.08
+  ],
+  [
+   63.08,
+   64.33
+  ],
+  [
+   64.33,
+   64.88
+  ],
+  [
+   64.88,
+   68.21
+  ],
+  [
+   68.21,
+   68.79
+  ],
+  [
+   68.79,
+   78.38
+  ]
+ ]
+}

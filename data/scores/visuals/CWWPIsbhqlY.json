@@ -1,0 +1,73 @@
+{
+ "id": "CWWPIsbhqlY",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/CWWPIsbhqlY.mp4",
+ "fps": 30.0,
+ "duration_s": 50.17,
+ "n_shots": 9,
+ "cuts_per_10s": 1.59,
+ "shot_median_s": 4.5,
+ "shot_mean_s": 5.57,
+ "shot_max_s": 12.63,
+ "shot_cv": 0.67,
+ "first_cut_s": 0.6,
+ "cuts_first_3s": 1,
+ "cuts_per_10s_first_15s": 2.0,
+ "share_shots_over_5s": 0.44,
+ "motion_total": 0.63,
+ "motion_camera": 0.18,
+ "motion_subject": 0.66,
+ "subject_share": 1.05,
+ "static_share": 0.42,
+ "zoom_share": 0.0,
+ "pan_share": 0.0,
+ "kenburns_share": 0.0,
+ "bright_mean": 34.517,
+ "contrast_mean": 15.115,
+ "sat_mean": 0.418,
+ "warm_mean": 7.805,
+ "bright_jump": 14.204,
+ "contrast_jump": 2.238,
+ "sat_jump": 0.065,
+ "warm_jump": 4.711,
+ "palette_jump": 0.391,
+ "palette_spread": 0.412,
+ "letterbox_share": 0.04,
+ "shots": [
+  [
+   0.0,
+   0.6
+  ],
+  [
+   0.6,
+   5.1
+  ],
+  [
+   5.1,
+   13.93
+  ],
+  [
+   13.93,
+   15.67
+  ],
+  [
+   15.67,
+   24.53
+  ],
+  [
+   24.53,
+   31.47
+  ],
+  [
+   31.47,
+   44.1
+  ],
+  [
+   44.1,
+   46.67
+  ],
+  [
+   46.67,
+   50.17
+  ]
+ ]
+}

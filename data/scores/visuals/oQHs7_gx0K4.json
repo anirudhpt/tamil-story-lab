@@ -1,0 +1,117 @@
+{
+ "id": "oQHs7_gx0K4",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/oQHs7_gx0K4.mp4",
+ "fps": 30.0,
+ "duration_s": 46.67,
+ "n_shots": 20,
+ "cuts_per_10s": 4.07,
+ "shot_median_s": 1.87,
+ "shot_mean_s": 2.33,
+ "shot_max_s": 6.53,
+ "shot_cv": 0.76,
+ "first_cut_s": 3.27,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 3.33,
+ "share_shots_over_5s": 0.1,
+ "motion_total": 2.49,
+ "motion_camera": 0.2,
+ "motion_subject": 2.49,
+ "subject_share": 1.0,
+ "static_share": 0.22,
+ "zoom_share": 0.0,
+ "pan_share": 0.01,
+ "kenburns_share": 0.0,
+ "bright_mean": 54.677,
+ "contrast_mean": 20.744,
+ "sat_mean": 0.501,
+ "warm_mean": 21.136,
+ "bright_jump": 8.46,
+ "contrast_jump": 2.051,
+ "sat_jump": 0.052,
+ "warm_jump": 10.285,
+ "palette_jump": 0.376,
+ "palette_spread": 0.361,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   3.27
+  ],
+  [
+   3.27,
+   9.8
+  ],
+  [
+   9.8,
+   11.57
+  ],
+  [
+   11.57,
+   12.4
+  ],
+  [
+   12.4,
+   14.27
+  ],
+  [
+   14.27,
+   18.27
+  ],
+  [
+   18.27,
+   23.97
+  ],
+  [
+   23.97,
+   27.13
+  ],
+  [
+   27.13,
+   29.0
+  ],
+  [
+   29.0,
+   30.17
+  ],
+  [
+   30.17,
+   32.87
+  ],
+  [
+   32.87,
+   36.53
+  ],
+  [
+   36.53,
+   36.8
+  ],
+  [
+   36.8,
+   37.53
+  ],
+  [
+   37.53,
+   38.0
+  ],
+  [
+   38.0,
+   38.5
+  ],
+  [
+   38.5,
+   38.9
+  ],
+  [
+   38.9,
+   43.13
+  ],
+  [
+   43.13,
+   45.67
+  ],
+  [
+   45.67,
+   46.67
+  ]
+ ]
+}

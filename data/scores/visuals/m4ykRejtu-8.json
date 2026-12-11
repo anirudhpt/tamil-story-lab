@@ -1,0 +1,97 @@
+{
+ "id": "m4ykRejtu-8",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/m4ykRejtu-8.mp4",
+ "fps": 30.0,
+ "duration_s": 50.37,
+ "n_shots": 15,
+ "cuts_per_10s": 2.78,
+ "shot_median_s": 3.43,
+ "shot_mean_s": 3.36,
+ "shot_max_s": 6.93,
+ "shot_cv": 0.52,
+ "first_cut_s": 4.67,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 2.67,
+ "share_shots_over_5s": 0.13,
+ "motion_total": 1.13,
+ "motion_camera": 0.13,
+ "motion_subject": 1.14,
+ "subject_share": 1.0,
+ "static_share": 0.52,
+ "zoom_share": 0.0,
+ "pan_share": 0.0,
+ "kenburns_share": 0.0,
+ "bright_mean": 44.335,
+ "contrast_mean": 20.511,
+ "sat_mean": 0.504,
+ "warm_mean": 21.331,
+ "bright_jump": 7.806,
+ "contrast_jump": 2.445,
+ "sat_jump": 0.088,
+ "warm_jump": 7.215,
+ "palette_jump": 0.403,
+ "palette_spread": 0.392,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   4.67
+  ],
+  [
+   4.67,
+   8.1
+  ],
+  [
+   8.1,
+   11.77
+  ],
+  [
+   11.77,
+   14.5
+  ],
+  [
+   14.5,
+   16.6
+  ],
+  [
+   16.6,
+   18.8
+  ],
+  [
+   18.8,
+   20.0
+  ],
+  [
+   20.0,
+   22.4
+  ],
+  [
+   22.4,
+   26.9
+  ],
+  [
+   26.9,
+   30.67
+  ],
+  [
+   30.67,
+   32.9
+  ],
+  [
+   32.9,
+   39.83
+  ],
+  [
+   39.83,
+   46.1
+  ],
+  [
+   46.1,
+   50.23
+  ],
+  [
+   50.23,
+   50.37
+  ]
+ ]
+}

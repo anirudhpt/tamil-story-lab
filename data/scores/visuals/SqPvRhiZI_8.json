@@ -1,0 +1,109 @@
+{
+ "id": "SqPvRhiZI_8",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/SqPvRhiZI_8.mp4",
+ "fps": 24.0,
+ "duration_s": 71.04,
+ "n_shots": 18,
+ "cuts_per_10s": 2.39,
+ "shot_median_s": 3.13,
+ "shot_mean_s": 3.95,
+ "shot_max_s": 9.29,
+ "shot_cv": 0.61,
+ "first_cut_s": 3.25,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 3.33,
+ "share_shots_over_5s": 0.28,
+ "motion_total": 6.95,
+ "motion_camera": 4.06,
+ "motion_subject": 5.65,
+ "subject_share": 0.81,
+ "static_share": 0.0,
+ "zoom_share": 0.18,
+ "pan_share": 0.63,
+ "kenburns_share": 0.07,
+ "bright_mean": 48.854,
+ "contrast_mean": 21.625,
+ "sat_mean": 0.367,
+ "warm_mean": 2.78,
+ "bright_jump": 14.506,
+ "contrast_jump": 5.994,
+ "sat_jump": 0.252,
+ "warm_jump": 6.507,
+ "palette_jump": 0.675,
+ "palette_spread": 0.526,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   3.25
+  ],
+  [
+   3.25,
+   4.54
+  ],
+  [
+   4.54,
+   6.67
+  ],
+  [
+   6.67,
+   8.5
+  ],
+  [
+   8.5,
+   14.21
+  ],
+  [
+   14.21,
+   16.33
+  ],
+  [
+   16.33,
+   21.08
+  ],
+  [
+   21.08,
+   23.54
+  ],
+  [
+   23.54,
+   26.42
+  ],
+  [
+   26.42,
+   30.42
+  ],
+  [
+   30.42,
+   36.42
+  ],
+  [
+   36.42,
+   39.96
+  ],
+  [
+   39.96,
+   46.83
+  ],
+  [
+   46.83,
+   48.38
+  ],
+  [
+   48.38,
+   57.67
+  ],
+  [
+   57.67,
+   59.21
+  ],
+  [
+   59.21,
+   68.04
+  ],
+  [
+   68.04,
+   71.04
+  ]
+ ]
+}

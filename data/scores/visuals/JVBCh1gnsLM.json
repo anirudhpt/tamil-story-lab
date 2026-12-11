@@ -1,0 +1,117 @@
+{
+ "id": "JVBCh1gnsLM",
+ "file": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_visuals/yt/JVBCh1gnsLM.mp4",
+ "fps": 24.0,
+ "duration_s": 65.5,
+ "n_shots": 20,
+ "cuts_per_10s": 2.9,
+ "shot_median_s": 2.56,
+ "shot_mean_s": 3.27,
+ "shot_max_s": 7.58,
+ "shot_cv": 0.6,
+ "first_cut_s": 5.25,
+ "cuts_first_3s": 0,
+ "cuts_per_10s_first_15s": 3.33,
+ "share_shots_over_5s": 0.2,
+ "motion_total": 4.28,
+ "motion_camera": 3.76,
+ "motion_subject": 2.71,
+ "subject_share": 0.63,
+ "static_share": 0.0,
+ "zoom_share": 0.42,
+ "pan_share": 0.71,
+ "kenburns_share": 0.11,
+ "bright_mean": 36.275,
+ "contrast_mean": 22.761,
+ "sat_mean": 0.442,
+ "warm_mean": 7.269,
+ "bright_jump": 20.848,
+ "contrast_jump": 5.8,
+ "sat_jump": 0.292,
+ "warm_jump": 9.298,
+ "palette_jump": 0.838,
+ "palette_spread": 0.589,
+ "letterbox_share": 0.0,
+ "shots": [
+  [
+   0.0,
+   5.25
+  ],
+  [
+   5.25,
+   7.46
+  ],
+  [
+   7.46,
+   9.75
+  ],
+  [
+   9.75,
+   11.04
+  ],
+  [
+   11.04,
+   14.5
+  ],
+  [
+   14.5,
+   21.79
+  ],
+  [
+   21.79,
+   23.42
+  ],
+  [
+   23.42,
+   25.71
+  ],
+  [
+   25.71,
+   28.04
+  ],
+  [
+   28.04,
+   30.04
+  ],
+  [
+   30.04,
+   32.62
+  ],
+  [
+   32.62,
+   35.75
+  ],
+  [
+   35.75,
+   38.5
+  ],
+  [
+   38.5,
+   41.04
+  ],
+  [
+   41.04,
+   42.33
+  ],
+  [
+   42.33,
+   49.83
+  ],
+  [
+   49.83,
+   51.46
+  ],
+  [
+   51.46,
+   59.04
+  ],
+  [
+   59.04,
+   61.75
+  ],
+  [
+   61.75,
+   65.5
+  ]
+ ]
+}
