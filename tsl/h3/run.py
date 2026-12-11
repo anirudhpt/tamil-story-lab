@@ -201,28 +201,48 @@ def frames_for(sec):
     return n + (5 - n % 17) % 17
 
 
-def r2v_graph(prompt, refs, n, seed, steps):
+def r2v_graph(prompt, anchor, refs, control, n, seed, steps, strength=0.6, end=0.8):
+    """animation-pipeline's tested recipe (soora-samharam-film/tools/h3pod.py), portrait:
+    R2V with the anchor as <Picture 1> (+ character refs), AddGuide at frame 0 = the anchor,
+    Fun ControlNet Union 2.0 depth from the animatic slice (strength 0.6 until 80% of the steps), 4-step turbo."""
     wf = {
         "1": {"class_type": "UNETLoader", "inputs": {"unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors", "weight_dtype": "default"}},
         "2": {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["1", 0], "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors", "strength_model": 1.0}},
         "3": {"class_type": "CLIPLoader", "inputs": {"clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors", "type": "minimax"}},
         "4": {"class_type": "VAELoader", "inputs": {"vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"}},
         "5": {"class_type": "VAELoader", "inputs": {"vae_name": "minimax_h3_audio_vae_fp32.safetensors"}},
+        "6": {"class_type": "LoadImage", "inputs": {"image": anchor}},
         "11": {"class_type": "MiniMaxH3ReferenceToVideo", "inputs": {"clip": ["3", 0], "prompt": prompt, "width": W, "height": H, "length": n,
-                                                                     "ref_image_size": "match", "vae": ["4", 0], "audio_vae": ["5", 0]}},
+                                                                     "ref_image_size": "match", "vae": ["4", 0], "audio_vae": ["5", 0], "ref_images.ref_image_0": ["6", 0]}},
+        "12": {"class_type": "MiniMaxH3AddGuide", "inputs": {"positive": ["11", 0], "latent": ["11", 1], "frame_idx": 0, "vae": ["4", 0], "audio_vae": ["5", 0], "image": ["6", 0]}},
         "13": {"class_type": "RandomNoise", "inputs": {"noise_seed": seed}},
         "14": {"class_type": "KSamplerSelect", "inputs": {"sampler_name": "res_multistep"}},
-        "15": {"class_type": "BasicScheduler", "inputs": {"model": ["2", 0], "scheduler": "simple", "steps": steps, "denoise": 1.0}},
-        "16": {"class_type": "BasicGuider", "inputs": {"model": ["2", 0], "conditioning": ["11", 0]}},
         "17": {"class_type": "SamplerCustomAdvanced", "inputs": {"noise": ["13", 0], "guider": ["16", 0], "sampler": ["14", 0], "sigmas": ["15", 0], "latent_image": ["11", 1]}},
         "18": {"class_type": "VAEDecode", "inputs": {"samples": ["17", 0], "vae": ["4", 0]}},
-        "19": {"class_type": "CreateVideo", "inputs": {"images": ["18", 0], "fps": FPS}},
-        "20": {"class_type": "SaveVideo", "inputs": {"video": ["19", 0], "filename_prefix": "tsl/shot", "format": "mp4", "codec": "h264"}},
+        "19": {"class_type": "VHS_VideoCombine", "inputs": {"images": ["18", 0], "frame_rate": FPS, "loop_count": 0, "filename_prefix": "tsl/shot",
+                                                            "format": "video/h264-mp4", "pix_fmt": "yuv420p", "crf": 16, "save_metadata": False,
+                                                            "trim_to_audio": False, "pingpong": False, "save_output": True}},
     }
-    for i, name in enumerate(refs):
+    for i, name in enumerate(refs, start=1):
         wf[str(30 + i)] = {"class_type": "LoadImage", "inputs": {"image": name}}
         wf["11"]["inputs"][f"ref_images.ref_image_{i}"] = [str(30 + i), 0]
+    model = ["2", 0]
+    if control:
+        wf["7"] = {"class_type": "VHS_LoadVideo", "inputs": {"video": control, "force_rate": 0, "custom_width": 0, "custom_height": 0,
+                                                             "frame_load_cap": n, "skip_first_frames": 0, "select_every_nth": 1, "format": "None"}}
+        wf["8"] = {"class_type": "DepthAnythingV2Preprocessor", "inputs": {"image": ["7", 0], "ckpt_name": "depth_anything_v2_vitl.pth", "resolution": 768}}
+        wf["9"] = {"class_type": "ModelPatchLoader", "inputs": {"name": "minimax_h3_fun_controlnet_union_2.0_pruned_int8_convrot.safetensors"}}
+        wf["10"] = {"class_type": "MiniMaxH3FunControlNetApply", "inputs": {"model": ["2", 0], "model_patch": ["9", 0], "vae": ["4", 0], "strength": strength,
+                                                                          "start_percent": 0.0, "end_percent": end, "control_video": ["8", 0]}}
+        model = ["10", 0]
+    wf["15"] = {"class_type": "BasicScheduler", "inputs": {"model": model, "scheduler": "simple", "steps": steps, "denoise": 1.0}}
+    wf["16"] = {"class_type": "BasicGuider", "inputs": {"model": model, "conditioning": ["12", 0]}}
     return wf
+
+
+def upload_any(path):
+    """ComfyUI's /upload/image also takes videos (VHS_LoadVideo reads them from input/)."""
+    return upload(path)
 
 
 def stills(a):
@@ -243,35 +263,28 @@ def stills(a):
 
 
 def shots(a):
+    """Renders every unique shot of the pack (tsl/h3/pack.py): anchor + refs + animatic control clip."""
     cfg = json.load(open(a.config, encoding="utf-8"))
+    pack = os.path.join(os.path.dirname(a.config), cfg["pack"])
+    man = json.load(open(os.path.join(pack, "pack.json"), encoding="utf-8"))
     os.makedirs(os.path.join(a.out, "shots"), exist_ok=True)
-    chosen = cfg.get("chosen_refs", {})
-    up_cache = {}
-    for s in cfg["shots"]:
+    cache = {}
+    def up(f):
+        if f not in cache:
+            cache[f] = upload_any(os.path.join(pack, f))
+        return cache[f]
+    for s in man["shots"]:
         if a.only and s["id"] not in a.only.split(","):
             continue
         p = os.path.join(a.out, "shots", f"{s['id']}_s{a.seed}.mp4")
         if os.path.exists(p) and not a.force:
             continue
-        refs, tags = [], {}
-        for rid in s.get("refs", []):
-            f = os.path.join(a.out, "refs", chosen.get(rid, f"{rid}_s{a.seed}.png"))
-            if f not in up_cache:
-                up_cache[f] = upload(f)
-            refs.append(up_cache[f])
-            tags[rid] = f"<Picture {len(refs)}>"
-        body = s["prompt"]
-        for rid, tag in tags.items():
-            body = body.replace("{" + rid + "}", tag)
-        lead = " ".join(f"{t} is the reference for the {cfg['refs'][rid]['role']}: keep exactly this face, build, "
-                        f"hair and clothing." if cfg['refs'][rid].get('kind') == 'person' else
-                        f"{t} is the reference for the {cfg['refs'][rid]['role']}: keep its exact look."
-                        for rid, t in tags.items())
-        prompt = clean(f"{lead} {cfg['style']} Vertical 9:16 frame. Camera: {s['camera']}. {body} "
-                       f"One continuous shot, natural motion, no morphing.")
-        n = frames_for(s.get("render_s", 5))
-        secs = queue_and_get(r2v_graph(prompt, refs, n, a.seed, a.steps), p)
-        print(f"{s['id']}: {n} frames in {secs:.0f}s -> {p}", flush=True)
+        refs = [up(r) for r in s["refs"]]
+        prompt = clean(s["prompt"])
+        wf = r2v_graph(prompt, up(s["anchor"]), refs, up(s["control"]) if not a.no_control else None, s["frames"], a.seed, a.steps,
+                       a.strength, a.end)
+        secs = queue_and_get(wf, p)
+        print(f"{s['id']}: {s['frames']} frames in {secs:.0f}s -> {p}", flush=True)
 
 
 def main():
@@ -285,6 +298,9 @@ def main():
     ap.add_argument("--steps", type=int, default=0, help="0 = default (stills 30, shots 4)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--ready-min", type=float, default=45)
+    ap.add_argument("--strength", type=float, default=0.6)
+    ap.add_argument("--end", type=float, default=0.8)
+    ap.add_argument("--no-control", action="store_true")
     a = ap.parse_args()
     if a.cmd == "up":
         up(a)
