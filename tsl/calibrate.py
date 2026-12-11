@@ -71,7 +71,8 @@ def run(path):
         sum(bool(r["_gates"]) for r in hi), sum(bool(r["_gates"]) for r in lo)))
     feats = [k for k in rubric.V1 if any(r.get(k) for r in rows)]
     feats += [k for k in rows[0] if k not in rubric.V1 and k not in (
-        "id", "group", "outlier", "first_line_gist", "scorer_note") and not k.startswith("_")]
+        "id", "group", "outlier", "first_line_gist", "scorer_note", "channel", "format", "batch", "title")
+        and not k.startswith("_")]
     out.append("| Criterion | Weight v1 | Mean high | Mean low | AUC |\n|---|---|---|---|---|")
     for k in feats:
         h = [float(r[k]) for r in hi if r.get(k) not in (None, "")]
