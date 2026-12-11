@@ -1,0 +1,13 @@
+{
+ "id": "AKIkm9YU61Y",
+ "lang": "asr-en",
+ "kind": "transcriptapi",
+ "text_60s": "On March 19, 2018, in Pune, Maharashtra , an employee of the Cosmos Co-operative Bank—one of the oldest and most trusted banks—named Rahul, came into work as usual that day. Not only did he arrive, but he sat at his system, turned it on, and checked to see if any new emails had arrived for him. While checking, he noticed a new email had come in. He didn't open the email immediately upon seeing it. He first checked if the email address was a trusted one. Upon checking, he found that it was indeed a trusted email address. So, once he verified that, he opened the email. But when he opened it and looked inside, there was nothing there. That is to say, it was just a blank email with no content at all. Thinking someone must have sent it to him by mistake, he closed it and started his regular work. However, Rahul had no idea at the time that the very email he dismissed as a mistake would eventually become the reason for a massive heist at this old, trusted Cosmos Co-operative Bank, with its many branches, just four months later.",
+ "text_full": "On March 19, 2018, in Pune, Maharashtra , an employee of the Cosmos Co-operative Bank—one of the oldest and most trusted banks—named Rahul, came into work as usual that day. Not only did he arrive, but he sat at his system, turned it on, and checked to see if any new emails had arrived for him. While checking, he noticed a new email had come in. He didn't open the email immediately upon seeing it. He first checked if the email address was a trusted one. Upon checking, he found that it was indeed a trusted email address. So, once he verified that, he opened the email. But when he opened it and looked inside, there was nothing there. That is to say, it was just a blank email with no content at all. Thinking someone must have sent it to him by mistake, he closed it and started his regular work. However, Rahul had no idea at the time that the very email he dismissed as a mistake would eventually become the reason for a massive heist at this old, trusted Cosmos Co-operative Bank, with its many branches, just four months later.",
+ "garbled": true,
+ "source": "transcriptapi",
+ "group": "high",
+ "outlier": "1.6",
+ "channel": "Minutes Mystery",
+ "title": "சாதாரணமாக எடுத்துக்கொண்ட Mail... பெரிய கொள்ளைக்கு காரணமா? | Minutes Mystery"
+}
