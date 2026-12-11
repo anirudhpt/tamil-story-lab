@@ -2,7 +2,7 @@
 
 Reel: https://www.instagram.com/reel/DgfsElcqz5i/ · posted 2026-12-03 · 173 s · 393,291 likes, 1,958 comments (read 2026-12-11) · no view count available.
 Source: faster-whisper "small", Tamil, on Ani's laptop. Auto-transcript **corrected by Claude from context**; lines marked (?) are uncertain. Not checked against the audio by a human.
-Audio notes from the run: one narrator almost throughout, music bed plus rain and knock effects, only one pause over 0.5 s (at 22.5 s), no music-only stretches.
+Audio notes from the run: one narrator almost throughout, music bed plus rain and knock effects, pauses of about 1 s at 52.8 and 55.8 s (around the "only an onion" line), 0.6 s at 22.5 s, four of 0.3–0.5 s between 28 and 36.5 s (the description of her); otherwise continuous, no music-only stretches.
 
 | Time | Line (corrected) |
 |---|---|
