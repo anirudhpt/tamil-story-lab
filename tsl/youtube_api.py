@@ -98,7 +98,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     today = dt.date.today().isoformat()
     for c in creators:
-        if c.get("platform", "youtube") != "youtube":
+        if c.get("platform", "youtube") != "youtube" or c.get("status") == "inactive":
             continue
         ch = channel_info(c.get("handle"), c.get("channel_id"))
         rows = uploads(ch, a.max)

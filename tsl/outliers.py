@@ -80,8 +80,10 @@ def score(rows, now=None):
 
 def main():
     from . import config
-    keep = {c.get("handle", "").lower() for c in config.creators()}
-    rows = score([r for r in load_rows() if (r.get("h") or "").lower() in keep])
+    active = [c for c in config.creators() if c.get("platform", "youtube") == "youtube" and c.get("status") != "inactive"]
+    keep = {c.get("handle", "").lower() for c in active} - {""}
+    keep_ids = {c.get("channel_id") for c in active} - {None}
+    rows = score([r for r in load_rows() if (r.get("h") or "").lower() in keep or r.get("chid") in keep_ids])
     path = os.path.join(ROOT, "data/processed/videos.csv")
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))

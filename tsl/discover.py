@@ -29,7 +29,10 @@ SKIP_WORDS = ("rhymes", "kids song", "lyric", "songs", "tv", "news", "music")
 
 def last_upload(ch):
     pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-    items = _get("playlistItems", part="contentDetails", playlistId=pl, maxResults=1).get("items", [])
+    try:
+        items = _get("playlistItems", part="contentDetails", playlistId=pl, maxResults=1).get("items", [])
+    except Exception:  # channels with no public uploads return 404
+        return None
     return items[0]["contentDetails"].get("videoPublishedAt") if items else None
 
 

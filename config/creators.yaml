@@ -1,38 +1,52 @@
 # Tamil story creators to study. Picked by Claude on 2026-12-11 (Ani asked Claude to choose).
 # Rule: narrated or acted STORY content in Tamil, active in 2026, not kids songs / TV clips / lyric videos.
-# status: verified = uploads already pulled; candidate = found via search, confirm with `python -m tsl.discover --verify`
+# status: active = verified 2026-12-11 (exists, >=50K subs or clearly story-led, uploaded in last 60 days); inactive = skipped by the pull
 # Buckets cover the formats Ani plans to make: true-story explainers, movie-recap narration,
 # animated family drama, horror narration, microdrama Shorts.
 creators:
   # true-story / mystery explainers
-  - {name: Madan Gowri, platform: youtube, handle: madangowri, bucket: true-story explainer, status: verified}
-  - {name: iR Tamil, platform: youtube, handle: iRTamill, channel_id: UChSn8EdwUCAr5vWdsJqnCjQ, bucket: true-story shorts, status: verified}
-  - {name: The Tamil Story Teller, platform: youtube, handle: tamizhstoryteller, bucket: true-crime and mystery narration, status: candidate}
-  - {name: Velrajan Crime Diaries, platform: youtube, handle: VelrajanCrimeDiaries, bucket: true-crime narration, status: candidate}
-  - {name: Voice Kabi, platform: youtube, handle: voicekabi, bucket: mystery and facts narration, status: candidate}
-  - {name: Best Story TV Tamil, platform: youtube, channel_id: UCzT4a4JYgKOH628pk6Y6Rrg, bucket: story narration, status: candidate}
+  - {name: Madan Gowri, platform: youtube, handle: madangowri, bucket: true-story explainer, status: active}
+  - {name: iR Tamil, platform: youtube, handle: iRTamill, channel_id: UChSn8EdwUCAr5vWdsJqnCjQ, bucket: true-story shorts, status: active}
+  - {name: The Tamil Story Teller, platform: youtube, handle: tamizhstoryteller, bucket: true-crime and mystery narration, status: inactive}
+  - {name: Velrajan Crime Diaries, platform: youtube, handle: VelrajanCrimeDiaries, bucket: true-crime narration, status: active}
+  - {name: Voice Kabi, platform: youtube, handle: voicekabi, bucket: mystery and facts narration, status: active}
+  - {name: Best Story TV Tamil, platform: youtube, channel_id: UCzT4a4JYgKOH628pk6Y6Rrg, bucket: story narration, status: inactive}
   # movie recap / voice-over narration
-  - {name: Tamil Hollywood Times, platform: youtube, handle: TamilHollywoodTimes, channel_id: UCGR1yjrScqezllTc2gsAIuA, bucket: movie recap, status: verified}
-  - {name: TAMIL VOICE OVER, platform: youtube, channel_id: UCTIuWYnWo-7CmYZqXD8WFRA, bucket: movie recap, status: candidate}
-  - {name: VOT Films, platform: youtube, handle: votfilms, bucket: movie recap, status: candidate}
-  - {name: Drama Voice Over Tamil, platform: youtube, channel_id: UCwVkm1JU8MZbCITwfwIVQrg, bucket: drama recap, status: candidate}
-  - {name: Mr Tamil Explainer, platform: youtube, channel_id: UC8MoMFu34IZ-svm_eZwgnXw, bucket: movie recap, status: candidate}
-  - {name: KEEZ EXPLAINS, platform: youtube, handle: KEEZ_EXPLAINS, channel_id: UCA-k-IwpMsmyrl9-Ur3gAsw, bucket: movie recap shorts, status: verified}
-  - {name: keezworld, platform: youtube, channel_id: UCXgZSDZ5UfzBpPz6KrtP65w, bucket: movie recap shorts, status: candidate}
-  - {name: Storified, platform: youtube, handle: Storified_tamil, channel_id: UC7cX6PTp1lcD98QMWLu2wSQ, bucket: movie recap shorts (skip its lyric videos), status: candidate}
-  - {name: Hollywood Hunter cuts, platform: youtube, handle: HollywoodHuntercuts, channel_id: UCrn6SGE_DZFks7UrP1vNr_A, bucket: movie recap shorts, status: candidate}
-  - {name: PlotLine, platform: youtube, handle: PlotLine-IN, channel_id: UC6knrRW6_KU4XcVxlAp1oCA, bucket: movie recap, status: verified}
+  - {name: Tamil Hollywood Times, platform: youtube, handle: TamilHollywoodTimes, channel_id: UCGR1yjrScqezllTc2gsAIuA, bucket: movie recap, status: active}
+  - {name: TAMIL VOICE OVER, platform: youtube, channel_id: UCTIuWYnWo-7CmYZqXD8WFRA, bucket: movie recap, status: inactive}
+  - {name: VOT Films, platform: youtube, handle: votfilms, bucket: movie recap, status: active}
+  - {name: Drama Voice Over Tamil, platform: youtube, channel_id: UCwVkm1JU8MZbCITwfwIVQrg, bucket: drama recap, status: active}
+  - {name: Mr Tamil Explainer, platform: youtube, channel_id: UC8MoMFu34IZ-svm_eZwgnXw, bucket: movie recap, status: inactive}
+  - {name: KEEZ EXPLAINS, platform: youtube, handle: KEEZ_EXPLAINS, channel_id: UCA-k-IwpMsmyrl9-Ur3gAsw, bucket: movie recap shorts, status: active}
+  - {name: keezworld, platform: youtube, channel_id: UCXgZSDZ5UfzBpPz6KrtP65w, bucket: movie recap shorts, status: active}
+  - {name: Storified, platform: youtube, handle: Storified_tamil, channel_id: UC7cX6PTp1lcD98QMWLu2wSQ, bucket: movie recap shorts (skip its lyric videos), status: active}
+  - {name: Hollywood Hunter cuts, platform: youtube, handle: HollywoodHuntercuts, channel_id: UCrn6SGE_DZFks7UrP1vNr_A, bucket: movie recap shorts, status: active}
+  - {name: PlotLine, platform: youtube, handle: PlotLine-IN, channel_id: UC6knrRW6_KU4XcVxlAp1oCA, bucket: movie recap, status: active}
   # animated family drama / moral and mythic stories
-  - {name: Nadi Tanish Toon Tales, platform: youtube, handle: Nadi-TanishNT1807, channel_id: UCbVC4QkYOJeJI4fEIKQblXg, bucket: animated family drama, status: verified}
-  - {name: Arivu Kathaigal, platform: youtube, handle: arivukathaigal, channel_id: UCXMjQN2gq6mHEU5QYmr0DfA, bucket: animated mythic horror, status: candidate}
-  - {name: Beauty Birds Stories Tamil, platform: youtube, handle: BeautyBirdsStoriesTamil, channel_id: UChmp6Sm-C9UKu3ryWZAP6mQ, bucket: animated drama, status: candidate}
-  - {name: Village Bird Tales, platform: youtube, handle: VillageBirdTales, channel_id: UCt124uWXvocMc3AsGW7ihzQ, bucket: animated drama, status: candidate}
-  - {name: Boogey Tales Tamil, platform: youtube, channel_id: UCMgrGKnpe750NzlXJdJUYCw, bucket: animated stories, status: candidate}
+  - {name: Nadi Tanish Toon Tales, platform: youtube, handle: Nadi-TanishNT1807, channel_id: UCbVC4QkYOJeJI4fEIKQblXg, bucket: animated family drama, status: active}
+  - {name: Arivu Kathaigal, platform: youtube, handle: arivukathaigal, channel_id: UCXMjQN2gq6mHEU5QYmr0DfA, bucket: animated mythic horror, status: inactive}
+  - {name: Beauty Birds Stories Tamil, platform: youtube, handle: BeautyBirdsStoriesTamil, channel_id: UChmp6Sm-C9UKu3ryWZAP6mQ, bucket: animated drama, status: active}
+  - {name: Village Bird Tales, platform: youtube, handle: VillageBirdTales, channel_id: UCt124uWXvocMc3AsGW7ihzQ, bucket: animated drama, status: inactive}
+  - {name: Boogey Tales Tamil, platform: youtube, channel_id: UCMgrGKnpe750NzlXJdJUYCw, bucket: animated stories, status: inactive}
   # horror narration
-  - {name: Scary Town Tamil, platform: youtube, handle: kookootvtamilhorror, bucket: horror narration, status: candidate}
-  - {name: Dream Stories TV Tamil, platform: youtube, handle: DreamStoriesTVTamil, channel_id: UC0t4QedlCD9gmivdtsxqUmA, bucket: horror and folk stories, status: candidate}
-  - {name: Deep Tamil Audiobooks, platform: youtube, handle: DeepTamilAudiobooks, channel_id: UC_oo7QbP_H1aH9JyYYhHPeQ, bucket: long audio narration, status: candidate}
+  - {name: Scary Town Tamil, platform: youtube, handle: kookootvtamilhorror, bucket: horror narration, status: inactive}
+  - {name: Dream Stories TV Tamil, platform: youtube, handle: DreamStoriesTVTamil, channel_id: UC0t4QedlCD9gmivdtsxqUmA, bucket: horror and folk stories, status: inactive}
+  - {name: Deep Tamil Audiobooks, platform: youtube, handle: DeepTamilAudiobooks, channel_id: UC_oo7QbP_H1aH9JyYYhHPeQ, bucket: long audio narration, status: active}
   # microdrama Shorts
-  - {name: Middle Class Vijay, platform: youtube, handle: MiddleClassVijay, channel_id: UCP3BobcYWFeZBlfpN2wazvg, bucket: love-story microdrama, status: verified}
+  - {name: Middle Class Vijay, platform: youtube, handle: MiddleClassVijay, channel_id: UCP3BobcYWFeZBlfpN2wazvg, bucket: love-story microdrama, status: active}
+  # added from discover --search 2026-12-11 (active, Tamil, >=50K subs)
+  - {name: Minutes Mystery, platform: youtube, handle: minutesmystery, channel_id: UCCEQKydMgEFIXA4XDshj0CA, bucket: true-story/mystery explainer, status: active}
+  - {name: Saravanan Decodes, platform: youtube, handle: saravanandecodes, channel_id: UCk081mmVz4hzff-3YVBAxow, bucket: mystery and horror explainer, status: active}
+  - {name: Shivas Investigation, platform: youtube, handle: shivasinvestigation, channel_id: UCgVsZwVGsBC74W4QW4o2LZQ, bucket: true-crime investigation, status: active}
+  - {name: GRAY WOLF, platform: youtube, handle: graywolfvasu, channel_id: UCrVCVrVsJ558rfsgkj8bfFA, bucket: horror narration, status: active}
+  - {name: Trikon Tales, platform: youtube, handle: trikontales, channel_id: UC7LHzZlVHsoZze18t02yZ5Q, bucket: horror narration, status: inactive}  # not Tamil (Nepali audio)
+  - {name: Horror Night Tamil, platform: youtube, handle: horrornighttamil, channel_id: UCRkeZ7B8PPkSAJqs5uQASrw, bucket: horror narration, status: active}
+  - {name: True Horror Stories POV, platform: youtube, handle: truehorrorstoriespov, channel_id: UC33b0wkIKmQm3LzUaQTDGUQ, bucket: horror POV narration, status: inactive}  # not Tamil (Malay audio)
+  - {name: Ultra Web Series, platform: youtube, handle: ultrawebseries, channel_id: UCZaXzzLncC2qUCsaX_Llnvg, bucket: love-story microdrama, status: inactive}  # not Tamil (Hindi audio)
+  - {name: Heart Touching Stories, platform: youtube, handle: hearttouchingstoriesoffl, channel_id: UC1vw80FtO40-kszxJOX-9Yg, bucket: emotional microdrama, status: active}
+  - {name: Mr Tamilan Hollywood Movies, platform: youtube, handle: mrtamilanhollywoodmovies, channel_id: UCmVphJplIkV3ueVa_UjnzRQ, bucket: movie recap, status: active}
+  - {name: Mr Voice Over, platform: youtube, handle: mrvoiceover5711, channel_id: UCDJRFCKmzfISSFxO4lvCmag, bucket: movie recap, status: active}
+  - {name: village birds cartoon tamil, platform: youtube, handle: village_birds_cartoon_tamil, channel_id: UCWvWAWrrkmmLsHix20bF21A, bucket: animated drama, status: active}
+  - {name: Kathai Neram , platform: youtube, handle: crimestoriestamil, channel_id: UCXuhptYCGRzMDASUrcORXGw, bucket: true-crime narration, status: active}
   # Instagram (weakest list: Instagram search is poor; discover.py expands it via the YouTube creators' linked accounts)
-  - {name: Voice Kabi, platform: instagram, handle: voicekabi, bucket: mystery and facts narration, status: candidate}
+  - {name: Voice Kabi, platform: instagram, handle: voicekabi, bucket: mystery and facts narration, status: active}
