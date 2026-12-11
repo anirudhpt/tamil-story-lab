@@ -1,0 +1,13 @@
+{"reel": "https://www.instagram.com/reel/DgfsElcqz5i/", "run": "2026-12-11, Ani's laptop, CPU only (Intel Arc, no CUDA), ~13 min repeat run",
+ "loudness": {"integrated_lufs": -14.2, "sample_peak_dbfs": 0.0, "duration_s": 173.0, "loudness_range_lu": 4.4},
+ "voice_vs_music": {"voice_lufs": -14.1, "music_lufs": -23.1, "median_gap_lu": 9.0, "worst_gap_lu": 2.8,
+   "windows_under_6lu": [{"t": 130, "gap_lu": 5.3}, {"t": 135, "gap_lu": 2.8}, {"t": 170, "gap_lu": 4.2}],
+   "note": "'music' = everything that is not voice, so rain and knock effects count; the 135 s window is the old woman's quiet dialogue line"},
+ "pauses": {"count": 74, "per_minute": 25.7, "over_0_7s": 37, "longest_pause_s": 1.0, "longest_unbroken_speech_s": 4.8, "speech_share": 0.71},
+ "delivery": {"voiced_share": 0.47, "pitch_median_hz": 100.0, "pitch_range_semitones_p5_p95": 17.3, "energy_sd_db": 6.1,
+   "note": "100 Hz median vs 211 Hz in the hook is unverified: character voice vs narrator, or a pitch-tracking error"},
+ "hook_first_3s": {"pitch_median_hz": 211.0, "pitch_range_semitones_p5_p95": 7.0},
+ "hook_first_10s": {"pitch_median_hz": 187.0, "pitch_range_semitones_p5_p95": 19.6},
+ "emotion_counts": {"neutral": 32, "sad": 8, "fearful": 4, "surprised": 3, "angry": 1, "note": "emotion2vec+ not validated on Tamil; non-neutral labels cluster on the hook (0-11 s) and the dialogue lines"},
+ "proposed_scores": {"technical_mix": 0.35, "music": 0.5, "pacing_pauses": 1.5},
+ "caveats": ["one reel, no flop to compare against yet", "peak 0.0 dBFS measured after Instagram's own re-encode", "music score rule is brittle: one quiet dialogue window drops it from 0.8 to 0.5", "full JSON is on the laptop at data/scores/audio/DgfsElcqz5i_audio_review.json"]}
