@@ -45,3 +45,19 @@ AUDIO_V1 = {
 }
 AUDIO_HOOK_MIN = 1.5
 # Extra audio hard rules, checked by the scorer: any mispronounced name, or voice drowned out by music.
+
+
+# Script rubric v1.1 (playbook section 5A, 2026-12-11): "Tamil writing" became
+# "Spoken-Tamil flow (read-aloud test)" at 1.5; density (was pacing) dropped to 0.5.
+V1_1 = {
+    "hook": 2.0,
+    "open_loops": 1.5,
+    "structure": 1.5,
+    "flow": 1.5,
+    "emotion": 1.0,
+    "density": 0.5,
+    "shareability": 1.0,
+    "packaging": 0.5,
+    "ending": 0.5,
+}
+FLOW_MIN = 1.0  # hard rule: flow under 1.0 fails
