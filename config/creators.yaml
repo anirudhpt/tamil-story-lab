@@ -36,3 +36,5 @@ creators:
   - {name: Middle Class Vijay, platform: youtube, handle: MiddleClassVijay, channel_id: UCP3BobcYWFeZBlfpN2wazvg, bucket: love-story microdrama, status: verified}
   # Instagram (weakest list: Instagram search is poor; discover.py expands it via the YouTube creators' linked accounts)
   - {name: Voice Kabi, platform: instagram, handle: voicekabi, bucket: mystery and facts narration, status: candidate}
+  # gold = named by Ani. 126K followers from 14 posts in ~2 weeks (first post 2026-11-29); AI-illustrated folk horror, Tamil hook line + English caption.
+  - {name: Folklore Tales, platform: instagram, handle: folklore.tales_, bucket: AI folk-horror series, status: gold}
