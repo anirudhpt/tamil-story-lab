@@ -1,0 +1,13 @@
+# Seed list of Tamil story creators. Ani: replace or extend with your gold-standard list.
+# format: long (main uploads), shorts, or both. platform: youtube | instagram
+# status: seed = picked by Claude from search, gold = confirmed by Ani
+creators:
+  - {name: Tamil Hollywood Times, platform: youtube, handle: TamilHollywoodTimes, channel_id: UCGR1yjrScqezllTc2gsAIuA, niche: movie recap, status: seed}
+  - {name: Madan Gowri, platform: youtube, handle: madangowri, niche: true-story explainer, status: seed}
+  - {name: Nadi Tanish Toon Tales, platform: youtube, handle: Nadi-TanishNT1807, channel_id: UCbVC4QkYOJeJI4fEIKQblXg, niche: animated family drama, status: seed}
+  - {name: iR Tamil, platform: youtube, handle: iRTamill, channel_id: UChSn8EdwUCAr5vWdsJqnCjQ, niche: facts/true-story shorts, status: seed}
+  - {name: KEEZ EXPLAINS, platform: youtube, handle: KEEZ_EXPLAINS, channel_id: UCA-k-IwpMsmyrl9-Ur3gAsw, niche: movie recap shorts, status: seed}
+  - {name: Middle Class Vijay, platform: youtube, handle: MiddleClassVijay, channel_id: UCP3BobcYWFeZBlfpN2wazvg, niche: love-story microdrama shorts, status: seed}
+  - {name: PlotLine, platform: youtube, handle: PlotLine-IN, channel_id: UC6knrRW6_KU4XcVxlAp1oCA, niche: movie recap voice-over, status: seed}
+  - {name: Arivu Kathaigal, platform: youtube, handle: arivukathaigal, channel_id: UCXMjQN2gq6mHEU5QYmr0DfA, niche: animated mythic horror, status: seed}
+  - {name: Hollywood Hunter cuts, platform: youtube, handle: HollywoodHuntercuts, channel_id: UCrn6SGE_DZFks7UrP1vNr_A, niche: movie recap shorts, status: seed}

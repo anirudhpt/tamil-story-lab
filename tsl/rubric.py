@@ -1,0 +1,31 @@
+"""The step-1 rubric (v1) as data, so scoring and calibration share one definition."""
+
+V1 = {
+    "hook": 2.0,
+    "open_loops": 1.5,
+    "structure": 1.5,
+    "emotion": 1.0,
+    "pacing": 1.0,
+    "tamil": 1.0,
+    "shareability": 1.0,
+    "packaging": 0.5,
+    "ending": 0.5,
+}
+PASS = 9.0
+HOOK_MIN = 1.5
+
+
+def total(scores, weights=V1):
+    """Sum of the criteria that were scored, and the max possible for those criteria."""
+    got = sum(scores[k] for k in weights if scores.get(k) not in (None, ""))
+    possible = sum(w for k, w in weights.items() if scores.get(k) not in (None, ""))
+    return got, possible
+
+
+def gates(scores, weights=V1):
+    """Hard rules from the playbook: any criterion under half marks, or hook under 1.5."""
+    fails = [k for k, w in weights.items()
+             if scores.get(k) not in (None, "") and float(scores[k]) < w / 2]
+    if scores.get("hook") not in (None, "") and float(scores["hook"]) < HOOK_MIN:
+        fails.append("hook<1.5")
+    return fails
