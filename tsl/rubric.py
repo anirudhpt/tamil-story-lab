@@ -29,3 +29,19 @@ def gates(scores, weights=V1):
     if scores.get("hook") not in (None, "") and float(scores["hook"]) < HOOK_MIN:
         fails.append("hook<1.5")
     return fails
+
+
+# Audio rubric from the playbook (added 2026-12-11 at Ani's request): scores the recording, not the script.
+AUDIO_V1 = {
+    "hook_delivery": 2.0,
+    "clarity_pronunciation": 1.5,
+    "pacing_pauses": 1.5,
+    "emotional_performance": 1.5,
+    "natural_spoken_tamil": 1.0,
+    "music": 1.0,
+    "sfx": 0.5,
+    "technical_mix": 0.5,   # target about -14 LUFS
+    "audio_ending": 0.5,
+}
+AUDIO_HOOK_MIN = 1.5
+# Extra audio hard rules, checked by the scorer: any mispronounced name, or voice drowned out by music.
