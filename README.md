@@ -6,7 +6,7 @@ Collect Tamil storytelling videos, label each one a hit or flop against its own 
 
 | Step | Command | Output |
 |---|---|---|
-| 1. Creators | edit `config/creators.yaml` | seed list |
+| 1. Creators | `config/creators.yaml` (25 YouTube + 1 Instagram, picked by Claude); `python -m tsl.discover --verify --search` | verified list + new candidates |
 | 2. Collect | `python -m tsl.youtube_api --max 100` (needs `YOUTUBE_API_KEY` or `Youtube_Key`) | `data/raw/youtube_api/` |
 | 3. Label | `python -m tsl.outliers` | `data/processed/videos.csv` |
 | 4. Captions | `python -m tsl.transcripts --sample 6` (run on a home connection) | `data/transcripts/` |
