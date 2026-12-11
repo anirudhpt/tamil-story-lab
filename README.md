@@ -22,3 +22,5 @@ Tests: `python3 -m unittest discover tests`
 Pilot findings: [reports/2026-12-11_step2_pilot.md](reports/2026-12-11_step2_pilot.md)
 
 Never commit API keys. The key lives in the cloud environment only.
+
+Whisper on Ani's laptop: set `HF_HUB_OFFLINE=1` (models tiny/small/medium/large-v3 are already downloaded; the online update check hangs) and use greedy decoding to avoid loops on speech over music.
