@@ -1,0 +1,25 @@
+{
+ "base": "C:/Users/ani/Downloads/Maya/files/higgs automated/tsl_listen",
+ "note": "Audio copied from project files step3/audio. Onion Woman = @folklore.tales_ hit reel (benchmark). current_scores = flood_mix_scores.md, 09:15 single-voice update.",
+ "items": [
+  {"name": "onion_woman", "role": "benchmark", "audio": "onion_woman.mp3"},
+  {"name": "flood_p1_mix", "role": "test", "part": 1, "audio": "flood_part1_mix.mp3", "asr_audio": "flood_part1.mp3",
+   "script": "moonu_perukku_idam_flood_series.md", "names": ["செல்வம்", "முடிச்சூர்", "காசிமேட்டு"],
+   "current_scores": {"hook_delivery": 1.8, "clarity_pronunciation": 1.3, "pacing_pauses": 1.5, "emotional_performance": 1.2,
+                      "natural_spoken_tamil": 0.9, "music": 0.85, "sfx": 0.45, "technical_mix": 0.5, "audio_ending": 0.4}},
+  {"name": "flood_p2_mix", "role": "test", "part": 2, "audio": "flood_part2_mix.mp3", "asr_audio": "flood_part2.mp3",
+   "script": "moonu_perukku_idam_flood_series.md", "names": ["செல்வம்"],
+   "current_scores": {"hook_delivery": 1.8, "clarity_pronunciation": 1.3, "pacing_pauses": 1.5, "emotional_performance": 1.2,
+                      "natural_spoken_tamil": 0.9, "music": 0.85, "sfx": 0.45, "technical_mix": 0.5, "audio_ending": 0.4}},
+  {"name": "flood_p3_mix", "role": "test", "part": 3, "audio": "flood_part3_mix.mp3", "asr_audio": "flood_part3.mp3",
+   "script": "moonu_perukku_idam_flood_series.md", "names": ["செல்வம்"],
+   "current_scores": {"hook_delivery": 1.7, "clarity_pronunciation": 1.3, "pacing_pauses": 1.5, "emotional_performance": 1.2,
+                      "natural_spoken_tamil": 0.9, "music": 0.85, "sfx": 0.45, "technical_mix": 0.5, "audio_ending": 0.5}},
+  {"name": "flood_p1_voice", "role": "voice_check", "part": 1, "audio": "flood_part1.mp3", "script": "moonu_perukku_idam_flood_series.md"},
+  {"name": "flood_p2_voice", "role": "voice_check", "part": 2, "audio": "flood_part2.mp3", "script": "moonu_perukku_idam_flood_series.md"},
+  {"name": "flood_p3_voice", "role": "voice_check", "part": 3, "audio": "flood_part3.mp3", "script": "moonu_perukku_idam_flood_series.md"},
+  {"name": "flood_p1_flat", "role": "low_anchor", "part": 1, "audio": "flood_part1_v2take.mp3", "script": "moonu_perukku_idam_flood_series.md"},
+  {"name": "flood_p2_flat", "role": "low_anchor", "part": 2, "audio": "flood_part2_v2take.mp3", "script": "moonu_perukku_idam_flood_series.md"},
+  {"name": "flood_p3_flat", "role": "low_anchor", "part": 3, "audio": "flood_part3_v2take.mp3", "script": "moonu_perukku_idam_flood_series.md"}
+ ]
+}

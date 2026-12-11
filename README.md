@@ -24,3 +24,17 @@ Pilot findings: [reports/2026-12-11_step2_pilot.md](reports/2026-12-11_step2_pil
 Never commit API keys. The key lives in the cloud environment only.
 
 Whisper on Ani's laptop: set `HF_HUB_OFFLINE=1` (models tiny/small/medium/large-v3 are already downloaded; the online update check hangs) and use greedy decoding to avoid loops on speech over music.
+
+## Machine listening (audio rubric ear criteria)
+
+`tsl/listen/` scores emotion, delivery, hook energy and pronunciation with two models on a RunPod GPU:
+AI4Bharat IndicConformer (Tamil ASR, compared word by word with the script to flag ழ/ள/ல, ற/ர, ண/ன/ந slips)
+and Qwen3-Omni-30B-A3B-Instruct (audio judge). Run from the laptop:
+
+    python -m tsl.listen.runpod_job config/listen_flood.json --out data/scores/audio/listen_flood.json
+    python -m tsl.listen.score data/scores/audio/listen_flood.json --report reports/listen_flood.md
+
+Keys stay on the laptop: `~/.runpod/api_key` (or `RUNPOD_API_KEY`) and the Hugging Face token from
+`huggingface-cli login` (the AI4Bharat model is gated). The pod is deleted at the end of every run, and it
+stops itself if left idle for 20 minutes. Qwen3-Omni does not list Tamil among its speech languages, so its
+scores are only used relative to the benchmark reel, and only if it ranks a flatter take lower.
