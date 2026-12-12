@@ -16,7 +16,19 @@ from PIL import Image
 
 NO_TEXT = (' A real photograph, not an illustration: natural lens rendering, true-to-life colour, real skin texture, '
            'no painted look, no text, no letters, no watermark, no border. Vertical 9:16 frame.')
-USE_REF = ('The reference pictures show the people and things in this story. Everyone who appears must be the SAME person as in '
+LOOKS = {
+    'photoreal': None,   # cfg['style'] + NO_TEXT
+    'painted': ('Painted look: a rich hand-painted digital oil painting like a cinematic Indian storybook illustration, visible soft brush '
+                'strokes, glowing warm lamp light against deep blue night, painterly rain, expressive but realistic proportions and faces, '
+                'Chennai suburb in the December 2015 monsoon flood at night. No text, no letters, no watermark, no border. Vertical 9:16 frame.'),
+    'chalk': ('Chalk-art look: drawn entirely in coloured chalk and pastel on a black chalkboard, visible chalk strokes and dusty smudges, '
+              'bold white highlights, limited palette of white, sky blue, ochre yellow and brick red on black, simple expressive faces, '
+              'rain as quick white chalk streaks, Chennai monsoon flood at night. No written words, no letters, no watermark, no border. '
+              'Vertical 9:16 frame.'),
+}
+LOOK = None
+
+USE_REF = ('Keep the art style of the reference pictures. The reference pictures show the people and things in this story. Everyone who appears must be the SAME person as in '
            'their reference: the same face, age, hair, skin tone and clothes. {legend} Create this new scene: ')
 
 
@@ -86,7 +98,8 @@ def shot_prompt(shot, cfg, refnames):
     body = re.sub(r' ?\{(\w+)\}', lambda m: (' ' + sub(m)) if sub(m) else '', shot['prompt'])
     legend = ' '.join(f"Reference picture {i + 1} is the {cfg['refs'][n].get('role', n)}." for i, n in enumerate(refnames))
     lead = USE_REF.format(legend=legend) if refnames else ''
-    return f"{lead}{shot.get('camera', '')}. {body} {cfg['style']}{NO_TEXT}"
+    tail = LOOKS[LOOK] if LOOK and LOOKS.get(LOOK) else cfg['style'] + NO_TEXT
+    return f"{lead}{shot.get('camera', '')}. {body} {tail}"
 
 
 def main():
@@ -96,7 +109,9 @@ def main():
     ap.add_argument('--model'); ap.add_argument('--quality', default='medium')
     ap.add_argument('--out'); ap.add_argument('--refs-only', action='store_true'); ap.add_argument('--force', action='store_true')
     ap.add_argument('--workers', type=int, default=4)
+    ap.add_argument('--look', default='photoreal', choices=list(LOOKS))
     a = ap.parse_args()
+    global LOOK; LOOK = a.look
     cfg = json.loads(Path(a.config).read_text(encoding='utf-8'))
     out = Path(a.out or f'out/h3/{Path(a.config).stem}/keys'); out.mkdir(parents=True, exist_ok=True)
 
@@ -116,7 +131,8 @@ def main():
         return f'ok {path.name}'
 
     # 1. one reference portrait per character / prop (generated, not edited)
-    jobs = [(out / f'ref_{n}.png', r['prompt'] + NO_TEXT, []) for n, r in cfg['refs'].items()
+    reftail = NO_TEXT if a.look == 'photoreal' else ' ' + LOOKS[a.look]
+    jobs = [(out / f'ref_{n}.png', r['prompt'].replace('sharp face detail', 'clear face detail') + reftail, []) for n, r in cfg['refs'].items()
             if not a.ids or f'ref_{n}' in a.ids]
     run(jobs, make, a.workers)
     if a.refs_only: return
