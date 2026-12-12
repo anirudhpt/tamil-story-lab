@@ -6,7 +6,8 @@ from PIL import Image
 
 cfg, keys, audio, out = sys.argv[1:5]
 c = json.load(open(cfg, encoding='utf-8'))
-W, H, FPS = 720, 1280, 30
+import os
+W, H, FPS = int(os.environ.get("AW", 720)), int(os.environ.get("AH", 1280)), 30
 N = round(c['duration'] * FPS)
 cache = {}
 def img(i):
