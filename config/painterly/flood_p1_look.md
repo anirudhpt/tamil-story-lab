@@ -6,6 +6,10 @@ The Karthigai Deepam painterly look (animation-pipeline, scripts/karthigai-deepa
 Painterly stylised 3D animation like the series Arcane: hand-painted textures over 3D forms, bold brush-stroke light, graphic shapes, cinematic lighting with strong rim light, volumetric god rays, deep shadows, rich teal-and-gold colour grade, shallow depth of field, drifting rain and spray. Composed as a tall vertical 9:16 film frame with the main figures in the middle band of the picture and clear margin at the top and bottom edges. Show only what the shot describes: never add buildings, lamps or onlookers that the shot does not ask for. Wherever people or buildings are part of the shot, they are present-day Chennai in Tamil Nadu, South India, in the December 2015 flood (flat-roofed concrete houses with terraces, coconut palms, lungi, banian, sari, Tamil faces). Nothing Western anywhere: no Greek or Roman columns, ruins or arches, no Gothic buildings, no churches, no European faces or hair. No text, no subtitles, no letterbox bars, no watermark.
 ```
 
+```define h3style
+Painterly stylised 3D animation like the series Arcane: hand-painted textures over 3D forms, bold brush-stroke light, graphic shapes, cinematic lighting with strong rim light, volumetric god rays, deep shadows, rich teal-and-gold colour grade, shallow depth of field, falling rain. The whole clip is one single continuous shot in the same place as <Picture 1>: the same setting, the same characters and the same camera position from the first frame to the last, and nothing new enters the picture. Tamil people and clothes. Every person has two arms and natural five-fingered hands.
+```
+
 ```define sheet
 A character model sheet on a plain warm-grey studio background: the same character shown three times side by side, a full-body side view, a full-body front view and a head-and-shoulders close-up, evenly lit, nothing else in the frame.
 ```
