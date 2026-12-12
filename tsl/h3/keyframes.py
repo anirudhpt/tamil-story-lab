@@ -57,10 +57,16 @@ def to_916(data):
     return img.resize((864, 1536), Image.LANCZOS)
 
 
+def small_ref(p):
+    """Refs go up as 576x1024 JPEGs: 2 MB PNG uploads kept getting dropped mid-upload."""
+    buf = io.BytesIO(); Image.open(p).convert('RGB').resize((576, 1024), Image.LANCZOS).save(buf, 'JPEG', quality=90)
+    return buf.getvalue()
+
+
 def gen_gemini(prompt, refs, key, model):
     parts = [{'text': prompt}]
     for p in refs:
-        parts.append({'inline_data': {'mime_type': 'image/png', 'data': base64.b64encode(Path(p).read_bytes()).decode()}})
+        parts.append({'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(small_ref(p)).decode()}})
     body = {'contents': [{'parts': parts}],
             'generationConfig': {'responseModalities': ['IMAGE'], 'imageConfig': {'aspectRatio': '9:16'}}}
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
@@ -79,7 +85,7 @@ def gen_gemini(prompt, refs, key, model):
 def gen_openai(prompt, refs, quality, model):
     key = {'Authorization': f'Bearer {os.environ["OPENAI_API_KEY"]}'}
     if refs:
-        files = [('image[]', (Path(p).name, open(p, 'rb'), 'image/png')) for p in refs]
+        files = [('image[]', (Path(p).stem + '.jpg', small_ref(p), 'image/jpeg')) for p in refs]
         r = requests.post('https://api.openai.com/v1/images/edits', timeout=600, headers=key, files=files,
                           data={'model': model, 'prompt': prompt, 'size': '1024x1536', 'quality': quality})
     else:
