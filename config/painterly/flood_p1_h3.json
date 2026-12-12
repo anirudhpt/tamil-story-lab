@@ -2,33 +2,39 @@
  {
   "id": "B01",
   "t0": 0.0,
-  "t1": 1.1,
+  "t1": 1.6,
+  "chars": [
+   "boat"
+  ],
+  "camera": "Top-down, locked, looking straight down into the boat from the terrace; seats in the middle band of the frame",
+  "desc": "Looking straight down from the terrace into the small blue fishing boat just below the parapet: its three narrow empty wooden seats, rain pooling in the bottom, and across the three seats fall four long shadows of people standing on the terrace above, cast by a torch behind them. The four shadows: a tall man slightly apart from a woman holding a baby and a small boy. Hook image: three seats, four shadows.",
+  "changed": true
+ },
+ {
+  "id": "B02",
+  "t0": 1.6,
+  "t1": 3.9,
   "chars": [
    "boat",
    "terrace"
   ],
-  "camera": "Point of view from the terrace, looking straight down over the wet parapet edge",
-  "desc": "Looking down from the dark terrace over its wet concrete parapet edge: far below on the black flood water, the small blue fishing boat waits, its headlamp glaring up into the rain. The boy's small hands grip the parapet at the bottom of the frame."
- },
- {
-  "id": "B02",
-  "t0": 1.1,
-  "t1": 3.9,
-  "chars": [
-   "boat"
-  ],
-  "camera": "Close-up, static",
-  "desc": "The three narrow wooden seats of the small blue boat, rain splashing on the planks, water close to the edge."
+  "camera": "Point of view from the terrace at a ten-year-old's height, looking down over the wet parapet edge",
+  "desc": "Looking down over the wet concrete parapet: the small blue fishing boat bobs just below, about one storey of black water under it, its headlamp glaring up into the lens through the rain. The boy's small hands grip the parapet in the lower-middle of the frame, clear of the bottom edge.",
+  "changed": true
  },
  {
   "id": "B03",
   "t0": 3.9,
   "t1": 5.55,
   "chars": [
-   "terrace"
+   "appa",
+   "amma",
+   "boy",
+   "boat"
   ],
-  "camera": "Low angle from the boat looking up",
-  "desc": "From the boat on the water, looking up at the terrace parapet: four dark figures, the father, the mother holding the baby, and the boy, stand in a row at the edge against the stormy sky, lit from below by the boat's headlamp, rain streaking through the light."
+  "camera": "Low angle from the boat looking up, figures in the middle band",
+  "desc": "From the boat on the water, looking up at the terrace parapet against the stormy sky, lit from below by the headlamp: the mother holding the baby and the boy stand huddled together; the father stands one step apart from them at the edge, holding the black torch. Three together, one apart. Rain streaks through the light.",
+  "changed": true
  },
  {
   "id": "B04",
@@ -37,10 +43,12 @@
   "chars": [
    "appa",
    "amma",
-   "boy"
+   "boy",
+   "terrace"
   ],
-  "camera": "Close-up, slow push-in",
-  "desc": "The father, the mother with the baby, and the boy pressed together, faces lit from below by a torch, rain pouring down. All three faces are fully inside the frame, none cut by the edge. They stand on the dry flat concrete terrace above the water, not in the water."
+  "camera": "Close-up, slow push-in, low angle",
+  "desc": "The mother with the baby and the boy pressed together, faces lit warm from below by the torch; the father's face at the edge of the group is half in darkness, outside the light. All faces inside the frame. They stand on the dry flat concrete terrace above the water.",
+  "changed": true
  },
  {
   "id": "B05",
@@ -49,8 +57,9 @@
   "chars": [
    "boy"
   ],
-  "camera": "Extreme close-up, static",
-  "desc": "The boy looks down at the boat below, rain on his face, breathing fast."
+  "camera": "Extreme close-up, static, the boy looks up and to frame-left",
+  "desc": "The boy, rain on his face, breathing fast, looks up at his father off-screen frame-left: a question in his eyes.",
+  "changed": true
  },
  {
   "id": "B06",
@@ -58,7 +67,8 @@
   "t1": 10.15,
   "chars": [],
   "camera": "Extreme wide, static",
-  "desc": "A whole Chennai suburb under brown flood water at night, rooftops and coconut palms sticking out, lightning lights the clouds."
+  "desc": "A whole Chennai suburb under brown flood water at night, rooftops and coconut palms sticking out, lightning lights the clouds.",
+  "changed": false
  },
  {
   "id": "B07",
@@ -66,7 +76,8 @@
   "t1": 12.6,
   "chars": [],
   "camera": "Close-up, static",
-  "desc": "Heavy rain hammering a black flood water surface at night, thousands of ripples, seen close. Only water and rain: no people, no figures, no buildings."
+  "desc": "Heavy rain hammering a black flood water surface at night, thousands of ripples, seen close. Only water and rain: no people, no figures, no buildings.",
+  "changed": false
  },
  {
   "id": "B08",
@@ -74,7 +85,8 @@
   "t1": 14.75,
   "chars": [],
   "camera": "Wide, static",
-  "desc": "A grey evening sky over Chennai rooftops, rain growing heavier, dark clouds rolling in."
+  "desc": "A grey evening sky over Chennai rooftops, rain growing heavier, dark clouds rolling in.",
+  "changed": false
  },
  {
   "id": "B09",
@@ -84,7 +96,8 @@
    "boy"
   ],
   "camera": "Wide, slow tracking",
-  "desc": "Evening: the boy walks home along a narrow residential street of small two-storey houses, light rain, puddles."
+  "desc": "Evening: the boy walks home along a narrow residential street of small two-storey houses, light rain, puddles.",
+  "changed": false
  },
  {
   "id": "B10",
@@ -94,15 +107,20 @@
    "boy"
   ],
   "camera": "Low close-up at ankle height",
-  "desc": "The boy's rubber slippers splash through ankle-deep brown rainwater flowing along the street."
+  "desc": "The boy's rubber slippers splash through ankle-deep brown rainwater flowing along the street.",
+  "changed": false
  },
  {
   "id": "B11",
   "t0": 21.0,
   "t1": 22.9,
-  "chars": [],
-  "camera": "Wide, static",
-  "desc": "Brown rainwater flows ankle-deep along a narrow street at dusk, past closed iron gates, rain falling."
+  "chars": [
+   "appa",
+   "amma"
+  ],
+  "camera": "Medium wide, static, warm dusk light",
+  "desc": "Flashback, the last ordinary moment: at the open front door of their small house the father laughs and shakes rainwater off his feet while the mother holds the baby in the doorway; behind them, hanging on a nail beside the door, a black rubber torch. Warm, safe, ankle-deep water in the street.",
+  "changed": true
  },
  {
   "id": "B12",
@@ -110,7 +128,8 @@
   "t1": 25.35,
   "chars": [],
   "camera": "Close-up, static",
-  "desc": "A round wall clock in a dark room shows ten o'clock; brown water laps against the wall just below it."
+  "desc": "A round wall clock in a dark room shows ten o'clock; brown water laps against the wall just below it.",
+  "changed": false
  },
  {
   "id": "B13",
@@ -118,7 +137,8 @@
   "t1": 26.3,
   "chars": [],
   "camera": "Macro close-up at floor level, static",
-  "desc": "Muddy flood water seeps in under a wooden front door."
+  "desc": "Muddy flood water seeps in under a wooden front door.",
+  "changed": false
  },
  {
   "id": "B14",
@@ -128,7 +148,8 @@
    "appa"
   ],
   "camera": "Medium shot, static",
-  "desc": "The father wades through waist-deep brown water in a dark living room, lifting a steel trunk above his head."
+  "desc": "The father wades through waist-deep brown water in a dark living room, lifting a steel trunk above his head.",
+  "changed": false
  },
  {
   "id": "B15",
@@ -136,7 +157,8 @@
   "t1": 29.7,
   "chars": [],
   "camera": "Close-up, static",
-  "desc": "A single ceiling bulb in a dark room flickers and goes out."
+  "desc": "A single ceiling bulb in a dark room flickers and goes out.",
+  "changed": false
  },
  {
   "id": "B16",
@@ -146,7 +168,8 @@
    "amma"
   ],
   "camera": "Close-up on hands",
-  "desc": "The mother presses the button of a dead mobile phone again and again; its screen stays dark."
+  "desc": "The mother presses the button of a dead mobile phone again and again; its screen stays dark.",
+  "changed": false
  },
  {
   "id": "B17",
@@ -157,7 +180,8 @@
    "amma"
   ],
   "camera": "Medium two-shot, static",
-  "desc": "In a dark flooded room the father holds up a torch beside the mother, both standing in the water."
+  "desc": "In a dark flooded room the father holds up a torch beside the mother, both standing in the water.",
+  "changed": false
  },
  {
   "id": "B18",
@@ -167,7 +191,8 @@
    "amma"
   ],
   "camera": "Extreme close-up",
-  "desc": "The six-month-old baby girl sleeps wrapped in a cream towel against the mother's shoulder, raindrops on the towel."
+  "desc": "The six-month-old baby girl sleeps wrapped in a cream towel against the mother's shoulder, raindrops on the towel.",
+  "changed": false
  },
  {
   "id": "B19",
@@ -177,7 +202,8 @@
    "boy"
   ],
   "camera": "Close-up, static, the boy looks straight into the lens",
-  "desc": "The boy in the torchlight, holding his mother's saree, turns and looks straight into the camera, wet hair, serious eyes."
+  "desc": "The boy in the torchlight, holding his mother's saree, turns and looks straight into the camera, wet hair, serious eyes.",
+  "changed": false
  },
  {
   "id": "B20",
@@ -186,8 +212,9 @@
   "chars": [
    "boy"
   ],
-  "camera": "Close-up, static",
-  "desc": "The boy shivers in the rain, water dripping from his hair. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "camera": "Close-up at the boy's height, static",
+  "desc": "Inside the dark flooded living room, the brown water that reached his father's waist reaches the ten-year-old boy's chest; he shivers, water dripping from his hair, holding his mother's saree. Not on the terrace yet.",
+  "changed": true
  },
  {
   "id": "B21",
@@ -196,10 +223,12 @@
   "chars": [
    "appa",
    "amma",
-   "boy"
+   "boy",
+   "terrace"
   ],
-  "camera": "Looking down a narrow outside staircase",
-  "desc": "The father leads the family up a narrow concrete outside staircase with an electric flashlight, the mother with the baby, the boy holding her saree; black flood water already covers the bottom three steps behind them."
+  "camera": "Locked frame: from the top of the narrow outside staircase looking straight down its length (the same frame is used again for B27 and B28); the staircase runs top to bottom of the tall frame",
+  "desc": "From the top of the narrow concrete outside staircase looking down: the father climbs towards camera with the torch, the mother with the baby and the boy behind; black flood water covers the bottom three steps. Clock shot 1 of 3.",
+  "changed": true
  },
  {
   "id": "B22",
@@ -212,7 +241,8 @@
    "terrace"
   ],
   "camera": "Wide, static",
-  "desc": "The four of them sit huddled under a torn blue tarpaulin on the terrace, the torch the only warm light."
+  "desc": "The four of them sit huddled under a torn blue tarpaulin on the terrace, the torch the only warm light.",
+  "changed": false
  },
  {
   "id": "B23",
@@ -222,17 +252,20 @@
    "appa"
   ],
   "camera": "Extreme close-up on the torch, static",
-  "desc": "The father's wet thumb on the switch of a black rubber battery flashlight, its beam cutting into the rain; only the hand and the torch fill the frame."
+  "desc": "The father's wet thumb on the switch of a black rubber battery flashlight, its beam cutting into the rain; only the hand and the torch fill the frame.",
+  "changed": false
  },
  {
   "id": "B24",
   "t0": 45.55,
   "t1": 46.9,
   "chars": [
-   "appa"
+   "appa",
+   "terrace"
   ],
-  "camera": "Medium close-up, slow push-in",
-  "desc": "The father smiles gently and speaks calmly, rain running down his face. They are on the flat concrete rooftop terrace of their house at night, flood water all around below. They stand on the dry flat concrete terrace above the water, not in the water."
+  "camera": "Medium close-up, low angle from the boy's height, slow push-in",
+  "desc": "The father, seen from below, smiles gently and speaks calmly, rain running down his face. They are on the flat concrete rooftop terrace at night, flood water all around below; they stand on the dry terrace, not in the water.",
+  "changed": true
  },
  {
   "id": "B25",
@@ -242,7 +275,8 @@
    "boy"
   ],
   "camera": "Close-up, static",
-  "desc": "The boy looks up at his father off-screen and slowly calms. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "desc": "The boy looks up at his father off-screen and slowly calms. They are on the flat concrete rooftop terrace of their house at night, flood water all around below.",
+  "changed": false
  },
  {
   "id": "B26",
@@ -251,8 +285,9 @@
   "chars": [
    "appa"
   ],
-  "camera": "Over-the-shoulder, slow pan",
-  "desc": "The father's torch beam sweeps across endless black flood water, rain glittering in the beam."
+  "camera": "Over-the-shoulder from behind the father at the boy's height, slow pan",
+  "desc": "The father's torch beam sweeps across endless black flood water, rain glittering in it; the beam is already weak and yellowing at the edges (the battery is running down).",
+  "changed": true
  },
  {
   "id": "B27",
@@ -261,8 +296,9 @@
   "chars": [
    "terrace"
   ],
-  "camera": "Close-up, static",
-  "desc": "Black flood water creeps up the last steps of the outside staircase towards the terrace."
+  "camera": "Locked frame: exactly the same staircase frame as B21, now empty",
+  "desc": "The same narrow outside staircase from the top, empty now: black flood water has climbed to two steps below the top. Clock shot 2 of 3.",
+  "changed": true
  },
  {
   "id": "B28",
@@ -271,8 +307,9 @@
   "chars": [
    "terrace"
   ],
-  "camera": "Close-up, static",
-  "desc": "Water spills over the edge of the terrace parapet, ripples spreading in the rain."
+  "camera": "Locked frame: exactly the same staircase frame as B21 and B27",
+  "desc": "The same staircase from the top: the water laps over the top step onto the edge of the terrace floor; a child's rubber slipper floats onto the concrete. The parapet itself stays dry above the water. Clock shot 3 of 3.",
+  "changed": true
  },
  {
   "id": "B29",
@@ -281,11 +318,11 @@
   "chars": [
    "appa",
    "amma",
-   "boy",
-   "terrace"
+   "boy"
   ],
-  "camera": "Wide, static",
-  "desc": "Deep night: the family sleeps huddled under the torn tarpaulin on the terrace, the torch switched off, only faint blue light."
+  "camera": "Medium, static, faint blue light",
+  "desc": "Deep night: the mother, baby and boy sleep huddled under the torn blue tarpaulin; the father sits awake outside it at the edge in the rain, apart, and his wet thumb clicks the dim yellow torch OFF to save the battery. Three together, one apart.",
+  "changed": true
  },
  {
   "id": "B30",
@@ -295,7 +332,8 @@
    "boy"
   ],
   "camera": "Close-up, static",
-  "desc": "In near darkness the boy suddenly turns his head towards a distant sound, eyes wide."
+  "desc": "In near darkness the boy suddenly turns his head towards a distant sound, eyes wide.",
+  "changed": false
  },
  {
   "id": "B31",
@@ -303,17 +341,19 @@
   "t1": 60.15,
   "chars": [],
   "camera": "Wide, static",
-  "desc": "Far away in the rain and darkness a single small headlamp appears between half-sunk houses."
+  "desc": "Far away in the rain and darkness a single small headlamp appears between half-sunk houses.",
+  "changed": false
  },
  {
   "id": "B32",
   "t0": 60.15,
   "t1": 61.95,
   "chars": [
-   "boat"
+   "boy"
   ],
-  "camera": "Wide, slow tracking",
-  "desc": "The small blue fishing boat pushes through the flood water between houses, water spraying off the bow."
+  "camera": "Close-up, static, at the boy's position on the terrace",
+  "desc": "The boy's face in the dark, a faint distant light growing on it; he slowly rises to his knees, hope in his eyes.",
+  "changed": true
  },
  {
   "id": "B33",
@@ -321,30 +361,38 @@
   "t1": 63.6,
   "chars": [
    "selvam",
-   "boat"
+   "boat",
+   "terrace"
   ],
-  "camera": "Medium shot, tracking with the boat, backlit",
-  "desc": "The fisherman steers the outboard motor of the blue boat, seen only as a dark silhouette behind the glare of his own headlamp; his face cannot be seen yet, rain flying through the beam."
+  "camera": "Point of view from the terrace, static, the light comes straight at camera",
+  "desc": "From the terrace: a single headlamp comes straight towards camera through the rain between half-sunk houses; behind its glare the boat and its driver are only a dark faceless shape.",
+  "changed": true
  },
  {
   "id": "B34",
   "t0": 63.6,
   "t1": 65.7,
   "chars": [
-   "selvam"
+   "appa",
+   "boat",
+   "terrace"
   ],
-  "camera": "Point of view, slow push forward",
-  "desc": "The fisherman's headlamp beam searches through falling rain and finds a terrace with people waving."
+  "camera": "From behind and below the father at the boy's height, static",
+  "desc": "The father stands at the parapet swinging the torch in big arcs over his head to signal; out on the water the boat's headlamp beam swings up and finds them, flooding the terrace with white light. The torch is a signal.",
+  "changed": true
  },
  {
   "id": "B35",
   "t0": 65.7,
   "t1": 67.6,
   "chars": [
-   "selvam"
+   "selvam",
+   "boat",
+   "terrace"
   ],
-  "camera": "Medium close-up, slow push-in",
-  "desc": "The fisherman looks up at the terrace, his headlamp lighting the rain, a kind but tired face."
+  "camera": "High angle from the terrace looking down, medium close-up",
+  "desc": "Seen from the terrace above: the fisherman in the boat just below lowers his headlamp and looks up; for the first time we see his face, kind but exhausted, rain running off it.",
+  "changed": true
  },
  {
   "id": "B36",
@@ -355,38 +403,44 @@
    "boat",
    "terrace"
   ],
-  "camera": "Wide, static",
-  "desc": "The blue boat pulls up alongside the flooded terrace; the fisherman grabs the parapet with one hand."
+  "camera": "Close-up on the parapet edge from the boy's position, static (rhymes with B02's hands)",
+  "desc": "The fisherman's big wet hand slaps onto the parapet edge and grips it, the bow of the blue boat bumping the wall just below.",
+  "changed": true
  },
  {
   "id": "B37",
   "t0": 68.7,
-  "t1": 70.4,
-  "chars": [
-   "selvam"
-  ],
-  "camera": "Close-up, static",
-  "desc": "The fisherman shouts urgently up at the family, rain streaming over his face and headlamp."
- },
- {
-  "id": "B38",
-  "t0": 70.4,
   "t1": 72.1,
   "chars": [
-   "selvam"
+   "selvam",
+   "boat",
+   "terrace"
   ],
-  "camera": "Medium shot, static",
-  "desc": "The fisherman waves the family down urgently with one arm, the other on the motor."
+  "camera": "High angle from the terrace down to the boat, static, headlamp flaring into lens",
+  "desc": "From the terrace looking down: the fisherman in the boat shouts urgently up at the family and waves them down with one arm, the other on the motor, rain streaming over his face and headlamp.",
+  "changed": true
  },
  {
   "id": "B39",
   "t0": 72.1,
-  "t1": 74.0,
+  "t1": 73.35,
   "chars": [
    "selvam"
   ],
-  "camera": "Medium shot, static",
-  "desc": "The fisherman holds up three fingers towards the family."
+  "camera": "Extreme close-up, static, hand fills the frame",
+  "desc": "The fisherman's hand thrust up into the beam of his own headlamp, three fingers raised, rain pouring through the light; only the hand and the three fingers fill the frame.",
+  "changed": true
+ },
+ {
+  "id": "B38",
+  "t0": 73.35,
+  "t1": 74.0,
+  "chars": [
+   "boy"
+  ],
+  "camera": "Close-up, static, the boy's eyes turn up to frame-left",
+  "desc": "The boy's face: his eyes move from the three fingers below up to his father beside him, off-screen frame-left. He understands first.",
+  "changed": true
  },
  {
   "id": "B40",
@@ -395,8 +449,9 @@
   "chars": [
    "boat"
   ],
-  "camera": "High angle looking straight down into the boat",
-  "desc": "Looking straight down into the small blue boat from the terrace above: its three narrow empty wooden seats, rain pooling in the bottom, and across them fall the long shadows of four people standing on the terrace above, cast by a torch behind them."
+  "camera": "Top-down, locked: exactly the same frame as B01",
+  "desc": "Looking straight down into the small blue boat from the terrace: three empty seats, rain pooling; four shadows lie across them as in the opening, then the tallest shadow, the father's, slowly slides back off the seats and out of the boat, leaving three.",
+  "changed": true
  },
  {
   "id": "B42",
@@ -406,7 +461,8 @@
    "amma"
   ],
   "camera": "Close-up, static",
-  "desc": "The mother's face, tears mixing with the rain."
+  "desc": "The mother's face, tears mixing with the rain.",
+  "changed": false
  },
  {
   "id": "B43",
@@ -417,7 +473,8 @@
    "appa"
   ],
   "camera": "Extreme close-up on two hands, static, held",
-  "desc": "The mother's hand grips the father's hand tightly in the rain and will not let go; her knuckles pale, his thumb gently stroking hers. Only the two hands, rain falling on them."
+  "desc": "The mother's hand grips the father's hand tightly in the rain and will not let go; her knuckles pale, his thumb gently stroking hers. Only the two hands, rain falling on them.",
+  "changed": false
  },
  {
   "id": "B45",
@@ -428,7 +485,8 @@
    "amma"
   ],
   "camera": "Medium close-up, static",
-  "desc": "The father gently places the baby girl into the mother's arms."
+  "desc": "The father gently places the baby girl into the mother's arms.",
+  "changed": false
  },
  {
   "id": "B46",
@@ -439,7 +497,8 @@
    "boat"
   ],
   "camera": "Medium shot, static",
-  "desc": "The mother steps down into the small blue boat holding the baby."
+  "desc": "The mother steps down into the small blue boat holding the baby.",
+  "changed": false
  },
  {
   "id": "B47",
@@ -448,10 +507,12 @@
   "chars": [
    "appa",
    "boy",
-   "boat"
+   "boat",
+   "terrace"
   ],
-  "camera": "Medium shot, static",
-  "desc": "The father lifts the boy under the arms and sets him on the wooden seat of the blue boat."
+  "camera": "Subjective, the boy's point of view, close",
+  "desc": "The father's face fills the frame close above, rain dripping, as he lowers the boy down into the boat; his face rises and recedes upwards as the boy is set down below the parapet.",
+  "changed": true
  },
  {
   "id": "B48",
@@ -459,10 +520,13 @@
   "t1": 92.95,
   "chars": [
    "appa",
-   "boy"
+   "boy",
+   "boat",
+   "terrace"
   ],
   "camera": "Extreme close-up, profile",
-  "desc": "The father leans close and whispers into the boy's ear. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "desc": "The father kneels at the parapet and leans down to whisper into the ear of the boy, who sits in the boat just below the wall. Rain on both faces.",
+  "changed": true
  },
  {
   "id": "B49",
@@ -472,7 +536,8 @@
    "appa"
   ],
   "camera": "Close-up on the torch",
-  "desc": "The father's wet thumb rests on the switch of a black rubber torch held up in the rain. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "desc": "The father's wet thumb rests on the switch of a black rubber torch held up in the rain. They are on the flat concrete rooftop terrace of their house at night, flood water all around below.",
+  "changed": false
  },
  {
   "id": "B50",
@@ -481,8 +546,9 @@
   "chars": [
    "appa"
   ],
-  "camera": "Extreme close-up on the eyes",
-  "desc": "The father's eyes, steady and loving, rain dripping from his brows. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "camera": "Extreme close-up on the eyes, low angle from the boat",
+  "desc": "The father's eyes seen from below, steady and loving, rain dripping from his brows.",
+  "changed": true
  },
  {
   "id": "B51",
@@ -492,7 +558,8 @@
    "boy"
   ],
   "camera": "Close-up, static",
-  "desc": "The boy listens, eyes wide and wet. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "desc": "The boy listens, eyes wide and wet. They are on the flat concrete rooftop terrace of their house at night, flood water all around below.",
+  "changed": false
  },
  {
   "id": "B52",
@@ -502,28 +569,34 @@
    "boy"
   ],
   "camera": "Close-up, static",
-  "desc": "The boy nods slowly, lips pressed together, holding back tears. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "desc": "The boy nods slowly, lips pressed together, holding back tears. They are on the flat concrete rooftop terrace of their house at night, flood water all around below.",
+  "changed": false
  },
  {
   "id": "B53",
   "t0": 101.75,
   "t1": 103.4,
   "chars": [
-   "selvam",
-   "boat"
+   "appa",
+   "boat",
+   "terrace"
   ],
-  "camera": "Wide from behind, static",
-  "desc": "The blue boat pulls away from the terrace into the dark, the fisherman at the motor."
+  "camera": "The boy's point of view from the boat, static; the terrace frame-left",
+  "desc": "From the boat: the father's hand pushes the bow away from the parapet and lets go; a strip of black water widens between the boat and the wall. The terrace is on the left of frame.",
+  "changed": true
  },
  {
   "id": "B54",
   "t0": 103.4,
   "t1": 104.85,
   "chars": [
-   "boy"
+   "boy",
+   "boat",
+   "terrace"
   ],
-  "camera": "Close-up, static",
-  "desc": "On the moving boat the boy turns to look back over his shoulder."
+  "camera": "Close-up, static: the boy in the boat looks back over his right shoulder towards frame-left (same framing as B58)",
+  "desc": "On the moving boat the boy turns to look back over his shoulder towards the terrace, his face faintly lit by the torch behind.",
+  "changed": true
  },
  {
   "id": "B55",
@@ -533,8 +606,9 @@
    "appa",
    "terrace"
   ],
-  "camera": "Wide from the moving boat, slow pull-back",
-  "desc": "The father stands alone on the dark terrace, getting smaller in the rain."
+  "camera": "Wide from the moving boat, slow pull-back; the terrace frame-left",
+  "desc": "The father stands alone on the dark terrace on the left of frame, getting smaller in the rain, the torch in his hand.",
+  "changed": true
  },
  {
   "id": "B56",
@@ -544,7 +618,8 @@
    "terrace"
   ],
   "camera": "Wide, static, deep darkness",
-  "desc": "Far away in the rain on a dark rooftop, a small torch light flashes on and off, three slow flashes."
+  "desc": "Far away in the rain on a dark rooftop, a small torch light flashes on and off, three slow flashes.",
+  "changed": false
  },
  {
   "id": "B57",
@@ -554,27 +629,31 @@
    "boy"
   ],
   "camera": "Extreme close-up",
-  "desc": "The boy's wet face, faint light flickering on it three times."
+  "desc": "The boy's wet face, faint light flickering on it three times.",
+  "changed": false
  },
  {
   "id": "B58",
   "t0": 114.65,
   "t1": 118.05,
   "chars": [
-   "boy"
+   "boy",
+   "boat"
   ],
-  "camera": "Close-up, very slow push-in",
-  "desc": "On the moving boat the boy looks back over his shoulder into the darkness behind, searching, waiting; we do not see what he sees. Rain on his face, the boat's headlamp a faint rim light."
+  "camera": "Close-up, static: exactly the same framing as B54",
+  "desc": "On the moving boat the boy looks back over his shoulder towards frame-left into the darkness, searching, waiting; now no light at all falls on his face. We do not see what he sees.",
+  "changed": true
  },
  {
   "id": "B59",
   "t0": 118.05,
   "t1": 121.85,
   "chars": [
-   "terrace"
+   "boy"
   ],
   "camera": "Wide, static, deep darkness, the same view as the torch-flash shot",
-  "desc": "Far away across the black flood water, the dark outline of the family's rooftop and its water tank, exactly where the torch flashed before; now there is no light on it at all, only rain."
+  "desc": "Far away across the black flood water, the dark outline of the family's rooftop and its water tank, exactly where the torch flashed before; now there is no light on it at all, only rain.",
+  "changed": false
  },
  {
   "id": "B62",
@@ -582,6 +661,7 @@
   "t1": 125.6,
   "chars": [],
   "camera": "Wide, static",
-  "desc": "Black water and falling rain in complete darkness."
+  "desc": "Black water and falling rain in complete darkness.",
+  "changed": false
  }
 ]

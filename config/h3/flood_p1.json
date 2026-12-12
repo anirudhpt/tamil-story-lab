@@ -48,683 +48,603 @@
   {
    "id": "B01",
    "t": 0.0,
+   "dur": 1.6,
+   "camera": "Top-down, locked, looking straight down into the boat from the terrace; seats in the middle band of the frame",
    "refs": [
-    "boat",
-    "terrace"
-   ],
-   "camera": "Point of view from the terrace, looking straight down over the wet parapet edge",
-   "prompt": "A small blue fishing boat {boat} with a headlamp idles beside the flooded terrace {terrace}, black water all around, pouring rain.",
-   "render_s": 5,
-   "dur": 1.1
+    "boat"
+   ]
   },
   {
    "id": "B02",
-   "t": 1.1,
+   "t": 1.6,
+   "dur": 2.3,
+   "camera": "Point of view from the terrace at a ten-year-old's height, looking down over the wet parapet edge",
    "refs": [
-    "boat"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The three narrow wooden seats of the small blue boat {boat}, rain splashing on the planks, water close to the edge.",
-   "render_s": 5,
-   "dur": 2.8
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B03",
    "t": 3.9,
+   "dur": 1.65,
+   "camera": "Low angle from the boat looking up, figures in the middle band",
    "refs": [
-    "terrace"
-   ],
-   "camera": "Low angle from the boat looking up",
-   "prompt": "Four small figures stand huddled together on the dark flooded terrace {terrace} in the pouring rain.",
-   "render_s": 5,
-   "dur": 1.65
+    "appa",
+    "amma",
+    "boy",
+    "boat"
+   ]
   },
   {
    "id": "B04",
    "t": 5.55,
+   "dur": 1.4,
+   "camera": "Close-up, slow push-in, low angle",
    "refs": [
     "appa",
     "amma",
-    "boy"
-   ],
-   "camera": "Close-up, slow push-in",
-   "prompt": "The father {appa}, the mother {amma} with the baby, and the boy {boy} pressed together, faces lit from below by a torch, rain pouring down.",
-   "render_s": 5,
-   "dur": 1.4
+    "boy",
+    "terrace"
+   ]
   },
   {
    "id": "B05",
    "t": 6.95,
+   "dur": 1.25,
+   "camera": "Extreme close-up, static, the boy looks up and to frame-left",
    "refs": [
     "boy"
-   ],
-   "camera": "Extreme close-up, static",
-   "prompt": "The boy {boy} looks down at the boat below, rain on his face, breathing fast.",
-   "render_s": 5,
-   "dur": 1.25
+   ]
   },
   {
    "id": "B06",
    "t": 8.2,
-   "refs": [],
-   "camera": "Extreme wide, static",
-   "prompt": "A whole Chennai suburb under brown flood water at night, rooftops and coconut palms sticking out, lightning lights the clouds.",
-   "render_s": 5,
    "dur": 1.95,
+   "camera": "Extreme wide, static",
+   "refs": [],
    "card": "பாகம் 1/3"
   },
   {
    "id": "B07",
    "t": 10.15,
-   "refs": [],
+   "dur": 2.45,
    "camera": "Close-up, static",
-   "prompt": "Heavy rain hammering a black flood water surface at night, thousands of ripples.",
-   "render_s": 5,
-   "dur": 2.45
+   "refs": []
   },
   {
    "id": "B08",
    "t": 12.6,
-   "refs": [],
+   "dur": 2.15,
    "camera": "Wide, static",
-   "prompt": "A grey evening sky over Chennai rooftops, rain growing heavier, dark clouds rolling in.",
-   "render_s": 5,
-   "dur": 2.15
+   "refs": [],
+   "card": "டிசம்பர் 1, 2015 · முடிச்சூர்"
   },
   {
-   "t": 14.75,
-   "refs": [
-    "boy"
-   ],
-   "camera": "Wide, slow tracking",
-   "prompt": "Evening: the boy {boy} walks home along a narrow residential street of small two-storey houses, light rain, puddles.",
    "id": "B09",
-   "render_s": 5,
-   "dur": 4.2
-  },
-  {
-   "t": 18.95,
+   "t": 14.75,
+   "dur": 4.2,
+   "camera": "Wide, slow tracking",
    "refs": [
     "boy"
-   ],
-   "camera": "Low close-up at ankle height",
-   "prompt": "The boy's {boy} rubber slippers splash through ankle-deep brown rainwater flowing along the street.",
-   "id": "B10",
-   "render_s": 5,
-   "dur": 2.05
+   ]
   },
   {
-   "t": 21.0,
-   "refs": [],
-   "camera": "Wide, static",
-   "prompt": "Brown rainwater flows ankle-deep along a narrow street at dusk, past closed iron gates, rain falling.",
+   "id": "B10",
+   "t": 18.95,
+   "dur": 2.05,
+   "camera": "Low close-up at ankle height",
+   "refs": [
+    "boy"
+   ]
+  },
+  {
    "id": "B11",
-   "render_s": 5,
-   "dur": 1.9
+   "t": 21.0,
+   "dur": 1.9,
+   "camera": "Medium wide, static, warm dusk light",
+   "refs": [
+    "appa",
+    "amma"
+   ]
   },
   {
    "id": "B12",
    "t": 22.9,
-   "refs": [],
+   "dur": 2.45,
    "camera": "Close-up, static",
-   "prompt": "A round wall clock in a dark room shows ten o'clock; brown water laps against the wall just below it.",
-   "render_s": 5,
-   "dur": 2.45
+   "refs": []
   },
   {
    "id": "B13",
    "t": 25.35,
-   "refs": [],
+   "dur": 0.95,
    "camera": "Macro close-up at floor level, static",
-   "prompt": "Muddy flood water seeps in under a wooden front door.",
-   "render_s": 5,
-   "dur": 0.95
+   "refs": []
   },
   {
    "id": "B14",
    "t": 26.3,
+   "dur": 2.0,
+   "camera": "Medium shot, static",
    "refs": [
     "appa"
-   ],
-   "camera": "Medium shot, static",
-   "prompt": "The father {appa} wades through waist-deep brown water in a dark living room, lifting a steel trunk above his head.",
-   "render_s": 5,
-   "dur": 2.0
+   ]
   },
   {
-   "t": 28.3,
-   "refs": [],
-   "camera": "Close-up, static",
-   "prompt": "A single ceiling bulb in a dark room flickers and goes out.",
    "id": "B15",
-   "render_s": 5,
-   "dur": 1.4
+   "t": 28.3,
+   "dur": 1.4,
+   "camera": "Close-up, static",
+   "refs": []
   },
   {
    "id": "B16",
    "t": 29.7,
+   "dur": 2.2,
+   "camera": "Close-up on hands",
    "refs": [
     "amma"
-   ],
-   "camera": "Close-up on hands",
-   "prompt": "The mother {amma} presses the button of a dead mobile phone again and again; its screen stays dark.",
-   "render_s": 5,
-   "dur": 2.2
+   ]
   },
   {
+   "id": "B17",
    "t": 31.9,
+   "dur": 1.65,
+   "camera": "Medium two-shot, static",
    "refs": [
     "appa",
     "amma"
-   ],
-   "camera": "Medium two-shot, static",
-   "prompt": "In a dark flooded room the father {appa} holds up a torch beside the mother {amma}, both standing in the water.",
-   "id": "B17",
-   "render_s": 5,
-   "dur": 1.65
+   ]
   },
   {
    "id": "B18",
    "t": 33.55,
+   "dur": 2.4,
+   "camera": "Extreme close-up",
    "refs": [
     "amma"
-   ],
-   "camera": "Extreme close-up",
-   "prompt": "The six-month-old baby girl sleeps wrapped in a cream towel against the mother's {amma} shoulder, raindrops on the towel.",
-   "render_s": 5,
-   "dur": 2.4
+   ]
   },
   {
+   "id": "B19",
    "t": 35.95,
+   "dur": 1.35,
+   "camera": "Close-up, static, the boy looks straight into the lens",
    "refs": [
     "boy"
-   ],
-   "camera": "Close-up, static, the boy looks straight into the lens",
-   "prompt": "The boy {boy} in the torchlight, holding his mother's saree.",
-   "id": "B19",
-   "render_s": 5,
-   "dur": 1.35
+   ]
   },
   {
    "id": "B20",
    "t": 37.3,
+   "dur": 2.25,
+   "camera": "Close-up at the boy's height, static",
    "refs": [
     "boy"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The boy {boy} shivers in the rain, water dripping from his hair.",
-   "render_s": 5,
-   "dur": 2.25
+   ]
   },
   {
    "id": "B21",
    "t": 39.55,
+   "dur": 1.45,
+   "camera": "Locked frame: from the top of the narrow outside staircase looking straight down its length (the same frame is used again for B27 and B28); the staircase runs top to bottom of the tall frame",
    "refs": [
     "appa",
     "amma",
-    "boy"
-   ],
-   "camera": "Looking down a narrow outside staircase",
-   "prompt": "The father {appa} leads the family up a narrow concrete staircase with a torch, the mother {amma} with the baby, the boy {boy} holding her saree; water rising behind them.",
-   "render_s": 5,
-   "dur": 1.45
+    "boy",
+    "terrace"
+   ]
   },
   {
    "id": "B22",
    "t": 41.0,
+   "dur": 2.0,
+   "camera": "Wide, static",
    "refs": [
     "appa",
     "amma",
     "boy",
     "terrace"
-   ],
-   "camera": "Wide, static",
-   "prompt": "The four of them sit huddled under a torn blue tarpaulin on the terrace {terrace}, the torch the only warm light.",
-   "render_s": 5,
-   "dur": 2.0
+   ]
   },
   {
+   "id": "B23",
    "t": 43.0,
+   "dur": 2.55,
+   "camera": "Extreme close-up on the torch, static",
    "refs": [
     "appa"
-   ],
-   "camera": "Extreme close-up on the torch, static",
-   "prompt": "The father's {appa} hand grips a black rubber torch, its beam cutting through the rain.",
-   "id": "B23",
-   "render_s": 5,
-   "dur": 2.55
+   ]
   },
   {
    "id": "B24",
    "t": 45.55,
+   "dur": 1.35,
+   "camera": "Medium close-up, low angle from the boy's height, slow push-in",
    "refs": [
-    "appa"
-   ],
-   "camera": "Medium close-up, slow push-in",
-   "prompt": "The father {appa} smiles gently and speaks calmly, rain running down his face.",
-   "render_s": 5,
-   "dur": 1.35
+    "appa",
+    "terrace"
+   ]
   },
   {
    "id": "B25",
    "t": 46.9,
+   "dur": 2.1,
+   "camera": "Close-up, static",
    "refs": [
     "boy"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The boy {boy} looks up at his father off-screen and slowly calms.",
-   "render_s": 5,
-   "dur": 2.1
+   ]
   },
   {
    "id": "B26",
    "t": 49.0,
+   "dur": 1.05,
+   "camera": "Over-the-shoulder from behind the father at the boy's height, slow pan",
    "refs": [
     "appa"
-   ],
-   "camera": "Over-the-shoulder, slow pan",
-   "prompt": "The father's {appa} torch beam sweeps across endless black flood water, rain glittering in the beam.",
-   "render_s": 5,
-   "dur": 1.05
+   ]
   },
   {
    "id": "B27",
    "t": 50.05,
+   "dur": 2.0,
+   "camera": "Locked frame: exactly the same staircase frame as B21, now empty",
    "refs": [
     "terrace"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "Black flood water creeps up the last steps of the outside staircase towards the terrace {terrace}.",
-   "render_s": 5,
-   "dur": 2.0
+   ]
   },
   {
    "id": "B28",
    "t": 52.05,
+   "dur": 2.2,
+   "camera": "Locked frame: exactly the same staircase frame as B21 and B27",
    "refs": [
     "terrace"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "Water spills over the edge of the terrace parapet {terrace}, ripples spreading in the rain.",
-   "render_s": 5,
-   "dur": 2.2
+   ]
   },
   {
+   "id": "B29",
    "t": 54.25,
+   "dur": 2.25,
+   "camera": "Medium, static, faint blue light",
    "refs": [
     "appa",
     "amma",
-    "boy",
-    "terrace"
-   ],
-   "camera": "Wide, static",
-   "prompt": "Deep night: the family sleeps huddled under the torn tarpaulin on the terrace {terrace}, the torch switched off, only faint blue light.",
-   "id": "B29",
-   "render_s": 5,
-   "dur": 2.25
+    "boy"
+   ]
   },
   {
    "id": "B30",
    "t": 56.5,
+   "dur": 1.8,
+   "camera": "Close-up, static",
    "refs": [
     "boy"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "In near darkness the boy {boy} suddenly turns his head towards a distant sound, eyes wide.",
-   "render_s": 5,
-   "dur": 1.8
+   ]
   },
   {
    "id": "B31",
    "t": 58.3,
-   "refs": [],
+   "dur": 1.85,
    "camera": "Wide, static",
-   "prompt": "Far away in the rain and darkness a single small headlamp appears between half-sunk houses.",
-   "render_s": 5,
-   "dur": 1.85
+   "refs": []
   },
   {
    "id": "B32",
    "t": 60.15,
+   "dur": 1.8,
+   "camera": "Close-up, static, at the boy's position on the terrace",
    "refs": [
-    "boat"
-   ],
-   "camera": "Wide, slow tracking",
-   "prompt": "The small blue fishing boat {boat} pushes through the flood water between houses, water spraying off the bow.",
-   "render_s": 5,
-   "dur": 1.8
+    "boy"
+   ]
   },
   {
    "id": "B33",
    "t": 61.95,
-   "refs": [
-    "selvam",
-    "boat"
-   ],
-   "camera": "Medium shot, tracking with the boat, backlit",
-   "prompt": "The fisherman {selvam} steers the outboard motor of the blue boat {boat}, headlamp beam cutting through the heavy rain.",
-   "render_s": 5,
-   "dur": 1.65
-  },
-  {
-   "id": "B34",
-   "t": 63.6,
-   "refs": [
-    "selvam"
-   ],
-   "camera": "Point of view, slow push forward",
-   "prompt": "The fisherman's {selvam} headlamp beam searches through falling rain and finds a terrace with people waving.",
-   "render_s": 5,
-   "dur": 2.1
-  },
-  {
-   "t": 65.7,
-   "refs": [
-    "selvam"
-   ],
-   "camera": "Medium close-up, slow push-in",
-   "prompt": "The fisherman {selvam} looks up at the terrace, his headlamp lighting the rain, a kind but tired face.",
-   "id": "B35",
-   "render_s": 5,
-   "dur": 1.9
-  },
-  {
-   "id": "B36",
-   "t": 67.6,
+   "dur": 1.65,
+   "camera": "Point of view from the terrace, static, the light comes straight at camera",
    "refs": [
     "selvam",
     "boat",
     "terrace"
-   ],
-   "camera": "Wide, static",
-   "prompt": "The blue boat {boat} pulls up alongside the flooded terrace {terrace}; the fisherman {selvam} grabs the parapet with one hand.",
-   "render_s": 5,
-   "dur": 1.1
+   ]
+  },
+  {
+   "id": "B34",
+   "t": 63.6,
+   "dur": 2.1,
+   "camera": "From behind and below the father at the boy's height, static",
+   "refs": [
+    "appa",
+    "boat",
+    "terrace"
+   ]
+  },
+  {
+   "id": "B35",
+   "t": 65.7,
+   "dur": 1.9,
+   "camera": "High angle from the terrace looking down, medium close-up",
+   "refs": [
+    "selvam",
+    "boat",
+    "terrace"
+   ]
+  },
+  {
+   "id": "B36",
+   "t": 67.6,
+   "dur": 1.1,
+   "camera": "Close-up on the parapet edge from the boy's position, static (rhymes with B02's hands)",
+   "refs": [
+    "selvam",
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B37",
    "t": 68.7,
+   "dur": 3.4,
+   "camera": "High angle from the terrace down to the boat, static, headlamp flaring into lens",
    "refs": [
-    "selvam"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The fisherman {selvam} shouts urgently up at the family, rain streaming over his face and headlamp.",
-   "render_s": 5,
-   "dur": 1.7
-  },
-  {
-   "t": 70.4,
-   "refs": [
-    "selvam"
-   ],
-   "camera": "Medium shot, static",
-   "prompt": "The fisherman {selvam} waves the family down urgently with one arm, the other on the motor.",
-   "id": "B38",
-   "render_s": 5,
-   "dur": 1.7
+    "selvam",
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B39",
    "t": 72.1,
+   "dur": 1.25,
+   "camera": "Extreme close-up, static, hand fills the frame",
    "refs": [
     "selvam"
-   ],
-   "camera": "Medium shot, static",
-   "prompt": "The fisherman {selvam} holds up three fingers towards the family.",
-   "render_s": 5,
-   "dur": 1.9
+   ]
+  },
+  {
+   "id": "B38",
+   "t": 73.35,
+   "dur": 0.65,
+   "camera": "Close-up, static, the boy's eyes turn up to frame-left",
+   "refs": [
+    "boy"
+   ]
   },
   {
    "id": "B40",
    "t": 74.0,
+   "dur": 3.3,
+   "camera": "Top-down, locked: exactly the same frame as B01",
    "refs": [
     "boat"
-   ],
-   "camera": "High angle looking straight down into the boat",
-   "prompt": "The small blue boat {boat} sits low in the water, its three narrow seats, the rain filling its bottom.",
-   "render_s": 5,
-   "dur": 3.3
+   ]
   },
   {
    "id": "B42",
    "t": 77.3,
+   "dur": 2.25,
+   "camera": "Close-up, static",
    "refs": [
     "amma"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The mother's {amma} face, tears mixing with the rain.",
-   "render_s": 5,
-   "dur": 2.25
+   ]
   },
   {
    "id": "B43",
    "t": 79.55,
+   "dur": 4.55,
+   "camera": "Extreme close-up on two hands, static, held",
    "refs": [
     "amma",
     "appa"
-   ],
-   "camera": "Extreme close-up on two hands, static, held",
-   "prompt": "The mother's {amma} hand grips the father's {appa} hand tightly and will not let go.",
-   "render_s": 5,
-   "dur": 4.55
+   ]
   },
   {
    "id": "B45",
    "t": 84.1,
+   "dur": 1.7,
+   "camera": "Medium close-up, static",
    "refs": [
     "appa",
     "amma"
-   ],
-   "camera": "Medium close-up, static",
-   "prompt": "The father {appa} gently places the baby girl into the mother's {amma} arms.",
-   "render_s": 5,
-   "dur": 1.7
+   ]
   },
   {
    "id": "B46",
    "t": 85.8,
+   "dur": 1.55,
+   "camera": "Medium shot, static",
    "refs": [
     "amma",
     "boat"
-   ],
-   "camera": "Medium shot, static",
-   "prompt": "The mother {amma} steps down into the small blue boat {boat} holding the baby.",
-   "render_s": 5,
-   "dur": 1.55
+   ]
   },
   {
    "id": "B47",
    "t": 87.35,
+   "dur": 3.3,
+   "camera": "Subjective, the boy's point of view, close",
    "refs": [
     "appa",
     "boy",
-    "boat"
-   ],
-   "camera": "Medium shot, static",
-   "prompt": "The father {appa} lifts the boy {boy} under the arms and sets him on the wooden seat of the blue boat {boat}.",
-   "render_s": 5,
-   "dur": 3.3
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B48",
    "t": 90.65,
+   "dur": 2.3,
+   "camera": "Extreme close-up, profile",
    "refs": [
     "appa",
-    "boy"
-   ],
-   "camera": "Extreme close-up, profile",
-   "prompt": "The father {appa} leans close and whispers into the boy's {boy} ear.",
-   "render_s": 5,
-   "dur": 2.3
+    "boy",
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B49",
    "t": 92.95,
+   "dur": 2.45,
+   "camera": "Close-up on the torch",
    "refs": [
     "appa"
-   ],
-   "camera": "Close-up on the torch",
-   "prompt": "The father's {appa} wet thumb rests on the switch of a black rubber torch held up in the rain.",
-   "render_s": 5,
-   "dur": 2.45
+   ]
   },
   {
    "id": "B50",
    "t": 95.4,
+   "dur": 1.45,
+   "camera": "Extreme close-up on the eyes, low angle from the boat",
    "refs": [
     "appa"
-   ],
-   "camera": "Extreme close-up on the eyes",
-   "prompt": "The father's {appa} eyes, steady and loving, rain dripping from his brows.",
-   "render_s": 5,
-   "dur": 1.45
+   ]
   },
   {
    "id": "B51",
    "t": 96.85,
+   "dur": 3.1,
+   "camera": "Close-up, static",
    "refs": [
     "boy"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The boy {boy} listens, eyes wide and wet.",
-   "render_s": 5,
-   "dur": 3.1
+   ]
   },
   {
    "id": "B52",
    "t": 99.95,
+   "dur": 1.8,
+   "camera": "Close-up, static",
    "refs": [
     "boy"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The boy {boy} nods slowly, lips pressed together, holding back tears.",
-   "render_s": 5,
-   "dur": 1.8
+   ]
   },
   {
    "id": "B53",
    "t": 101.75,
+   "dur": 1.65,
+   "camera": "The boy's point of view from the boat, static; the terrace frame-left",
    "refs": [
-    "selvam",
-    "boat"
-   ],
-   "camera": "Wide from behind, static",
-   "prompt": "The blue boat {boat} pulls away from the terrace into the dark, the fisherman {selvam} at the motor.",
-   "render_s": 5,
-   "dur": 1.65
+    "appa",
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B54",
    "t": 103.4,
+   "dur": 1.45,
+   "camera": "Close-up, static: the boy in the boat looks back over his right shoulder towards frame-left (same framing as B58)",
    "refs": [
-    "boy"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "On the moving boat the boy {boy} turns to look back over his shoulder.",
-   "render_s": 5,
-   "dur": 1.45
+    "boy",
+    "boat",
+    "terrace"
+   ]
   },
   {
    "id": "B55",
    "t": 104.85,
+   "dur": 3.85,
+   "camera": "Wide from the moving boat, slow pull-back; the terrace frame-left",
    "refs": [
     "appa",
     "terrace"
-   ],
-   "camera": "Wide from the moving boat, slow pull-back",
-   "prompt": "The father {appa} stands alone on the dark terrace {terrace}, getting smaller in the rain.",
-   "render_s": 5,
-   "dur": 3.85
+   ]
   },
   {
    "id": "B56",
    "t": 108.7,
+   "dur": 1.15,
+   "camera": "Wide, static, deep darkness",
    "refs": [
     "terrace"
    ],
-   "camera": "Wide, static, deep darkness",
-   "prompt": "Far away in the rain on a dark rooftop {terrace}, a small torch light flashes on and off, three slow flashes.",
-   "render_s": 7,
-   "dur": 1.15,
    "flashes": [
     110.36,
     111.46,
     112.98
-   ],
-   "key": "torchfar"
+   ]
   },
   {
    "id": "B57",
    "t": 109.85,
+   "dur": 0.45,
+   "camera": "Extreme close-up",
    "refs": [
     "boy"
-   ],
-   "camera": "Extreme close-up",
-   "prompt": "The boy's {boy} wet face, faint light flickering on it three times.",
-   "render_s": 5,
-   "dur": 0.45,
-   "key": "boylit"
+   ]
   },
   {
+   "id": "B56",
    "t": 110.3,
-   "id": "B56",
-   "repeat": true,
-   "dur": 0.6
+   "dur": 0.6,
+   "camera": "Wide, static, deep darkness",
+   "refs": [
+    "terrace"
+   ]
   },
   {
+   "id": "B57",
    "t": 110.9,
-   "id": "B57",
-   "repeat": true,
-   "dur": 0.5
+   "dur": 0.5,
+   "camera": "Extreme close-up",
+   "refs": [
+    "boy"
+   ]
   },
   {
+   "id": "B56",
    "t": 111.4,
-   "id": "B56",
-   "repeat": true,
-   "dur": 0.6
+   "dur": 0.6,
+   "camera": "Wide, static, deep darkness",
+   "refs": [
+    "terrace"
+   ]
   },
   {
-   "t": 112.0,
    "id": "B57",
-   "repeat": true,
-   "dur": 0.9
+   "t": 112.0,
+   "dur": 0.9,
+   "camera": "Extreme close-up",
+   "refs": [
+    "boy"
+   ]
   },
   {
-   "t": 112.9,
    "id": "B56",
-   "repeat": true,
-   "dur": 1.75
+   "t": 112.9,
+   "dur": 1.75,
+   "camera": "Wide, static, deep darkness",
+   "refs": [
+    "terrace"
+   ]
   },
   {
    "id": "B58",
    "t": 114.65,
+   "dur": 3.4,
+   "camera": "Close-up, static: exactly the same framing as B54",
    "refs": [
-    "boy"
-   ],
-   "camera": "Close-up, very slow push-in",
-   "prompt": "The boy {boy} looks back again from the moving boat, searching the darkness.",
-   "render_s": 5,
-   "dur": 3.4
+    "boy",
+    "boat"
+   ]
   },
   {
    "id": "B59",
    "t": 118.05,
+   "dur": 3.8,
+   "camera": "Wide, static, deep darkness, the same view as the torch-flash shot",
    "refs": [
     "boy"
-   ],
-   "camera": "Wide, static, deep darkness, the same view as the torch-flash shot",
-   "prompt": "The boy's {boy} eyes in near darkness, rain falling, the hope fading.",
-   "render_s": 5,
-   "dur": 3.8
+   ]
   },
   {
    "id": "B62",
    "t": 121.85,
-   "refs": [],
-   "camera": "Wide, static",
-   "prompt": "Black water and falling rain in complete darkness.",
-   "render_s": 5,
    "dur": 3.75,
+   "camera": "Wide, static",
+   "refs": [],
    "card": "பாகம் 2 →"
   }
  ],
@@ -732,5 +652,6 @@
   "photoreal": "Photoreal cinematic live-action film still look, Chennai suburb in December 2015 during the monsoon flood, night, heavy rain streaks, cold blue-grey moonlight with warm yellow torchlight, wet skin and fabric, shallow depth of field, 35mm anamorphic lens, soft film grain, muted teal and amber grade, Tamil Nadu people and places.",
   "folkart": "Flat 2D Indian folk-art illustration like a hand-made paper-cutout storybook: simple geometric shapes, bold flat colour fields, minimal shading, visible paper grain, earthy palette of terracotta, ochre, cream and deep indigo night blue, characters with simple rounded faces and dot eyes, rain drawn as thin straight white streaks, gentle limited animation, the same art style in every frame."
  },
- "timing": "step4_visuals/flood_part1_mix_scribe.json (cuts on phrase onsets)"
+ "timing": "step4_visuals/flood_part1_mix_scribe.json (cuts on phrase onsets)",
+ "shotlist_version": "v2 (research thread direction, 2026-12-12)"
 }
