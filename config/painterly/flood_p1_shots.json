@@ -4,10 +4,11 @@
   "t0": 0.0,
   "t1": 1.6,
   "chars": [
+   "selvam",
    "boat"
   ],
   "camera": "Top-down, locked, looking straight down into the boat from the terrace; seats in the middle band of the frame",
-  "desc": "Looking straight down from the terrace into the small blue fishing boat just below the parapet: its three narrow empty wooden seats, rain pooling in the bottom, and across the three seats fall four long shadows of people standing on the terrace above, cast by a torch behind them. The four shadows: a tall man slightly apart from a woman holding a baby and a small boy. Hook image: three seats, four shadows. One single full-frame picture.",
+  "desc": "Looking straight down from the terrace into the small blue fishing boat just below the parapet: at the back the fisherman sits at the outboard motor, seen from above, his red head cloth and headlamp; in front of him two narrow empty wooden seats, rain pooling in the bottom. Across the two empty seats fall the long shadows of the family standing on the terrace above, cast by a torch behind them: a tall man slightly apart, a woman holding a baby in her arms, and a small boy. Hook image: two seats, four people. One single full-frame picture.",
   "changed": true
  },
  {
@@ -448,10 +449,11 @@
   "t0": 74.0,
   "t1": 77.3,
   "chars": [
+   "selvam",
    "boat"
   ],
   "camera": "Top-down, locked: exactly the same frame as B01",
-  "desc": "Looking straight down into the small blue boat from the terrace: three empty seats, rain pooling; four shadows lie across them as in the opening, then the tallest shadow, the father's, slowly slides back off the seats and out of the boat, leaving three. One single full-frame picture.",
+  "desc": "Looking straight down into the small blue boat from the terrace: the fisherman at the motor at the back, two empty seats in front of him, rain pooling; the family's shadows lie across the seats as in the opening (the man, the woman holding the baby, the boy), then the tallest shadow, the father's, slowly slides back off the seats and out of the boat, leaving the woman-with-baby and the boy. One single full-frame picture.",
   "changed": true
  },
  {
@@ -495,10 +497,11 @@
   "t1": 87.35,
   "chars": [
    "amma",
+   "selvam",
    "boat"
   ],
   "camera": "Medium shot, static",
-  "desc": "The mother steps down into the small blue boat holding the baby. One single full-frame picture.",
+  "desc": "The mother sits down on the front seat of the small blue boat, holding the baby girl on her lap wrapped in the cream towel; the fisherman sits at the motor behind her. One single full-frame picture.",
   "changed": false
  },
  {
@@ -508,11 +511,11 @@
   "chars": [
    "appa",
    "boy",
-   "boat",
-   "terrace"
+   "amma",
+   "boat"
   ],
   "camera": "Subjective, the boy's point of view, close",
-  "desc": "The father's face fills the frame close above, rain dripping, as he lowers the boy down into the boat; his face rises and recedes upwards as the boy is set down below the parapet. One single full-frame picture.",
+  "desc": "The father's face fills the frame close above, rain dripping, as he lowers the boy down into the boat onto the middle seat beside his mother, who holds the baby on her lap; his face rises and recedes upwards as the boy is set down below the parapet. One single full-frame picture.",
   "changed": true
  },
  {
@@ -579,11 +582,12 @@
   "t1": 103.4,
   "chars": [
    "appa",
-   "boat",
-   "terrace"
+   "selvam",
+   "amma",
+   "boy"
   ],
   "camera": "The boy's point of view from the boat, static; the terrace frame-left",
-  "desc": "From the boat: the father's hand pushes the bow away from the parapet and lets go; a strip of black water widens between the boat and the wall. The terrace is on the left of frame. One single full-frame picture.",
+  "desc": "From the father's side on the terrace: his hand pushes the bow of the boat away from the parapet and lets go; in the boat the fisherman at the motor, the mother with the baby on her lap, and the boy; a strip of black water widens between the boat and the wall. The terrace is on the left of frame. One single full-frame picture.",
   "changed": true
  },
  {

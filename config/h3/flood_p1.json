@@ -51,6 +51,7 @@
    "dur": 1.6,
    "camera": "Top-down, locked, looking straight down into the boat from the terrace; seats in the middle band of the frame",
    "refs": [
+    "selvam",
     "boat"
    ]
   },
@@ -62,7 +63,8 @@
    "refs": [
     "boat",
     "terrace"
-   ]
+   ],
+   "card": "2 இடம். 4 பேர்."
   },
   {
    "id": "B03",
@@ -418,6 +420,7 @@
    "dur": 3.3,
    "camera": "Top-down, locked: exactly the same frame as B01",
    "refs": [
+    "selvam",
     "boat"
    ]
   },
@@ -457,6 +460,7 @@
    "camera": "Medium shot, static",
    "refs": [
     "amma",
+    "selvam",
     "boat"
    ]
   },
@@ -468,8 +472,8 @@
    "refs": [
     "appa",
     "boy",
-    "boat",
-    "terrace"
+    "amma",
+    "boat"
    ]
   },
   {
@@ -527,8 +531,9 @@
    "camera": "The boy's point of view from the boat, static; the terrace frame-left",
    "refs": [
     "appa",
-    "boat",
-    "terrace"
+    "selvam",
+    "amma",
+    "boy"
    ]
   },
   {
