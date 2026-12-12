@@ -7,7 +7,7 @@ Cards: shot entries with a "card" field are shown big and centred for that shot.
 import json, sys
 
 FIX = {'December': 'டிசம்பர்', '1st': 'ஒண்ணாம்', 'Current': 'கரண்ட்', 'Phone': 'போன்', 'Signal': 'சிக்னல்', 'motor': 'மோட்டார்',
-       'torch': 'டார்ச்', 'trip': 'ட்ரிப்', 'செல்வ': 'செல்வம்', 'Mannu.': 'அண்ணன்.', '2015.': 'ரெண்டாயிரத்து பதினஞ்சு.', '10': 'பத்து', '2': 'ரெண்டு'}
+       'torch': 'டார்ச்', 'trip': 'ட்ரிப்', 'செல்வ': 'செல்வம்', 'Mannu.': 'அண்ணன்.', '2015.': 'ரெண்டாயிரத்து பதினஞ்சு.', '10': 'பத்து', '2': 'ரெண்டு', 'முழிச்சூர்ல': 'முடிச்சூர்ல', 'கவிந்துரும்.': 'கவுந்துடும்.', 'Torch': 'டார்ச்', 'Motor': 'மோட்டார்', 'Trip': 'ட்ரிப்', 'ல': ''}
 
 def ts(t):
     h, r = divmod(max(t, 0), 3600); m, s = divmod(r, 60)
@@ -19,10 +19,10 @@ def main(scribe, cfg, out):
     lines, cur = [], []
     for w in words:
         cur.append(w)
-        txt = ' '.join(FIX.get(x['text'], x['text']) for x in cur)
+        txt = ' '.join(t for t in (FIX.get(x['text'], x['text']) for x in cur) if t)
         if w['text'][-1] in '.,?!…' or cur[-1]['end'] - cur[0]['start'] > 1.8 or len(txt) > 24:
             lines.append((cur[0]['start'], cur[-1]['end'], txt)); cur = []
-    if cur: lines.append((cur[0]['start'], cur[-1]['end'], ' '.join(FIX.get(x['text'], x['text']) for x in cur)))
+    if cur: lines.append((cur[0]['start'], cur[-1]['end'], ' '.join(t for t in (FIX.get(x['text'], x['text']) for x in cur) if t)))
     ev = []
     for i, (a, b, t) in enumerate(lines):
         nxt = lines[i + 1][0] if i + 1 < len(lines) else b + 0.6
@@ -39,7 +39,7 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,Noto Sans Tamil,58,&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,1,0,0,0,100,100,0,0,3,14,0,2,90,90,620,1
-Style: Card,Noto Sans Tamil,96,&H0060D8F5,&H00FFFFFF,&H00101820,&H96000000,1,0,0,0,100,100,2,0,1,5,4,5,80,80,0,1
+Style: Card,Noto Sans Tamil,96,&H0060D8F5,&H00FFFFFF,&H00101820,&H96000000,1,0,0,0,100,100,0,0,1,5,4,5,80,80,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

@@ -26,7 +26,7 @@
  {
   "id": "B03",
   "t0": 3.9,
-  "t1": 5.55,
+  "t1": 5.39,
   "chars": [
    "appa",
    "amma",
@@ -39,8 +39,8 @@
  },
  {
   "id": "B04",
-  "t0": 5.55,
-  "t1": 6.95,
+  "t0": 5.39,
+  "t1": 6.65,
   "chars": [
    "appa",
    "amma",
@@ -53,8 +53,8 @@
  },
  {
   "id": "B05",
-  "t0": 6.95,
-  "t1": 8.2,
+  "t0": 6.65,
+  "t1": 7.77,
   "chars": [
    "boy"
   ],
@@ -64,8 +64,8 @@
  },
  {
   "id": "B06",
-  "t0": 8.2,
-  "t1": 10.15,
+  "t0": 7.77,
+  "t1": 9.83,
   "chars": [],
   "camera": "Extreme wide, static",
   "desc": "A whole Chennai suburb under brown flood water at night, rooftops and coconut palms sticking out, lightning lights the clouds. One single full-frame picture.",
@@ -73,8 +73,8 @@
  },
  {
   "id": "B07",
-  "t0": 10.15,
-  "t1": 12.6,
+  "t0": 9.83,
+  "t1": 12.36,
   "chars": [],
   "camera": "Close-up, static",
   "desc": "Heavy rain hammering a black flood water surface at night, thousands of ripples, seen close. Only water and rain: no people, no figures, no buildings. One single full-frame picture.",
@@ -82,8 +82,8 @@
  },
  {
   "id": "B08",
-  "t0": 12.6,
-  "t1": 14.75,
+  "t0": 12.36,
+  "t1": 14.83,
   "chars": [],
   "camera": "Wide, static",
   "desc": "A grey evening sky over Chennai rooftops, rain growing heavier, dark clouds rolling in. One single full-frame picture.",
@@ -91,8 +91,8 @@
  },
  {
   "id": "B09",
-  "t0": 14.75,
-  "t1": 18.95,
+  "t0": 14.83,
+  "t1": 19.23,
   "chars": [
    "boy"
   ],
@@ -102,8 +102,8 @@
  },
  {
   "id": "B10",
-  "t0": 18.95,
-  "t1": 21.0,
+  "t0": 19.23,
+  "t1": 21.31,
   "chars": [
    "boy"
   ],
@@ -113,8 +113,8 @@
  },
  {
   "id": "B11",
-  "t0": 21.0,
-  "t1": 22.9,
+  "t0": 21.31,
+  "t1": 23.24,
   "chars": [
    "appa",
    "amma"
@@ -125,8 +125,8 @@
  },
  {
   "id": "B12",
-  "t0": 22.9,
-  "t1": 25.35,
+  "t0": 23.24,
+  "t1": 25.59,
   "chars": [],
   "camera": "Close-up, static",
   "desc": "A round wall clock in a dark room shows ten o'clock; brown water laps against the wall just below it. One single full-frame picture.",
@@ -134,8 +134,8 @@
  },
  {
   "id": "B13",
-  "t0": 25.35,
-  "t1": 26.3,
+  "t0": 25.59,
+  "t1": 26.51,
   "chars": [],
   "camera": "Macro close-up at floor level, static",
   "desc": "Muddy flood water seeps in under a wooden front door. One single full-frame picture.",
@@ -143,8 +143,8 @@
  },
  {
   "id": "B14",
-  "t0": 26.3,
-  "t1": 28.3,
+  "t0": 26.51,
+  "t1": 28.57,
   "chars": [
    "appa"
   ],
@@ -154,8 +154,8 @@
  },
  {
   "id": "B15",
-  "t0": 28.3,
-  "t1": 29.7,
+  "t0": 28.57,
+  "t1": 29.94,
   "chars": [],
   "camera": "Close-up, static",
   "desc": "A single ceiling bulb in a dark room flickers and goes out. One single full-frame picture.",
@@ -163,8 +163,8 @@
  },
  {
   "id": "B16",
-  "t0": 29.7,
-  "t1": 31.9,
+  "t0": 29.94,
+  "t1": 32.08,
   "chars": [
    "amma"
   ],
@@ -174,8 +174,8 @@
  },
  {
   "id": "B17",
-  "t0": 31.9,
-  "t1": 33.55,
+  "t0": 32.08,
+  "t1": 33.71,
   "chars": [
    "appa",
    "amma"
@@ -186,8 +186,8 @@
  },
  {
   "id": "B18",
-  "t0": 33.55,
-  "t1": 35.95,
+  "t0": 33.71,
+  "t1": 38.03,
   "chars": [
    "amma"
   ],
@@ -197,8 +197,8 @@
  },
  {
   "id": "B19",
-  "t0": 35.95,
-  "t1": 37.3,
+  "t0": 36.01,
+  "t1": 37.34,
   "chars": [
    "boy"
   ],
@@ -208,8 +208,8 @@
  },
  {
   "id": "B20",
-  "t0": 37.3,
-  "t1": 39.55,
+  "t0": 37.34,
+  "t1": 39.53,
   "chars": [
    "boy"
   ],
@@ -219,8 +219,8 @@
  },
  {
   "id": "B21",
-  "t0": 39.55,
-  "t1": 41.0,
+  "t0": 39.53,
+  "t1": 40.87,
   "chars": [
    "appa",
    "amma",
@@ -233,8 +233,8 @@
  },
  {
   "id": "B22",
-  "t0": 41.0,
-  "t1": 43.0,
+  "t0": 40.87,
+  "t1": 42.7,
   "chars": [
    "appa",
    "amma",
@@ -247,8 +247,8 @@
  },
  {
   "id": "B23",
-  "t0": 43.0,
-  "t1": 45.55,
+  "t0": 42.7,
+  "t1": 45.41,
   "chars": [
    "appa"
   ],
@@ -258,8 +258,8 @@
  },
  {
   "id": "B24",
-  "t0": 45.55,
-  "t1": 46.9,
+  "t0": 45.41,
+  "t1": 46.82,
   "chars": [
    "appa",
    "terrace"
@@ -270,8 +270,8 @@
  },
  {
   "id": "B25",
-  "t0": 46.9,
-  "t1": 49.0,
+  "t0": 46.82,
+  "t1": 48.93,
   "chars": [
    "boy"
   ],
@@ -281,8 +281,8 @@
  },
  {
   "id": "B26",
-  "t0": 49.0,
-  "t1": 50.05,
+  "t0": 48.93,
+  "t1": 49.99,
   "chars": [
    "appa"
   ],
@@ -292,7 +292,7 @@
  },
  {
   "id": "B27",
-  "t0": 50.05,
+  "t0": 49.99,
   "t1": 52.05,
   "chars": [
    "terrace"
@@ -304,7 +304,7 @@
  {
   "id": "B28",
   "t0": 52.05,
-  "t1": 54.25,
+  "t1": 54.23,
   "chars": [
    "terrace"
   ],
@@ -314,8 +314,8 @@
  },
  {
   "id": "B29",
-  "t0": 54.25,
-  "t1": 56.5,
+  "t0": 54.23,
+  "t1": 56.44,
   "chars": [
    "appa",
    "amma",
@@ -327,8 +327,8 @@
  },
  {
   "id": "B30",
-  "t0": 56.5,
-  "t1": 58.3,
+  "t0": 56.44,
+  "t1": 58.04,
   "chars": [
    "boy"
   ],
@@ -338,8 +338,8 @@
  },
  {
   "id": "B31",
-  "t0": 58.3,
-  "t1": 60.15,
+  "t0": 58.04,
+  "t1": 59.68,
   "chars": [],
   "camera": "Wide, static",
   "desc": "Far away in the rain and darkness a single small headlamp appears between half-sunk houses. One single full-frame picture.",
@@ -347,8 +347,8 @@
  },
  {
   "id": "B32",
-  "t0": 60.15,
-  "t1": 61.95,
+  "t0": 59.68,
+  "t1": 61.39,
   "chars": [
    "boy"
   ],
@@ -358,8 +358,8 @@
  },
  {
   "id": "B33",
-  "t0": 61.95,
-  "t1": 63.6,
+  "t0": 61.39,
+  "t1": 62.91,
   "chars": [
    "selvam",
    "boat",
@@ -371,8 +371,8 @@
  },
  {
   "id": "B34",
-  "t0": 63.6,
-  "t1": 65.7,
+  "t0": 62.91,
+  "t1": 64.85,
   "chars": [
    "appa",
    "boat",
@@ -384,8 +384,8 @@
  },
  {
   "id": "B35",
-  "t0": 65.7,
-  "t1": 67.6,
+  "t0": 64.85,
+  "t1": 66.63,
   "chars": [
    "selvam",
    "boat",
@@ -397,8 +397,8 @@
  },
  {
   "id": "B36",
-  "t0": 67.6,
-  "t1": 68.7,
+  "t0": 66.63,
+  "t1": 67.66,
   "chars": [
    "selvam",
    "boat",
@@ -410,8 +410,8 @@
  },
  {
   "id": "B37",
-  "t0": 68.7,
-  "t1": 72.1,
+  "t0": 67.66,
+  "t1": 70.98,
   "chars": [
    "selvam",
    "boat",
@@ -424,8 +424,8 @@
  },
  {
   "id": "B39",
-  "t0": 72.1,
-  "t1": 73.35,
+  "t0": 70.98,
+  "t1": 73.38,
   "chars": [
    "selvam"
   ],
@@ -435,8 +435,8 @@
  },
  {
   "id": "B38",
-  "t0": 73.35,
-  "t1": 74.0,
+  "t0": 75.4,
+  "t1": 75.92,
   "chars": [
    "boy"
   ],
@@ -446,8 +446,8 @@
  },
  {
   "id": "B40",
-  "t0": 74.0,
-  "t1": 77.3,
+  "t0": 75.92,
+  "t1": 78.41,
   "chars": [
    "selvam",
    "boat"
@@ -458,8 +458,8 @@
  },
  {
   "id": "B42",
-  "t0": 77.3,
-  "t1": 79.55,
+  "t0": 78.41,
+  "t1": 80.34,
   "chars": [
    "amma"
   ],
@@ -469,8 +469,8 @@
  },
  {
   "id": "B43",
-  "t0": 79.55,
-  "t1": 84.1,
+  "t0": 80.34,
+  "t1": 84.66,
   "chars": [
    "amma",
    "appa"
@@ -481,8 +481,8 @@
  },
  {
   "id": "B45",
-  "t0": 84.1,
-  "t1": 85.8,
+  "t0": 84.66,
+  "t1": 86.35,
   "chars": [
    "appa",
    "amma"
@@ -493,8 +493,8 @@
  },
  {
   "id": "B46",
-  "t0": 85.8,
-  "t1": 87.35,
+  "t0": 86.35,
+  "t1": 87.89,
   "chars": [
    "amma",
    "selvam",
@@ -506,8 +506,8 @@
  },
  {
   "id": "B47",
-  "t0": 87.35,
-  "t1": 90.65,
+  "t0": 87.89,
+  "t1": 91.31,
   "chars": [
    "appa",
    "boy",
@@ -520,8 +520,8 @@
  },
  {
   "id": "B48",
-  "t0": 90.65,
-  "t1": 92.95,
+  "t0": 91.31,
+  "t1": 93.43,
   "chars": [
    "appa",
    "boy",
@@ -534,8 +534,8 @@
  },
  {
   "id": "B49",
-  "t0": 92.95,
-  "t1": 95.4,
+  "t0": 93.43,
+  "t1": 95.94,
   "chars": [
    "appa"
   ],
@@ -545,8 +545,8 @@
  },
  {
   "id": "B50",
-  "t0": 95.4,
-  "t1": 96.85,
+  "t0": 95.94,
+  "t1": 97.26,
   "chars": [
    "appa"
   ],
@@ -556,8 +556,8 @@
  },
  {
   "id": "B51",
-  "t0": 96.85,
-  "t1": 99.95,
+  "t0": 97.26,
+  "t1": 100.17,
   "chars": [
    "boy"
   ],
@@ -567,8 +567,8 @@
  },
  {
   "id": "B52",
-  "t0": 99.95,
-  "t1": 101.75,
+  "t0": 100.17,
+  "t1": 101.97,
   "chars": [
    "boy"
   ],
@@ -578,8 +578,8 @@
  },
  {
   "id": "B53",
-  "t0": 101.75,
-  "t1": 103.4,
+  "t0": 101.97,
+  "t1": 103.56,
   "chars": [
    "appa",
    "selvam",
@@ -592,8 +592,8 @@
  },
  {
   "id": "B54",
-  "t0": 103.4,
-  "t1": 104.85,
+  "t0": 103.56,
+  "t1": 105.01,
   "chars": [
    "boy",
    "boat",
@@ -605,8 +605,8 @@
  },
  {
   "id": "B55",
-  "t0": 104.85,
-  "t1": 108.7,
+  "t0": 105.01,
+  "t1": 108.82,
   "chars": [
    "appa",
    "terrace"
@@ -617,8 +617,8 @@
  },
  {
   "id": "B56",
-  "t0": 108.7,
-  "t1": 112.8,
+  "t0": 108.82,
+  "t1": 112.79,
   "chars": [
    "terrace"
   ],
@@ -628,8 +628,8 @@
  },
  {
   "id": "B57",
-  "t0": 109.85,
-  "t1": 111.7,
+  "t0": 110.09,
+  "t1": 111.84,
   "chars": [
    "boy"
   ],
@@ -639,8 +639,8 @@
  },
  {
   "id": "B58",
-  "t0": 114.65,
-  "t1": 118.05,
+  "t0": 114.54,
+  "t1": 117.85,
   "chars": [
    "boy",
    "boat"
@@ -651,8 +651,8 @@
  },
  {
   "id": "B59",
-  "t0": 118.05,
-  "t1": 121.85,
+  "t0": 117.85,
+  "t1": 122.02,
   "chars": [
    "boy"
   ],
@@ -662,8 +662,8 @@
  },
  {
   "id": "B62",
-  "t0": 121.85,
-  "t1": 125.6,
+  "t0": 122.02,
+  "t1": 126.1,
   "chars": [],
   "camera": "Wide, static",
   "desc": "Black water and falling rain in complete darkness. One single full-frame picture.",

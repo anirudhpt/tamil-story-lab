@@ -1,7 +1,7 @@
 {
  "title": "Moonu perukku thaan idam, Part 1",
  "audio": "step3/audio/mixed/flood_part1_mix.mp3",
- "duration": 125.6,
+ "duration": 126.1,
  "style": "Photoreal cinematic live-action film still look, Chennai suburb in December 2015 during the monsoon flood, night, heavy rain streaks, cold blue-grey moonlight with warm yellow torchlight, wet skin and fabric, shallow depth of field, 35mm anamorphic lens, soft film grain, muted teal and amber grade, Tamil Nadu people and places.",
  "refs": {
   "boy": {
@@ -69,7 +69,7 @@
   {
    "id": "B03",
    "t": 3.9,
-   "dur": 1.65,
+   "dur": 1.49,
    "camera": "Low angle from the boat looking up, figures in the middle band",
    "refs": [
     "appa",
@@ -80,8 +80,8 @@
   },
   {
    "id": "B04",
-   "t": 5.55,
-   "dur": 1.4,
+   "t": 5.39,
+   "dur": 1.26,
    "camera": "Close-up, slow push-in, low angle",
    "refs": [
     "appa",
@@ -92,8 +92,8 @@
   },
   {
    "id": "B05",
-   "t": 6.95,
-   "dur": 1.25,
+   "t": 6.65,
+   "dur": 1.12,
    "camera": "Extreme close-up, static, the boy looks up and to frame-left",
    "refs": [
     "boy"
@@ -101,31 +101,31 @@
   },
   {
    "id": "B06",
-   "t": 8.2,
-   "dur": 1.95,
+   "t": 7.77,
+   "dur": 2.06,
    "camera": "Extreme wide, static",
    "refs": [],
    "card": "பாகம் 1/3"
   },
   {
    "id": "B07",
-   "t": 10.15,
-   "dur": 2.45,
+   "t": 9.83,
+   "dur": 2.53,
    "camera": "Close-up, static",
    "refs": []
   },
   {
    "id": "B08",
-   "t": 12.6,
-   "dur": 2.15,
+   "t": 12.36,
+   "dur": 2.47,
    "camera": "Wide, static",
    "refs": [],
    "card": "டிசம்பர் 1, 2015 · முடிச்சூர்"
   },
   {
    "id": "B09",
-   "t": 14.75,
-   "dur": 4.2,
+   "t": 14.83,
+   "dur": 4.4,
    "camera": "Wide, slow tracking",
    "refs": [
     "boy"
@@ -133,8 +133,8 @@
   },
   {
    "id": "B10",
-   "t": 18.95,
-   "dur": 2.05,
+   "t": 19.23,
+   "dur": 2.08,
    "camera": "Low close-up at ankle height",
    "refs": [
     "boy"
@@ -142,8 +142,8 @@
   },
   {
    "id": "B11",
-   "t": 21.0,
-   "dur": 1.9,
+   "t": 21.31,
+   "dur": 1.93,
    "camera": "Medium wide, static, warm dusk light",
    "refs": [
     "appa",
@@ -152,22 +152,22 @@
   },
   {
    "id": "B12",
-   "t": 22.9,
-   "dur": 2.45,
+   "t": 23.24,
+   "dur": 2.35,
    "camera": "Close-up, static",
    "refs": []
   },
   {
    "id": "B13",
-   "t": 25.35,
-   "dur": 0.95,
+   "t": 25.59,
+   "dur": 0.92,
    "camera": "Macro close-up at floor level, static",
    "refs": []
   },
   {
    "id": "B14",
-   "t": 26.3,
-   "dur": 2.0,
+   "t": 26.51,
+   "dur": 2.06,
    "camera": "Medium shot, static",
    "refs": [
     "appa"
@@ -175,15 +175,15 @@
   },
   {
    "id": "B15",
-   "t": 28.3,
-   "dur": 1.4,
+   "t": 28.57,
+   "dur": 1.37,
    "camera": "Close-up, static",
    "refs": []
   },
   {
    "id": "B16",
-   "t": 29.7,
-   "dur": 2.2,
+   "t": 29.94,
+   "dur": 2.14,
    "camera": "Close-up on hands",
    "refs": [
     "amma"
@@ -191,8 +191,8 @@
   },
   {
    "id": "B17",
-   "t": 31.9,
-   "dur": 1.65,
+   "t": 32.08,
+   "dur": 1.63,
    "camera": "Medium two-shot, static",
    "refs": [
     "appa",
@@ -201,8 +201,8 @@
   },
   {
    "id": "B18",
-   "t": 33.55,
-   "dur": 2.4,
+   "t": 33.71,
+   "dur": 2.3,
    "camera": "Extreme close-up",
    "refs": [
     "amma"
@@ -210,8 +210,8 @@
   },
   {
    "id": "B19",
-   "t": 35.95,
-   "dur": 1.35,
+   "t": 36.01,
+   "dur": 1.33,
    "camera": "Close-up, static, the boy looks straight into the lens",
    "refs": [
     "boy"
@@ -219,8 +219,8 @@
   },
   {
    "id": "B20",
-   "t": 37.3,
-   "dur": 2.25,
+   "t": 37.34,
+   "dur": 2.19,
    "camera": "Close-up at the boy's height, static",
    "refs": [
     "boy"
@@ -228,8 +228,8 @@
   },
   {
    "id": "B21",
-   "t": 39.55,
-   "dur": 1.45,
+   "t": 39.53,
+   "dur": 1.34,
    "camera": "Locked frame: from the top of the narrow outside staircase looking straight down its length (the same frame is used again for B27 and B28); the staircase runs top to bottom of the tall frame",
    "refs": [
     "appa",
@@ -240,8 +240,8 @@
   },
   {
    "id": "B22",
-   "t": 41.0,
-   "dur": 2.0,
+   "t": 40.87,
+   "dur": 1.83,
    "camera": "Wide, static",
    "refs": [
     "appa",
@@ -252,8 +252,8 @@
   },
   {
    "id": "B23",
-   "t": 43.0,
-   "dur": 2.55,
+   "t": 42.7,
+   "dur": 2.71,
    "camera": "Extreme close-up on the torch, static",
    "refs": [
     "appa"
@@ -261,8 +261,8 @@
   },
   {
    "id": "B24",
-   "t": 45.55,
-   "dur": 1.35,
+   "t": 45.41,
+   "dur": 1.41,
    "camera": "Medium close-up, low angle from the boy's height, slow push-in",
    "refs": [
     "appa",
@@ -271,8 +271,8 @@
   },
   {
    "id": "B25",
-   "t": 46.9,
-   "dur": 2.1,
+   "t": 46.82,
+   "dur": 2.11,
    "camera": "Close-up, static",
    "refs": [
     "boy"
@@ -280,8 +280,8 @@
   },
   {
    "id": "B26",
-   "t": 49.0,
-   "dur": 1.05,
+   "t": 48.93,
+   "dur": 1.06,
    "camera": "Over-the-shoulder from behind the father at the boy's height, slow pan",
    "refs": [
     "appa"
@@ -289,8 +289,8 @@
   },
   {
    "id": "B27",
-   "t": 50.05,
-   "dur": 2.0,
+   "t": 49.99,
+   "dur": 2.06,
    "camera": "Locked frame: exactly the same staircase frame as B21, now empty",
    "refs": [
     "terrace"
@@ -299,7 +299,7 @@
   {
    "id": "B28",
    "t": 52.05,
-   "dur": 2.2,
+   "dur": 2.18,
    "camera": "Locked frame: exactly the same staircase frame as B21 and B27",
    "refs": [
     "terrace"
@@ -307,8 +307,8 @@
   },
   {
    "id": "B29",
-   "t": 54.25,
-   "dur": 2.25,
+   "t": 54.23,
+   "dur": 2.21,
    "camera": "Medium, static, faint blue light",
    "refs": [
     "appa",
@@ -318,8 +318,8 @@
   },
   {
    "id": "B30",
-   "t": 56.5,
-   "dur": 1.8,
+   "t": 56.44,
+   "dur": 1.6,
    "camera": "Close-up, static",
    "refs": [
     "boy"
@@ -327,15 +327,15 @@
   },
   {
    "id": "B31",
-   "t": 58.3,
-   "dur": 1.85,
+   "t": 58.04,
+   "dur": 1.64,
    "camera": "Wide, static",
    "refs": []
   },
   {
    "id": "B32",
-   "t": 60.15,
-   "dur": 1.8,
+   "t": 59.68,
+   "dur": 1.71,
    "camera": "Close-up, static, at the boy's position on the terrace",
    "refs": [
     "boy"
@@ -343,8 +343,8 @@
   },
   {
    "id": "B33",
-   "t": 61.95,
-   "dur": 1.65,
+   "t": 61.39,
+   "dur": 1.52,
    "camera": "Point of view from the terrace, static, the light comes straight at camera",
    "refs": [
     "selvam",
@@ -354,8 +354,8 @@
   },
   {
    "id": "B34",
-   "t": 63.6,
-   "dur": 2.1,
+   "t": 62.91,
+   "dur": 1.94,
    "camera": "From behind and below the father at the boy's height, static",
    "refs": [
     "appa",
@@ -365,8 +365,8 @@
   },
   {
    "id": "B35",
-   "t": 65.7,
-   "dur": 1.9,
+   "t": 64.85,
+   "dur": 1.78,
    "camera": "High angle from the terrace looking down, medium close-up",
    "refs": [
     "selvam",
@@ -376,8 +376,8 @@
   },
   {
    "id": "B36",
-   "t": 67.6,
-   "dur": 1.1,
+   "t": 66.63,
+   "dur": 1.03,
    "camera": "Close-up on the parapet edge from the boy's position, static (rhymes with B02's hands)",
    "refs": [
     "selvam",
@@ -387,8 +387,8 @@
   },
   {
    "id": "B37",
-   "t": 68.7,
-   "dur": 3.4,
+   "t": 67.66,
+   "dur": 3.32,
    "camera": "High angle from the terrace down to the boat, static, headlamp flaring into lens",
    "refs": [
     "selvam",
@@ -398,17 +398,26 @@
   },
   {
    "id": "B39",
-   "t": 72.1,
-   "dur": 1.25,
+   "t": 70.98,
+   "dur": 2.4,
    "camera": "Extreme close-up, static, hand fills the frame",
    "refs": [
     "selvam"
    ]
   },
   {
+   "id": "B18",
+   "t": 73.38,
+   "dur": 2.02,
+   "camera": "Extreme close-up",
+   "refs": [
+    "amma"
+   ]
+  },
+  {
    "id": "B38",
-   "t": 73.35,
-   "dur": 0.65,
+   "t": 75.4,
+   "dur": 0.52,
    "camera": "Close-up, static, the boy's eyes turn up to frame-left",
    "refs": [
     "boy"
@@ -416,8 +425,8 @@
   },
   {
    "id": "B40",
-   "t": 74.0,
-   "dur": 3.3,
+   "t": 75.92,
+   "dur": 2.49,
    "camera": "Top-down, locked: exactly the same frame as B01",
    "refs": [
     "selvam",
@@ -426,8 +435,8 @@
   },
   {
    "id": "B42",
-   "t": 77.3,
-   "dur": 2.25,
+   "t": 78.41,
+   "dur": 1.93,
    "camera": "Close-up, static",
    "refs": [
     "amma"
@@ -435,8 +444,8 @@
   },
   {
    "id": "B43",
-   "t": 79.55,
-   "dur": 4.55,
+   "t": 80.34,
+   "dur": 4.32,
    "camera": "Extreme close-up on two hands, static, held",
    "refs": [
     "amma",
@@ -445,8 +454,8 @@
   },
   {
    "id": "B45",
-   "t": 84.1,
-   "dur": 1.7,
+   "t": 84.66,
+   "dur": 1.69,
    "camera": "Medium close-up, static",
    "refs": [
     "appa",
@@ -455,8 +464,8 @@
   },
   {
    "id": "B46",
-   "t": 85.8,
-   "dur": 1.55,
+   "t": 86.35,
+   "dur": 1.54,
    "camera": "Medium shot, static",
    "refs": [
     "amma",
@@ -466,8 +475,8 @@
   },
   {
    "id": "B47",
-   "t": 87.35,
-   "dur": 3.3,
+   "t": 87.89,
+   "dur": 3.42,
    "camera": "Subjective, the boy's point of view, close",
    "refs": [
     "appa",
@@ -478,8 +487,8 @@
   },
   {
    "id": "B48",
-   "t": 90.65,
-   "dur": 2.3,
+   "t": 91.31,
+   "dur": 2.12,
    "camera": "Extreme close-up, profile",
    "refs": [
     "appa",
@@ -490,8 +499,8 @@
   },
   {
    "id": "B49",
-   "t": 92.95,
-   "dur": 2.45,
+   "t": 93.43,
+   "dur": 2.51,
    "camera": "Close-up on the torch",
    "refs": [
     "appa"
@@ -499,8 +508,8 @@
   },
   {
    "id": "B50",
-   "t": 95.4,
-   "dur": 1.45,
+   "t": 95.94,
+   "dur": 1.32,
    "camera": "Extreme close-up on the eyes, low angle from the boat",
    "refs": [
     "appa"
@@ -508,8 +517,8 @@
   },
   {
    "id": "B51",
-   "t": 96.85,
-   "dur": 3.1,
+   "t": 97.26,
+   "dur": 2.91,
    "camera": "Close-up, static",
    "refs": [
     "boy"
@@ -517,7 +526,7 @@
   },
   {
    "id": "B52",
-   "t": 99.95,
+   "t": 100.17,
    "dur": 1.8,
    "camera": "Close-up, static",
    "refs": [
@@ -526,8 +535,8 @@
   },
   {
    "id": "B53",
-   "t": 101.75,
-   "dur": 1.65,
+   "t": 101.97,
+   "dur": 1.59,
    "camera": "The boy's point of view from the boat, static; the terrace frame-left",
    "refs": [
     "appa",
@@ -538,7 +547,7 @@
   },
   {
    "id": "B54",
-   "t": 103.4,
+   "t": 103.56,
    "dur": 1.45,
    "camera": "Close-up, static: the boy in the boat looks back over his right shoulder towards frame-left (same framing as B58)",
    "refs": [
@@ -549,8 +558,8 @@
   },
   {
    "id": "B55",
-   "t": 104.85,
-   "dur": 3.85,
+   "t": 105.01,
+   "dur": 3.81,
    "camera": "Wide from the moving boat, slow pull-back; the terrace frame-left",
    "refs": [
     "appa",
@@ -559,39 +568,21 @@
   },
   {
    "id": "B56",
-   "t": 108.7,
-   "dur": 1.15,
+   "t": 108.82,
+   "dur": 1.27,
    "camera": "Wide, static, deep darkness",
    "refs": [
     "terrace"
    ],
    "flashes": [
-    110.36,
-    111.46,
-    112.98
+    110.66,
+    111.68,
+    113.02
    ]
   },
   {
    "id": "B57",
-   "t": 109.85,
-   "dur": 0.45,
-   "camera": "Extreme close-up",
-   "refs": [
-    "boy"
-   ]
-  },
-  {
-   "id": "B56",
-   "t": 110.3,
-   "dur": 0.6,
-   "camera": "Wide, static, deep darkness",
-   "refs": [
-    "terrace"
-   ]
-  },
-  {
-   "id": "B57",
-   "t": 110.9,
+   "t": 110.09,
    "dur": 0.5,
    "camera": "Extreme close-up",
    "refs": [
@@ -600,8 +591,8 @@
   },
   {
    "id": "B56",
-   "t": 111.4,
-   "dur": 0.6,
+   "t": 110.59,
+   "dur": 0.57,
    "camera": "Wide, static, deep darkness",
    "refs": [
     "terrace"
@@ -609,8 +600,8 @@
   },
   {
    "id": "B57",
-   "t": 112.0,
-   "dur": 0.9,
+   "t": 111.16,
+   "dur": 0.46,
    "camera": "Extreme close-up",
    "refs": [
     "boy"
@@ -618,8 +609,26 @@
   },
   {
    "id": "B56",
-   "t": 112.9,
-   "dur": 1.75,
+   "t": 111.62,
+   "dur": 0.54,
+   "camera": "Wide, static, deep darkness",
+   "refs": [
+    "terrace"
+   ]
+  },
+  {
+   "id": "B57",
+   "t": 112.16,
+   "dur": 0.79,
+   "camera": "Extreme close-up",
+   "refs": [
+    "boy"
+   ]
+  },
+  {
+   "id": "B56",
+   "t": 112.95,
+   "dur": 1.59,
    "camera": "Wide, static, deep darkness",
    "refs": [
     "terrace"
@@ -627,8 +636,8 @@
   },
   {
    "id": "B58",
-   "t": 114.65,
-   "dur": 3.4,
+   "t": 114.54,
+   "dur": 3.31,
    "camera": "Close-up, static: exactly the same framing as B54",
    "refs": [
     "boy",
@@ -637,8 +646,8 @@
   },
   {
    "id": "B59",
-   "t": 118.05,
-   "dur": 3.8,
+   "t": 117.85,
+   "dur": 4.17,
    "camera": "Wide, static, deep darkness, the same view as the torch-flash shot",
    "refs": [
     "boy"
@@ -646,8 +655,8 @@
   },
   {
    "id": "B62",
-   "t": 121.85,
-   "dur": 3.75,
+   "t": 122.02,
+   "dur": 4.08,
    "camera": "Wide, static",
    "refs": [],
    "card": "பாகம் 2 →"
