@@ -43,7 +43,7 @@ def small_jpeg(p):
 
 
 def style_of(look):
-    m = re.search(r"```define style\n(.*?)```", Path(look).read_text(), re.S)
+    m = re.search(r"```define style\n(.*?)```", Path(look).read_text(encoding="utf-8"), re.S)
     if not m:
         sys.exit(f"{look}: no ```define style block")
     return m.group(1).strip()
@@ -116,7 +116,7 @@ def main():
     a = ap.parse_args()
     if not a.video and not a.no_animatic and not a.sheet:
         ap.error("--video is needed unless --no-animatic is given")
-    shots = json.loads(Path(a.shots).read_text())
+    shots = json.loads(Path(a.shots).read_text(encoding="utf-8"))
     Path(a.out).mkdir(parents=True, exist_ok=True)
     if a.sheet:
         return sheet(shots, a)
