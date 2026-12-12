@@ -7,8 +7,8 @@
    "boat",
    "terrace"
   ],
-  "camera": "High wide angle looking down",
-  "desc": "A small blue fishing boat with a headlamp idles beside the flooded terrace, black water all around, pouring rain."
+  "camera": "Point of view from the terrace, looking straight down over the wet parapet edge",
+  "desc": "Looking down from the dark terrace over its wet concrete parapet edge: far below on the black flood water, the small blue fishing boat waits, its headlamp glaring up into the rain. The boy's small hands grip the parapet at the bottom of the frame."
  },
  {
   "id": "B02",
@@ -27,8 +27,8 @@
   "chars": [
    "terrace"
   ],
-  "camera": "Wide, static",
-  "desc": "Four small figures stand huddled together on the dark flooded terrace in the pouring rain."
+  "camera": "Low angle from the boat looking up",
+  "desc": "From the boat on the water, looking up at the terrace parapet: four dark figures, the father, the mother holding the baby, and the boy, stand in a row at the edge against the stormy sky, lit from below by the boat's headlamp, rain streaking through the light."
  },
  {
   "id": "B04",
@@ -176,8 +176,8 @@
   "chars": [
    "boy"
   ],
-  "camera": "Close-up, static",
-  "desc": "The boy in the torchlight, holding his mother's saree. They are on the flat concrete rooftop terrace of their house at night, flood water all around below."
+  "camera": "Close-up, static, the boy looks straight into the lens",
+  "desc": "The boy in the torchlight, holding his mother's saree, turns and looks straight into the camera, wet hair, serious eyes."
  },
  {
   "id": "B20",
@@ -198,8 +198,8 @@
    "amma",
    "boy"
   ],
-  "camera": "Looking down a narrow staircase",
-  "desc": "The father leads the family up a narrow concrete staircase with a torch, the mother with the baby, the boy holding her saree; water rising behind them. The father holds a black rubber battery flashlight (an electric torch with a beam), not a flame."
+  "camera": "Looking down a narrow outside staircase",
+  "desc": "The father leads the family up a narrow concrete outside staircase with an electric flashlight, the mother with the baby, the boy holding her saree; black flood water already covers the bottom three steps behind them."
  },
  {
   "id": "B22",
@@ -221,8 +221,8 @@
   "chars": [
    "appa"
   ],
-  "camera": "Close-up, static",
-  "desc": "The father's hand grips a black rubber torch, its beam cutting through the rain."
+  "camera": "Extreme close-up on the torch, static",
+  "desc": "The father's wet thumb on the switch of a black rubber battery flashlight, its beam cutting into the rain; only the hand and the torch fill the frame."
  },
  {
   "id": "B24",
@@ -323,8 +323,8 @@
    "selvam",
    "boat"
   ],
-  "camera": "Medium close-up, tracking with the boat",
-  "desc": "The fisherman steers the outboard motor of the blue boat, headlamp beam cutting through the heavy rain."
+  "camera": "Medium shot, tracking with the boat, backlit",
+  "desc": "The fisherman steers the outboard motor of the blue boat, seen only as a dark silhouette behind the glare of his own headlamp; his face cannot be seen yet, rain flying through the beam."
  },
  {
   "id": "B34",
@@ -391,24 +391,12 @@
  {
   "id": "B40",
   "t0": 74.0,
-  "t1": 76.55,
+  "t1": 77.3,
   "chars": [
    "boat"
   ],
-  "camera": "Close-up, static",
-  "desc": "The small blue boat sits low in the water, its three narrow seats, the rain filling its bottom."
- },
- {
-  "id": "B41",
-  "t0": 76.55,
-  "t1": 77.3,
-  "chars": [
-   "appa",
-   "amma",
-   "boy"
-  ],
-  "camera": "Medium shot, slow push-in",
-  "desc": "The father, the mother with the baby, and the boy look at each other in silence."
+  "camera": "High angle looking straight down into the boat",
+  "desc": "Looking straight down into the small blue boat from the terrace above: its three narrow empty wooden seats, rain pooling in the bottom, and across them fall the long shadows of four people standing on the terrace above, cast by a torch behind them."
  },
  {
   "id": "B42",
@@ -423,23 +411,13 @@
  {
   "id": "B43",
   "t0": 79.55,
-  "t1": 81.5,
+  "t1": 84.1,
   "chars": [
    "amma",
    "appa"
   ],
-  "camera": "Extreme close-up on two hands",
-  "desc": "The mother's hand grips the father's hand tightly and will not let go."
- },
- {
-  "id": "B44",
-  "t0": 81.5,
-  "t1": 84.1,
-  "chars": [
-   "amma"
-  ],
-  "camera": "Close-up, static",
-  "desc": "The mother shakes her head, crying, holding the baby."
+  "camera": "Extreme close-up on two hands, static, held",
+  "desc": "The mother's hand grips the father's hand tightly in the rain and will not let go; her knuckles pale, his thumb gently stroking hers. Only the two hands, rain falling on them."
  },
  {
   "id": "B45",
@@ -581,40 +559,22 @@
  {
   "id": "B58",
   "t0": 114.65,
-  "t1": 116.3,
+  "t1": 118.05,
   "chars": [
    "boy"
   ],
-  "camera": "Close-up, static",
-  "desc": "The boy looks back again from the moving boat, searching the darkness."
+  "camera": "Close-up, very slow push-in",
+  "desc": "On the moving boat the boy looks back over his shoulder into the darkness behind, searching, waiting; we do not see what he sees. Rain on his face, the boat's headlamp a faint rim light."
  },
  {
   "id": "B59",
-  "t0": 116.3,
-  "t1": 118.05,
+  "t0": 118.05,
+  "t1": 121.85,
   "chars": [
    "terrace"
   ],
-  "camera": "Wide, static, deep darkness",
-  "desc": "Far away across the black flood water, the dark outline of the rooftop, no light on it, rain falling."
- },
- {
-  "id": "B60",
-  "t0": 118.05,
-  "t1": 119.9,
-  "chars": [
-   "boy"
-  ],
-  "camera": "Extreme close-up",
-  "desc": "The boy's eyes in near darkness, rain falling, the hope fading."
- },
- {
-  "id": "B61",
-  "t0": 119.9,
-  "t1": 121.85,
-  "chars": [],
-  "camera": "Wide, static",
-  "desc": "Only rain and black flood water where the rooftop was; no light anywhere."
+  "camera": "Wide, static, deep darkness, the same view as the torch-flash shot",
+  "desc": "Far away across the black flood water, the dark outline of the family's rooftop and its water tank, exactly where the torch flashed before; now there is no light on it at all, only rain."
  },
  {
   "id": "B62",

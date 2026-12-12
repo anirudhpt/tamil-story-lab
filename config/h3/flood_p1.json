@@ -52,7 +52,7 @@
     "boat",
     "terrace"
    ],
-   "camera": "High wide angle looking down",
+   "camera": "Point of view from the terrace, looking straight down over the wet parapet edge",
    "prompt": "A small blue fishing boat {boat} with a headlamp idles beside the flooded terrace {terrace}, black water all around, pouring rain.",
    "render_s": 5,
    "dur": 1.1
@@ -74,7 +74,7 @@
    "refs": [
     "terrace"
    ],
-   "camera": "Wide, static",
+   "camera": "Low angle from the boat looking up",
    "prompt": "Four small figures stand huddled together on the dark flooded terrace {terrace} in the pouring rain.",
    "render_s": 5,
    "dur": 1.65
@@ -239,7 +239,7 @@
    "refs": [
     "boy"
    ],
-   "camera": "Close-up, static",
+   "camera": "Close-up, static, the boy looks straight into the lens",
    "prompt": "The boy {boy} in the torchlight, holding his mother's saree.",
    "id": "B19",
    "render_s": 5,
@@ -264,7 +264,7 @@
     "amma",
     "boy"
    ],
-   "camera": "Looking down a narrow staircase",
+   "camera": "Looking down a narrow outside staircase",
    "prompt": "The father {appa} leads the family up a narrow concrete staircase with a torch, the mother {amma} with the baby, the boy {boy} holding her saree; water rising behind them.",
    "render_s": 5,
    "dur": 1.45
@@ -288,7 +288,7 @@
    "refs": [
     "appa"
    ],
-   "camera": "Close-up, static",
+   "camera": "Extreme close-up on the torch, static",
    "prompt": "The father's {appa} hand grips a black rubber torch, its beam cutting through the rain.",
    "id": "B23",
    "render_s": 5,
@@ -401,7 +401,7 @@
     "selvam",
     "boat"
    ],
-   "camera": "Medium close-up, tracking with the boat",
+   "camera": "Medium shot, tracking with the boat, backlit",
    "prompt": "The fisherman {selvam} steers the outboard motor of the blue boat {boat}, headlamp beam cutting through the heavy rain.",
    "render_s": 5,
    "dur": 1.65
@@ -480,23 +480,10 @@
    "refs": [
     "boat"
    ],
-   "camera": "Close-up, static",
+   "camera": "High angle looking straight down into the boat",
    "prompt": "The small blue boat {boat} sits low in the water, its three narrow seats, the rain filling its bottom.",
    "render_s": 5,
-   "dur": 2.55
-  },
-  {
-   "id": "B41",
-   "t": 76.55,
-   "refs": [
-    "appa",
-    "amma",
-    "boy"
-   ],
-   "camera": "Medium shot, slow push-in",
-   "prompt": "The father {appa}, the mother {amma} with the baby, and the boy {boy} look at each other in silence.",
-   "render_s": 5,
-   "dur": 0.75
+   "dur": 3.3
   },
   {
    "id": "B42",
@@ -516,21 +503,10 @@
     "amma",
     "appa"
    ],
-   "camera": "Extreme close-up on two hands",
+   "camera": "Extreme close-up on two hands, static, held",
    "prompt": "The mother's {amma} hand grips the father's {appa} hand tightly and will not let go.",
    "render_s": 5,
-   "dur": 1.95
-  },
-  {
-   "id": "B44",
-   "t": 81.5,
-   "refs": [
-    "amma"
-   ],
-   "camera": "Close-up, static",
-   "prompt": "The mother {amma} shakes her head, crying, holding the baby.",
-   "render_s": 5,
-   "dur": 2.6
+   "dur": 4.55
   },
   {
    "id": "B45",
@@ -725,41 +701,21 @@
    "refs": [
     "boy"
    ],
-   "camera": "Close-up, static",
+   "camera": "Close-up, very slow push-in",
    "prompt": "The boy {boy} looks back again from the moving boat, searching the darkness.",
    "render_s": 5,
-   "dur": 1.65
+   "dur": 3.4
   },
   {
-   "t": 116.3,
-   "refs": [
-    "terrace"
-   ],
-   "camera": "Wide, static, deep darkness",
-   "prompt": "Far away across the black flood water, the dark outline of the rooftop {terrace}, no light on it, rain falling.",
    "id": "B59",
-   "render_s": 5,
-   "dur": 1.75
-  },
-  {
-   "id": "B60",
    "t": 118.05,
    "refs": [
     "boy"
    ],
-   "camera": "Extreme close-up",
+   "camera": "Wide, static, deep darkness, the same view as the torch-flash shot",
    "prompt": "The boy's {boy} eyes in near darkness, rain falling, the hope fading.",
    "render_s": 5,
-   "dur": 1.85
-  },
-  {
-   "id": "B61",
-   "t": 119.9,
-   "refs": [],
-   "camera": "Wide, static",
-   "prompt": "Only rain and black flood water where the rooftop was; no light anywhere.",
-   "render_s": 5,
-   "dur": 1.95
+   "dur": 3.8
   },
   {
    "id": "B62",
