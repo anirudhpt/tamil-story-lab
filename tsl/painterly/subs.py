@@ -13,7 +13,7 @@ def ts(t):
     h, r = divmod(max(t, 0), 3600); m, s = divmod(r, 60)
     return f'{int(h)}:{int(m):02d}:{s:05.2f}'
 
-def main(scribe, cfg, out):
+def main(scribe, cfg, out, cards_only=False):
     words = [w for w in json.load(open(scribe, encoding='utf-8'))['words'] if w.get('type', 'word') == 'word']
     c = json.load(open(cfg, encoding='utf-8'))
     lines, cur = [], []
@@ -24,7 +24,7 @@ def main(scribe, cfg, out):
             lines.append((cur[0]['start'], cur[-1]['end'], txt)); cur = []
     if cur: lines.append((cur[0]['start'], cur[-1]['end'], ' '.join(t for t in (FIX.get(x['text'], x['text']) for x in cur) if t)))
     ev = []
-    for i, (a, b, t) in enumerate(lines):
+    for i, (a, b, t) in enumerate([] if cards_only else lines):
         nxt = lines[i + 1][0] if i + 1 < len(lines) else b + 0.6
         ev.append(f'Dialogue: 0,{ts(a)},{ts(min(b + 0.35, nxt))},Sub,,0,0,0,,{t.strip(".,")}')
     for s in c['shots']:
@@ -48,4 +48,4 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     print(out, len(lines), 'subtitle lines')
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:4], cards_only='--cards-only' in sys.argv)
