@@ -128,7 +128,7 @@ def worker(url, q, a, style, log):
         try:
             anchor = Path(a.out) / "anchors" / f"{sid}.png"
             anchor.parent.mkdir(parents=True, exist_ok=True)
-            src = Path(a.frames) / f"{sid}.png"
+            src = Path(a.frames) / f"{shot.get('start', sid)}.png"   # a shot may start from another shot's keyframe (B40 from B01)
             # centre-crop the first frame to 9:16 and scale to the H3 size
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", f"crop=ih*{W}/{H}:ih,scale={W}:{H}", str(anchor)], check=True)
             for k in range(4):  # the upload can also meet an empty proxy error page

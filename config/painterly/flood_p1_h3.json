@@ -454,7 +454,8 @@
   ],
   "camera": "Top-down, locked: exactly the same frame as B01",
   "desc": "Looking straight down into the small blue boat from the terrace: the fisherman at the motor at the back, two empty seats in front of him, rain pooling; the family's shadows lie across the seats as in the opening (the man, the woman holding the baby, the boy), then the tallest shadow, the father's, slowly slides back off the seats and out of the boat, leaving the woman-with-baby and the boy.",
-  "changed": true
+  "changed": true,
+  "start": "B01"
  },
  {
   "id": "B42",
