@@ -4,7 +4,7 @@
  "refs": {
   "S1_door": {
    "kind": "scene",
-   "prompt": "Before dawn in the month of Margazhi at Srirangam: the great carved stone temple door, the Paramapada Vasal, swings open and brilliant golden light pours out of the gap. In the foreground a huge crowd of ordinary Tamil village devotees seen from behind, plain mortal men and women, bare heads, white veshtis and simple cotton sarees, shawls against the cold, hands folded above their heads; no crowns, no jewels, no divine figures among them. Mist rising from the Kaveri river, rows of brass oil lamps.",
+   "prompt": "Before dawn in the month of Margazhi at Srirangam: the great carved stone temple door, the Paramapada Vasal, swings open and brilliant golden light pours out of the gap. Three-quarter side view of a dense crowd of ordinary Tamil devotees in the foreground, a mix of women in colourful cotton sarees with flowers in their hair and men with black hair in white veshtis and shawls, old and young, faces lit gold, every devotee holding both palms pressed together high above the head in prayer. Mist from the Kaveri river, rows of brass oil lamps.",
    "size": [
     1344,
     768
@@ -12,7 +12,7 @@
   },
   "S2_ranganatha": {
    "kind": "scene",
-   "prompt": "Lord Vishnu with four arms, deep indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, holding the conch and the Sudarshana discus, as Ranganatha, reclines on the coils of the great serpent Adisesha, whose FIVE cobra hoods fan out like a canopy above Vishnu's head (five separate hooded heads) floating on the cosmic ocean of milk, eyes half closed in yoga sleep; Goddess Lakshmi sits at his feet; a lotus rises from his navel with four-faced Brahma seated on it.",
+   "prompt": "Lord Vishnu with four arms, deep dark indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, as Ranganatha, reclines on his side on the coiled body of the great serpent Adisesha, floating on the cosmic ocean of milk, eyes half closed in yoga sleep, one hand resting under his head. Adisesha's five cobra hoods fan out like a canopy above Vishnu's head. Goddess Lakshmi, golden-skinned, sits at his feet. The conch and the discus float beside him.",
    "size": [
     1344,
     768
@@ -20,7 +20,7 @@
   },
   "S3_mura_indra": {
    "kind": "scene",
-   "prompt": "The monstrous asura Mura, a hulking demon with charcoal-black rough stone skin, bulging red eyes, long curved tusks and fangs, a snarling open mouth, wild matted hair, horns, bone and skull ornaments, no crown, wielding a huge jagged sword, stands triumphant over a fallen celestial army. Indra, king of the devas, crowned in gold and holding the vajra thunderbolt, retreats in defeat on the white elephant Airavata. Smoke and red fire over a celestial city of temple towers.",
+   "prompt": "Low-angle hero shot of the monstrous asura Mura, a hulking demon with charcoal-black rough stone skin, bulging red eyes, long curved tusks and fangs, horns, wild matted hair, bone and skull ornaments, no crown, holding a huge jagged sword high, one foot on a broken golden chariot wheel. Around him broken spears, shattered shields and fallen banners on the ground; far behind, small in the distance, golden-skinned Indra on the white elephant Airavata flees. Smoke and red fire over a celestial city of temple towers.",
    "size": [
     1344,
     768
@@ -28,7 +28,7 @@
   },
   "S4_cave": {
    "kind": "scene",
-   "prompt": "Inside a deep Himalayan cave at Badrikashrama, Lord Vishnu with four arms, deep indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, holding the conch and the Sudarshana discus, lies asleep on a stone ledge; at the cave mouth the huge charcoal-black asura Mura creeps in with his sword raised, his long shadow falling across the sleeping god; a single shaft of cold light.",
+   "prompt": "Over-the-shoulder shot from behind the asura Mura: his huge charcoal-black horned silhouette with a raised jagged sword fills the left foreground of a deep Himalayan cave at Badrikashrama, his long shadow stretching across the floor. In the lit middle ground, Lord Vishnu with four arms, deep dark indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, lies asleep on a stone ledge, peaceful and unaware. A single shaft of cold light falls on the sleeping god.",
    "size": [
     1344,
     768
@@ -36,7 +36,7 @@
   },
   "S5_ekadasi": {
    "kind": "scene",
-   "prompt": "A radiant young goddess, Ekadasi Devi, bursts out in a blaze of golden light from the body of the sleeping Lord Vishnu inside a dark cave; she has eight arms holding sword, bow, trident and lotus, a gold crown, a crimson silk saree and calm fierce eyes; a temple prabhavali arch of flames glows behind her; the huge asura Mura recoils and his sword falls.",
+   "prompt": "Inside a dark cave, a radiant young goddess, Ekadasi Devi, stands in a blaze of golden light with eight arms holding sword, bow, trident and lotus, a gold crown, a crimson silk saree and calm fierce eyes, a prabhavali arch of flames behind her. In front of her, the monstrous asura Mura, charcoal-black stone skin, horns, tusks and fangs, staggers backwards shielding his eyes from her light, his jagged sword falling from his hand. Behind her, the sleeping dark indigo-blue Vishnu lies on a stone ledge.",
    "size": [
     1344,
     768
@@ -44,7 +44,7 @@
   },
   "S6_durvasa": {
    "kind": "scene",
-   "prompt": "The sage Durvasa, a very old, gaunt, wrinkled hermit with a long white beard and grey matted hair coiled high on his head, sunken cheeks, bare bony chest with sacred thread and rudraksha beads, ochre loincloth, no crown and no jewels, carrying a wooden staff and a water pot, runs barefoot in terror across the sky between worlds, looking back over his shoulder with wide frightened eyes. Behind him the blazing golden Sudarshana discus of Vishnu with flaming spokes chases him. Heavy ink splatter streaks for speed.",
+   "prompt": "Side view: the sage Durvasa, a very old gaunt hermit with a long white beard and grey matted hair coiled high, sacred thread and rudraksha beads, ochre loincloth, no crown, runs from left to right across a starry sky between worlds with a wooden staff and a water pot, his head turned back over his shoulder in terror. Close behind him on the left the Sudarshana discus: a spinning golden war-wheel with many sharp flaming spokes and a ring of fire around its rim, throwing sparks. Heavy ink splatter streaks for speed.",
    "size": [
     1344,
     768
@@ -52,7 +52,7 @@
   },
   "S7_madhu_kaitabha": {
    "kind": "scene",
-   "prompt": "On the endless stormy cosmic ocean two colossal monstrous asura brothers, Madhu and Kaitabha, hulking demons with rough charcoal-black stone skin, bulging red eyes, tusks and bared fangs, horns, wild matted hair, bone ornaments, no crowns, loom over Lord Vishnu with four arms, deep indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, holding the conch and the Sudarshana discus, who stands calm on the water facing them with the discus raised; Brahma trembles on a lotus in the background.",
+   "prompt": "On the stormy cosmic ocean, Lord Vishnu with four arms, deep dark indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, stands large in the centre foreground on the water, calm, holding the Sudarshana discus raised high in his upper right hand and the conch in his upper left. Flanking him left and right, two colossal monstrous asura brothers, Madhu and Kaitabha, hulking demons with charcoal-black stone skin, bulging red eyes, tusks, fangs, horns and bone ornaments, loom with clubs raised.",
    "size": [
     1344,
     768
