@@ -94,6 +94,9 @@ def pod_id():
 
 
 def base(pid=None):
+    # COMFY_URL points at a ComfyUI that is already running (e.g. http://127.0.0.1:8188 on the laptop): no pod needed.
+    if os.environ.get("COMFY_URL") and not pid:
+        return os.environ["COMFY_URL"].rstrip("/")
     return f"https://{pid or pod_id()}-8188.proxy.runpod.net"
 
 

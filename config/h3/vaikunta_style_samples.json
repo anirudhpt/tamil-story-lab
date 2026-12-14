@@ -1,0 +1,62 @@
+{
+ "title": "Vaikunta Ekadasi: style samples (temple-bronze painting look)",
+ "style": "Devotional South Indian temple-art painting. Every figure looks like an ancient Chola temple sculpture come alive: dark granite and blackened bronze with a deep indigo-blue sheen, burnished gold-leaf crowns, ornaments and halos, crimson silk. Warm light parchment-brown ground with ink-wash texture, fine charcoal crosshatching and ink splatter at the edges, carved Dravidian pillars and gopuram silhouettes, oil-lamp glow, strong but well-lit chiaroscuro, faces clearly visible, reverent and majestic, wide 16:9 cinematic composition.",
+ "refs": {
+  "S1_door": {
+   "kind": "scene",
+   "prompt": "Before dawn in the month of Margazhi at Srirangam: the great carved stone temple door, the Paramapada Vasal, swings open and brilliant golden light pours out of the gap; in the foreground thousands of devotees with folded hands raised, mist rising from the Kaveri river, rows of brass oil lamps.",
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "S2_ranganatha": {
+   "kind": "scene",
+   "prompt": "Lord Vishnu with four arms, deep indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, holding the conch and the Sudarshana discus, as Ranganatha, reclines on the coils of the five-hooded serpent Adisesha floating on the cosmic ocean of milk, eyes half closed in yoga sleep; Goddess Lakshmi sits at his feet; a lotus rises from his navel with four-faced Brahma seated on it.",
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "S3_mura_indra": {
+   "kind": "scene",
+   "prompt": "The giant asura Mura, fanged, wild-haired, holding a huge curved sword, stands triumphant over a fallen celestial army; Indra, king of the devas, crowned and holding the vajra thunderbolt, retreats in defeat on the white elephant Airavata; smoke and fire rise over a celestial city of temple towers.",
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "S4_cave": {
+   "kind": "scene",
+   "prompt": "Inside a deep Himalayan cave at Badrikashrama, Lord Vishnu with four arms, deep indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, holding the conch and the Sudarshana discus, lies asleep on a stone ledge; at the cave mouth the huge charcoal-black asura Mura creeps in with his sword raised, his long shadow falling across the sleeping god; a single shaft of cold light.",
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "S5_ekadasi": {
+   "kind": "scene",
+   "prompt": "A radiant young goddess, Ekadasi Devi, bursts out in a blaze of golden light from the body of the sleeping Lord Vishnu inside a dark cave; she has eight arms holding sword, bow, trident and lotus, a gold crown, a crimson silk saree and calm fierce eyes; a temple prabhavali arch of flames glows behind her; the huge asura Mura recoils and his sword falls.",
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "S6_durvasa": {
+   "kind": "scene",
+   "prompt": "The sage Durvasa, old and thin, long matted grey hair piled on his head, rudraksha beads, wooden staff and water pot, runs in terror across the sky between worlds, looking back over his shoulder; behind him the blazing golden Sudarshana discus of Vishnu with flaming spokes chases him; heavy ink splatter streaks for speed.",
+   "size": [
+    1344,
+    768
+   ]
+  },
+  "S7_madhu_kaitabha": {
+   "kind": "scene",
+   "prompt": "On the endless stormy cosmic ocean two colossal asura brothers, Madhu and Kaitabha, muscular, fanged, wearing crude gold ornaments, loom over Lord Vishnu with four arms, deep indigo-blue skin, tall gold kireeta crown, white and red namam on the forehead, holding the conch and the Sudarshana discus, who stands calm on the water facing them with the discus raised; Brahma trembles on a lotus in the background.",
+   "size": [
+    1344,
+    768
+   ]
+  }
+ }
+}
