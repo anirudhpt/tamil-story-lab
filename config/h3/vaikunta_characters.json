@@ -1,0 +1,62 @@
+{
+ "title": "Vaikunta Ekadasi: locked character sheets",
+ "style": "Devotional South Indian temple-art painting, figures rendered with the weight and carved detail of ancient Chola stone and bronze sculpture: dark granite, blackened bronze with an indigo sheen, burnished gold-leaf highlights, crimson silk. Warm light parchment-brown ground with ink-wash texture, fine charcoal crosshatching and ink splatter at the edges, carved Dravidian pillars and gopuram silhouettes, oil-lamp glow, well-lit chiaroscuro, faces clearly visible.",
+ "refs": {
+  "vishnu": {
+   "kind": "character",
+   "prompt": "Lord Vishnu, a serene young god with four arms, skin the deep saturated indigo-blue of a rain cloud (vivid indigo, never grey, never black), tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces and armlets, yellow silk pitambara dhoti, holding the conch in the upper left hand and the spinning golden Sudarshana discus in the upper right hand, lower right hand raised in blessing. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  },
+  "mura": {
+   "kind": "character",
+   "prompt": "The asura Mura, a hulking monstrous demon with rough charcoal-black stone skin, bulging red eyes, long curved tusks and bared fangs, two thick ram-like horns growing straight out of a completely bald bare scalp, wild matted black hair at the back, a heavy pot belly, bone and skull necklace, tiger-skin loincloth, holding a huge jagged black sword. A bare horned head with nothing on it. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  },
+  "ekadasi": {
+   "kind": "character",
+   "prompt": "Ekadasi Devi, a radiant young warrior goddess with warm golden skin, eight arms holding sword, bow, arrow, trident, discus, conch, lotus and shield, gold crown, crimson silk saree with gold border, calm fierce eyes, a ring of flames behind her like a temple prabhavali arch. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  },
+  "durvasa": {
+   "kind": "character",
+   "prompt": "The sage Durvasa, a very old gaunt hermit with pale wheat-brown human skin smeared with white ash, a long white beard, grey matted hair coiled high in a topknot, sunken cheeks, bony bare chest with sacred thread and rudraksha beads, ochre loincloth, a wooden staff and a brass water pot, a stern angry face. Bare head with only his own hair. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  },
+  "madhu": {
+   "kind": "character",
+   "prompt": "The asura Madhu, a tall lean sinewy demon with charcoal-black stone skin, a long pointed black beard, bulging red eyes, tusks, two curved horns on a bare bald scalp, bone ornaments, holding a long spiked club. A bare horned head with nothing on it. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  },
+  "kaitabha": {
+   "kind": "character",
+   "prompt": "The asura Kaitabha, a short broad pot-bellied demon with dark red-brown stone skin, no beard, a wide fanged grin, bulging yellow eyes, one thick horn in the middle of a bare bald scalp, bone ornaments, holding a trident. A bare horned head with nothing on it. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  },
+  "indra": {
+   "kind": "character",
+   "prompt": "Indra, king of the devas, a handsome mature god with shining golden skin, a gold crown, many eyes painted on his body, jewelled armour, holding the vajra thunderbolt, standing beside the white four-tusked elephant Airavata. Full-body character reference, standing, facing the camera, whole figure visible head to feet, centred, plain light parchment background, even soft light, sharp face and costume detail.",
+   "size": [
+    768,
+    1344
+   ]
+  }
+ }
+}
