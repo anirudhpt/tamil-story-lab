@@ -1,0 +1,3862 @@
+{
+ "look": "config/painterly/vaikunta_varnish_samples.md",
+ "size": "1536x1024",
+ "shots": [
+  {
+   "id": "B1-01",
+   "lines": [
+    1,
+    2
+   ],
+   "start": 0.0,
+   "end": 4.5,
+   "dur": 4.5,
+   "chars": [],
+   "prompt": "Pre-dawn mist over the Srirangam temple: the towering Rajagopuram silhouetted against a deep indigo sky, oil lamps glowing along the walls, a single priest's raised torch.",
+   "move": "push",
+   "text": "ரங்கா! ரங்கா! மார்கழி மாசம், விடியற்காலை நாலு மணி, ஸ்ரீரங்கம்.",
+   "still": "B1-01"
+  },
+  {
+   "id": "B1-02",
+   "lines": [
+    3,
+    3
+   ],
+   "start": 4.5,
+   "end": 13.01,
+   "dur": 8.51,
+   "chars": [],
+   "prompt": "The banks of the Kaveri before dawn: a vast crowd of shivering devotees in shawls and sarees stretching into the mist, breath visible in the cold, lamps flickering.",
+   "move": "panR",
+   "text": "காவிரிக் கரையில, குளிர்ல நடுங்கிக்கிட்டு, லட்சக்கணக்கான பேர்.",
+   "still": "B1-02"
+  },
+  {
+   "id": "B1-03",
+   "lines": [
+    4,
+    6
+   ],
+   "start": 13.01,
+   "end": 23.61,
+   "dur": 10.6,
+   "chars": [],
+   "prompt": "A huge carved stone temple door, closed and bolted with heavy bronze bars, thousands of devotees' faces turned towards it in lamplight.",
+   "move": "push",
+   "text": "எல்லாரோட கண்ணும் ஒரே ஒரு கதவு மேல. வருஷம் முழுக்க அந்தக் கதவு மூடியே கிடக்கும். வருஷத்துல ஒரே ஒரு நாள் தான் திறக்கும்.",
+   "still": "B1-03"
+  },
+  {
+   "id": "B1-04",
+   "lines": [
+    7,
+    8
+   ],
+   "start": 23.61,
+   "end": 31.43,
+   "dur": 7.82,
+   "chars": [],
+   "prompt": "The great carved door, the Paramapada Vasal, swinging open; brilliant golden light pours through the gap onto the waiting crowd with palms joined high above their heads.",
+   "move": "push",
+   "text": "அதுக்குப் பேரு… சொர்க்க வாசல். பரமபத வாசல். அந்த வாசல் வழியா போனா, வைகுண்டமே போன மாதிரின்னு நம்பிக்கை.",
+   "still": "B1-04"
+  },
+  {
+   "id": "B1-05",
+   "lines": [
+    9,
+    9
+   ],
+   "start": 31.43,
+   "end": 34.47,
+   "dur": 3.04,
+   "chars": [],
+   "prompt": "Tirumala hill temple at dawn, a golden gateway glowing, pilgrims climbing stone steps through the mist.",
+   "move": "panL",
+   "text": "திருமலையிலயும் அதே நாள், வைகுண்ட துவாரம் திறக்குது.",
+   "still": "B1-05"
+  },
+  {
+   "id": "B1-06",
+   "lines": [
+    10,
+    12
+   ],
+   "start": 34.47,
+   "end": 47.28,
+   "dur": 12.81,
+   "chars": [],
+   "prompt": "Close view of the open golden doorway glowing in darkness, an empty stone threshold, mysterious.",
+   "move": "hold",
+   "text": "ஆனா ஒரு விஷயம் உங்களுக்குத் தெரியுமா? கோவில் கதைப்படி, அந்த வாசல் முதல்ல திறந்தது பக்தர்களுக்காக இல்ல. முனிவர்களுக்காகவும் இல்ல.",
+   "still": "B1-06"
+  },
+  {
+   "id": "B1-07",
+   "lines": [
+    13,
+    14
+   ],
+   "start": 47.28,
+   "end": 55.81,
+   "dur": 8.53,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Two colossal asura brothers, Madhu and Kaitabha, emerging as dark silhouettes from a storm, red eyes glowing, ominous.",
+   "move": "push",
+   "text": "விஷ்ணுவோட சண்டை போட்ட ரெண்டு அசுரர்களுக்காக! எதிரிகளுக்கு எதுக்கு சொர்க்க வாசல்?",
+   "still": "B1-07"
+  },
+  {
+   "id": "B1-08",
+   "lines": [
+    15,
+    16
+   ],
+   "start": 55.81,
+   "end": 62.37,
+   "dur": 6.56,
+   "chars": [],
+   "prompt": "A bronze plate of untouched rice and a banana leaf by a single brass oil lamp, a devotee's hand pausing above it.",
+   "move": "hold",
+   "text": "அதுக்கு முன்னால இன்னும் சில கேள்விகள் இருக்கு. ஏகாதசி அன்னைக்கு ஏன் சாப்பிடக் கூடாது?",
+   "still": "B1-08"
+  },
+  {
+   "id": "B1-09",
+   "lines": [
+    17,
+    17
+   ],
+   "start": 62.37,
+   "end": 66.52,
+   "dur": 4.15,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu kneeling exhausted on a battlefield, his discus lowered, smoke all around, a rare moment of defeat.",
+   "move": "pull",
+   "text": "ஒரு யுத்தத்துல, விஷ்ணுவே தோத்துப் போனாருன்னு தெரியுமா?",
+   "still": "B1-09"
+  },
+  {
+   "id": "B1-10",
+   "lines": [
+    18,
+    18
+   ],
+   "start": 66.52,
+   "end": 74.89,
+   "dur": 8.37,
+   "chars": [
+    "vishnu",
+    "ekadasi"
+   ],
+   "prompt": "In a dark cave a radiant goddess bursts out of golden light from the body of the sleeping Lord Vishnu.",
+   "move": "push",
+   "text": "அவர் தூங்கிட்டு இருக்கும்போது, அவரோட உடம்புல இருந்து ஒரு தேவி வெளியே வந்தா… ஒரு தடவை இல்ல, ரெண்டு தடவை!",
+   "still": "B1-10"
+  },
+  {
+   "id": "B1-11",
+   "lines": [
+    19,
+    19
+   ],
+   "start": 74.89,
+   "end": 82.19,
+   "dur": 7.3,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "The old sage Durvasa running in terror across the sky, the flaming Sudarshana discus chasing him.",
+   "move": "panL",
+   "text": "ஒரு முனிவர், மூணு உலகத்துலயும் உயிருக்குப் பயந்து ஓடினார்… ஒரு மடக்குத் தண்ணீருக்காக.",
+   "still": "B1-11"
+  },
+  {
+   "id": "B1-12",
+   "lines": [
+    20,
+    21
+   ],
+   "start": 82.19,
+   "end": 90.17,
+   "dur": 7.98,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu reclining on Adisesha on the cosmic ocean, a golden glow rising, the sky turning to dawn.",
+   "move": "pull",
+   "text": "இந்த எல்லாக் கதையும் ஒரே ஒரு நாள்ல வந்து சேருது. அந்த நாள் தான்… வைகுண்ட ஏகாதசி.",
+   "still": "B1-12"
+  },
+  {
+   "id": "B1-13",
+   "lines": [
+    22,
+    24
+   ],
+   "start": 90.17,
+   "end": 105.3,
+   "dur": 15.13,
+   "chars": [],
+   "prompt": "Ancient palm-leaf manuscripts unrolled on a temple floor beside a brass lamp, their bundles tied with thread.",
+   "move": "panR",
+   "text": "இது வெறும் கதை இல்ல. பத்ம புராணம், பாகவதம், மார்க்கண்டேய புராணம்… மூணு நூல்கள்ல இருந்து, ஒவ்வொரு வரியும். எது புராணம், எது கோவில் மரபுன்னு, தெளிவா சொல்லிட்டே வர்றேன்.",
+   "still": "B1-13"
+  },
+  {
+   "id": "B1-14",
+   "lines": [
+    25,
+    26
+   ],
+   "start": 105.3,
+   "end": 113.96,
+   "dur": 8.66,
+   "chars": [],
+   "prompt": "The golden doorway again, now seen from far down a long dark pillared corridor, a single figure-less light at its end.",
+   "move": "push",
+   "text": "அந்த வாசல் முதல்ல யாருக்காகத் திறந்ததுன்னு… கடைசில சொல்றேன். அதுவரைக்கும், ஒரு கேள்வியை மனசுல வச்சுக்கோங்க.",
+   "still": "B1-14"
+  },
+  {
+   "id": "B1-15",
+   "lines": [
+    27,
+    28
+   ],
+   "start": 113.96,
+   "end": 123.65,
+   "dur": 9.69,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu asleep on the serpent Adisesha in the dark cosmic ocean, the whole universe dim and waiting around him.",
+   "move": "pull",
+   "text": "கடவுள் தூங்கும்போது… உலகத்தை யார் காப்பாத்துவா? வைகுண்ட ஏகாதசி… முழு கதை.",
+   "still": "B1-15"
+  },
+  {
+   "id": "B2-01",
+   "lines": [
+    29,
+    31
+   ],
+   "start": 123.65,
+   "end": 131.11,
+   "dur": 7.46,
+   "chars": [],
+   "prompt": "An ancient sage's hand counting on his fingers beside eleven small brass lamps in a row on a temple step, the eleventh glowing brightest.",
+   "move": "panR",
+   "text": "முதல்ல ஒரு சின்னக் கேள்வி. ஏகாதசின்னா என்ன? ஏகாதசன்னா சமஸ்கிருதத்துல பதினொன்று.",
+   "still": "B2-01"
+  },
+  {
+   "id": "B2-02",
+   "lines": [
+    32,
+    35
+   ],
+   "start": 131.11,
+   "end": 140.79,
+   "dur": 9.68,
+   "chars": [],
+   "prompt": "The night sky over a temple tank: the moon shown in its waxing and waning phases across the sky above the gopuram, reflected in the water.",
+   "move": "panR",
+   "text": "அமாவாசைக்கு அப்புறம் பதினோராவது நாள், ஒரு ஏகாதசி. பௌர்ணமிக்கு அப்புறம் பதினோராவது நாள், இன்னொரு ஏகாதசி. மாசத்துக்கு ரெண்டு, வருஷத்துக்கு இருபத்தி நாலு. வளர்பிறையோ தேய்பிறையோ, ரெண்டும் ஒரே மகிமைன்னு பத்ம புராணம் சொல்லுது.",
+   "still": "B2-02"
+  },
+  {
+   "id": "B2-02b",
+   "lines": [
+    32,
+    35
+   ],
+   "start": 140.79,
+   "end": 150.46,
+   "dur": 9.67,
+   "chars": [],
+   "prompt": "Closer, different angle on the same moment: The night sky over a temple tank: the moon shown in its waxing and waning phases across the sky above the gopuram, reflected in the water.",
+   "move": "panL",
+   "text": "அமாவாசைக்கு அப்புறம் பதினோராவது நாள், ஒரு ஏகாதசி. பௌர்ணமிக்கு அப்புறம் பதினோராவது நாள், இன்னொரு ஏகாதசி. மாசத்துக்கு ரெண்டு, வருஷத்துக்கு இருபத்தி நாலு. வளர்பிறையோ தேய்பிறையோ, ரெண்டும் ஒரே மகிமைன்னு பத்ம புராணம் சொல்லுது.",
+   "still": "B2-02b"
+  },
+  {
+   "id": "B2-03",
+   "lines": [
+    36,
+    37
+   ],
+   "start": 150.46,
+   "end": 158.81,
+   "dur": 8.35,
+   "chars": [],
+   "prompt": "The Srirangam temple decorated for the Margazhi festival, kolam patterns on the ground, flower garlands, dawn mist.",
+   "move": "push",
+   "text": "மார்கழி மாசத்துல வர்ற வளர்பிறை ஏகாதசி தான்… வைகுண்ட ஏகாதசி. இந்த வருஷம், டிசம்பர் இருபது, ஞாயிற்றுக்கிழமை.",
+   "still": "B2-03"
+  },
+  {
+   "id": "B2-04",
+   "lines": [
+    38,
+    41
+   ],
+   "start": 158.81,
+   "end": 173.49,
+   "dur": 14.68,
+   "chars": [],
+   "prompt": "A Tamil family keeping the fast at night: an empty plate, a lamp, family members awake singing devotional songs through the night.",
+   "move": "hold",
+   "text": "விரதம் எப்படின்னு புராணங்கள் சொல்லுது. முந்தின நாள், தசமி அன்னைக்கு, ஒரு வேளை மட்டும் சாப்பாடு. ஏகாதசி அன்னைக்கு, எதுவுமே சாப்பிடக் கூடாது. ராத்திரி முழுக்க தூங்காம, கண் விழிப்பு.",
+   "still": "B2-04"
+  },
+  {
+   "id": "B2-05",
+   "lines": [
+    42,
+    44
+   ],
+   "start": 173.49,
+   "end": 186.14,
+   "dur": 12.65,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Dawn of the twelfth day: a devotee breaking the fast with tulsi water before a shrine of Vishnu, the morning light golden.",
+   "move": "push",
+   "text": "மறுநாள், துவாதசி அன்னைக்கு தான் விரதம் முடிக்கணும். ஏகாதசியும் துவாதசியும் சேர்ற அந்த நேரத்துக்கு ஒரு பேர் இருக்கு… ஹரிவாசரம். அதாவது, விஷ்ணுவே இருக்கிற நேரம்.",
+   "still": "B2-05"
+  },
+  {
+   "id": "B2-06",
+   "lines": [
+    45,
+    48
+   ],
+   "start": 186.14,
+   "end": 201.64,
+   "dur": 15.5,
+   "chars": [],
+   "prompt": "An old grandmother storyteller in a lamp-lit Tamil village courtyard, children gathered around listening wide-eyed.",
+   "move": "push",
+   "text": "சரி, இங்கே எல்லாருக்கும் வர்ற கேள்வி ஒண்ணு தான். சாமி, ஒரு நாள் சாப்பிடாம இருந்தா என்ன ஆயிடப் போகுது? ஏன் அந்த நாள்ல மட்டும் இவ்வளவு கட்டுப்பாடு? இதுக்கு பத்ம புராணம் ஒரு விசித்திரமான கதை சொல்லுது.",
+   "still": "B2-06"
+  },
+  {
+   "id": "B2-07",
+   "lines": [
+    49,
+    51
+   ],
+   "start": 201.64,
+   "end": 212.63,
+   "dur": 10.99,
+   "chars": [
+    "papa"
+   ],
+   "prompt": "Out of a swirling cosmic darkness the monstrous Papa Purusha, the embodiment of sin, takes form: a huge black figure with yellow eyes.",
+   "move": "push",
+   "text": "ரொம்ப ஆரம்பத்துல, உலகத்தைப் படைச்ச பிறகு, பரம்பொருள் ஒருத்தனைப் படைச்சார். அவன் பேரு… பாப புருஷன். பாவத்துக்கே ஒரு உருவம்.",
+   "still": "B2-07"
+  },
+  {
+   "id": "B2-08",
+   "lines": [
+    52,
+    54
+   ],
+   "start": 212.63,
+   "end": 223.0,
+   "dur": 10.37,
+   "chars": [
+    "papa"
+   ],
+   "prompt": "Close on Papa Purusha: his huge black body, each limb marked by a different sin, glowing yellow eyes, terrifying.",
+   "move": "tiltU",
+   "text": "அவனோட ஒவ்வொரு உறுப்பும், ஒரு பெரிய பாவம். தலை ஒரு பாவம், கண் ஒரு பாவம், கை ஒரு பாவம்… பெரிய உடம்பு, கறுப்பு நிறம், மஞ்சள் கண்கள்.",
+   "still": "B2-08"
+  },
+  {
+   "id": "B2-09",
+   "lines": [
+    55,
+    57
+   ],
+   "start": 223.0,
+   "end": 235.98,
+   "dur": 12.98,
+   "chars": [
+    "yama"
+   ],
+   "prompt": "Lord Vishnu taking the form of Yama, lord of death, dark green-skinned on a black buffalo with a noose, before the gates of the hells.",
+   "move": "push",
+   "text": "அவனைக் கட்டுப்படுத்த, விஷ்ணுவே எமனா மாறினார். நரகங்களைப் படைச்சார். பாவம் பண்றவங்க, எமனோட உத்தரவுப்படி நரகத்துக்குப் போனாங்க.",
+   "still": "B2-09"
+  },
+  {
+   "id": "B2-10",
+   "lines": [
+    58,
+    59
+   ],
+   "start": 235.98,
+   "end": 245.17,
+   "dur": 9.19,
+   "chars": [
+    "vishnu",
+    "yama"
+   ],
+   "prompt": "Lord Vishnu riding the great eagle Garuda into the realm of Yama, who welcomes him and offers a golden throne.",
+   "move": "panR",
+   "text": "ஒரு நாள், விஷ்ணு கருடன் மேல ஏறி, எமலோகத்துக்குப் போனார். எமன் சந்தோஷமா வரவேற்று, தங்க ஆசனத்துல உட்கார வச்சார்.",
+   "still": "B2-10"
+  },
+  {
+   "id": "B2-11",
+   "lines": [
+    60,
+    62
+   ],
+   "start": 245.17,
+   "end": 253.0,
+   "dur": 7.83,
+   "chars": [],
+   "prompt": "From the southern side of Yama's realm, a red glow and thousands of wailing souls in torment, smoke and fire.",
+   "move": "push",
+   "text": "அப்போ, தெற்குப் பக்கத்துல இருந்து ஒரு சத்தம் கேட்டுச்சு. அழுகைச் சத்தம். ஆயிரக்கணக்கான பேர் ஒண்ணா கதறுற சத்தம்.",
+   "still": "B2-11"
+  },
+  {
+   "id": "B2-12",
+   "lines": [
+    63,
+    65
+   ],
+   "start": 253.0,
+   "end": 264.66,
+   "dur": 11.66,
+   "chars": [
+    "vishnu",
+    "yama"
+   ],
+   "prompt": "Vishnu on the golden throne turning, concerned, as Yama bows and explains, the red glow of the hells behind them.",
+   "move": "hold",
+   "text": "எமா, இது என்ன சத்தம்? எமன் சொன்னார்: சுவாமி, தங்கள் கையால பாவம் பண்ணவங்க, என் நரகத்துல வேகுறாங்க. பாவ மரத்தோட பழத்தைச் சாப்பிடுறது, ரொம்பக் கஷ்டம், சுவாமி.",
+   "still": "B2-12"
+  },
+  {
+   "id": "B2-13",
+   "lines": [
+    66,
+    68
+   ],
+   "start": 264.66,
+   "end": 275.51,
+   "dur": 10.85,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu walking into the terrible hells, souls in torment reaching towards his light.",
+   "move": "push",
+   "text": "விஷ்ணு எழுந்து, நேரா அந்த நரகத்துக்கே போனார். ரௌரவம் மாதிரி பயங்கரமான நரகங்கள். அங்கே துடிக்கிற மனுஷங்களைப் பார்த்தார்.",
+   "still": "B2-13"
+  },
+  {
+   "id": "B2-14",
+   "lines": [
+    69,
+    70
+   ],
+   "start": 275.51,
+   "end": 283.84,
+   "dur": 8.33,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Close on Lord Vishnu's face full of compassion, a tear on his cheek, the hellfire reflected in his eyes.",
+   "move": "push",
+   "text": "அவரோட மனசு உருகிப் போச்சு. நானே இவங்களைப் படைச்சேன்… நான் இருக்கும்போதே இவங்க இப்படித் துடிக்கணுமா?",
+   "still": "B2-14"
+  },
+  {
+   "id": "B2-15",
+   "lines": [
+    71,
+    73
+   ],
+   "start": 283.84,
+   "end": 292.72,
+   "dur": 8.88,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu dissolving into a great radiant light shaped like a golden sun, the eleventh day being born.",
+   "move": "pull",
+   "text": "அந்த நிமிஷம், ஒரு அதிசயம் நடந்துச்சு. விஷ்ணுவே… ஒரு நாளா மாறினார். ஏகாதசி என்கிற நாளா!",
+   "still": "B2-15"
+  },
+  {
+   "id": "B2-16",
+   "lines": [
+    74,
+    76
+   ],
+   "start": 292.72,
+   "end": 306.2,
+   "dur": 13.48,
+   "chars": [],
+   "prompt": "The tormented souls rising out of the hells as luminous figures, freed, ascending towards the light.",
+   "move": "tiltU",
+   "text": "அந்த நாளோட மகிமையை, எல்லாப் பாவிகளுக்கும் சொன்னார். அந்த நாளைக் கடைப்பிடிச்சவங்களோட பாவம் எல்லாம் உதிர்ந்து போச்சு. நரகத்துல இருந்தவங்க, நேரா மேல் உலகத்துக்குப் போனாங்க!",
+   "still": "B2-16"
+  },
+  {
+   "id": "B2-17",
+   "lines": [
+    77,
+    77
+   ],
+   "start": 306.2,
+   "end": 311.73,
+   "dur": 5.53,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "A glowing golden goddess-like radiance in the shape of Vishnu over a temple at dawn.",
+   "move": "hold",
+   "text": "அதனால தான் பத்ம புராணம் சொல்லுது: ஏகாதசி வெறும் தேதி இல்ல, விஷ்ணுவோட உருவமே.",
+   "still": "B2-17"
+  },
+  {
+   "id": "B2-18",
+   "lines": [
+    78,
+    82
+   ],
+   "start": 311.73,
+   "end": 319.87,
+   "dur": 8.14,
+   "chars": [
+    "papa"
+   ],
+   "prompt": "Papa Purusha alone and frightened, his work undone, running towards Vishnu.",
+   "move": "panL",
+   "text": "ஆனா இந்தக் கதையில, ஒருத்தனுக்கு மட்டும் பெரிய பிரச்சனை. யாருக்கு? பாப புருஷனுக்கு தான்! பாவம் இல்லன்னா, அவனுக்கு வேலையே இல்லையே. பயந்து போய், விஷ்ணு கிட்ட ஓடி வந்தான்.",
+   "still": "B2-18"
+  },
+  {
+   "id": "B2-18b",
+   "lines": [
+    78,
+    82
+   ],
+   "start": 319.87,
+   "end": 328.0,
+   "dur": 8.13,
+   "chars": [
+    "papa"
+   ],
+   "prompt": "Closer, different angle on the same moment: Papa Purusha alone and frightened, his work undone, running towards Vishnu.",
+   "move": "panR",
+   "text": "ஆனா இந்தக் கதையில, ஒருத்தனுக்கு மட்டும் பெரிய பிரச்சனை. யாருக்கு? பாப புருஷனுக்கு தான்! பாவம் இல்லன்னா, அவனுக்கு வேலையே இல்லையே. பயந்து போய், விஷ்ணு கிட்ட ஓடி வந்தான்.",
+   "still": "B2-18b"
+  },
+  {
+   "id": "B2-19",
+   "lines": [
+    83,
+    85
+   ],
+   "start": 328.0,
+   "end": 340.16,
+   "dur": 12.16,
+   "chars": [
+    "papa",
+    "vishnu"
+   ],
+   "prompt": "Papa Purusha prostrate before Lord Vishnu with palms joined, pleading, as Vishnu looks down.",
+   "move": "hold",
+   "text": "கை கூப்பி, புகழ்ந்து பாடினான். சுவாமி, உங்க ஏகாதசியைப் பார்த்து, நான் எங்கே போய் ஒளிஞ்சுக்கிறது? மனுஷங்க, மிருகங்க, மரம், மலை… எல்லா இடத்துலயும் இந்த நாள் என்னைத் துரத்துது!",
+   "still": "B2-19"
+  },
+  {
+   "id": "B2-20",
+   "lines": [
+    86,
+    87
+   ],
+   "start": 340.16,
+   "end": 347.62,
+   "dur": 7.46,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu smiling gently and raising his hand.",
+   "move": "push",
+   "text": "விஷ்ணு சிரிச்சார். சரி, ஏகாதசி அன்னைக்கு மட்டும், நீ ஒரு இடத்துல ஒளிஞ்சுக்கலாம்.",
+   "still": "B2-20"
+  },
+  {
+   "id": "B2-21",
+   "lines": [
+    88,
+    90
+   ],
+   "start": 347.62,
+   "end": 353.56,
+   "dur": 5.94,
+   "chars": [
+    "papa"
+   ],
+   "prompt": "Papa Purusha shrinking into a small dark shadow and hiding inside a heap of cooked rice on a banana leaf.",
+   "move": "push",
+   "text": "எங்கே, சுவாமி? அன்னத்துக்குள்ள. சாப்பாட்டுக்குள்ள!",
+   "still": "B2-21"
+  },
+  {
+   "id": "B2-22",
+   "lines": [
+    91,
+    93
+   ],
+   "start": 353.56,
+   "end": 366.0,
+   "dur": 12.44,
+   "chars": [],
+   "prompt": "A heap of white rice on a banana leaf with a sinister dark shadow inside it, an untouched meal by a lamp.",
+   "move": "push",
+   "text": "அதனால தான் பத்ம புராணம் அழுத்தமா சொல்லுது. ஏகாதசி அன்னைக்கு சாப்பிடாதீங்க, சாப்பிடாதீங்க. ஏன்னா அன்னைக்கு சாப்பாட்டுல ஒளிஞ்சிருக்கிறது… பாவமே!",
+   "still": "B2-22"
+  },
+  {
+   "id": "B2-23",
+   "lines": [
+    94,
+    96
+   ],
+   "start": 366.0,
+   "end": 379.21,
+   "dur": 13.21,
+   "chars": [],
+   "prompt": "A Tamil grandmother in a kitchen gently pushing aside a pot of rice on Ekadasi day, children watching.",
+   "move": "hold",
+   "text": "நூல் அன்னம்னு தான் சொல்லுது. ஆனா நம்ம வீடுகள்ல, அன்னைக்கு முக்கியமா அரிசியைத் தவிர்க்கிறாங்க. பாட்டி சொல்ற அன்னைக்கு சோறு கிடையாது பின்னால இருக்கிறது, இந்தக் கதை தான்.",
+   "still": "B2-23"
+  },
+  {
+   "id": "B2-24",
+   "lines": [
+    97,
+    102
+   ],
+   "start": 379.21,
+   "end": 389.5,
+   "dur": 10.29,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "A tender image: Ekadasi Devi as a protective mother, embracing devotees of every age under her golden light.",
+   "move": "pull",
+   "text": "அதே அத்தியாயத்துல, ஒரு அழகான வரி இருக்கு. அம்மா கூட இந்த உலகத்துல மட்டும் தான் காப்பாத்துவா. ஏகாதசி, எல்லா உலகத்துலயும் காப்பாத்துவா. ஏகாதசி தான் உண்மையான அம்மா. கவனிச்சீங்களா? அம்மா. நூல் ஏகாதசியை ஒரு அவளா, ஒரு பெண்ணா பேசுது.",
+   "still": "B2-24"
+  },
+  {
+   "id": "B2-24b",
+   "lines": [
+    97,
+    102
+   ],
+   "start": 389.5,
+   "end": 399.79,
+   "dur": 10.29,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Closer, different angle on the same moment: A tender image: Ekadasi Devi as a protective mother, embracing devotees of every age under her golden light.",
+   "move": "push",
+   "text": "அதே அத்தியாயத்துல, ஒரு அழகான வரி இருக்கு. அம்மா கூட இந்த உலகத்துல மட்டும் தான் காப்பாத்துவா. ஏகாதசி, எல்லா உலகத்துலயும் காப்பாத்துவா. ஏகாதசி தான் உண்மையான அம்மா. கவனிச்சீங்களா? அம்மா. நூல் ஏகாதசியை ஒரு அவளா, ஒரு பெண்ணா பேசுது.",
+   "still": "B2-24b"
+  },
+  {
+   "id": "B2-25",
+   "lines": [
+    103,
+    107
+   ],
+   "start": 399.79,
+   "end": 414.98,
+   "dur": 15.19,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi revealed as a warrior: eight arms holding weapons, standing tall against a fiery sky.",
+   "move": "tiltU",
+   "text": "இங்கே தான் இந்தக் கதை இன்னொரு திருப்பம் எடுக்குது. ஏன்னா பத்ம புராணத்துலயே, ஏகாதசி பிறந்ததுக்கு இன்னொரு கதையும் இருக்கு. அதுல ஏகாதசி ஒரு நாள் இல்ல. ஒரு பெண். கையில ஆயுதம் ஏந்தின ஒரு போர்வீராங்கனை.",
+   "still": "B2-25"
+  },
+  {
+   "id": "B2-26",
+   "lines": [
+    108,
+    110
+   ],
+   "start": 414.98,
+   "end": 425.9,
+   "dur": 10.92,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "An ancient golden age landscape of the Krita Yuga, huge temples and forests under a strange sky, a sense of the distant past.",
+   "move": "pull",
+   "text": "அந்தக் கதையில… விஷ்ணுவே தோத்துப் போறார். அது எப்படி சாத்தியம்? அதுக்கு, கிருத யுகத்துக்குப் போகணும்.",
+   "still": "B2-26"
+  },
+  {
+   "id": "B3-01",
+   "lines": [
+    111,
+    113
+   ],
+   "start": 425.9,
+   "end": 433.33,
+   "dur": 7.43,
+   "chars": [
+    "krishna",
+    "yudhishthira"
+   ],
+   "prompt": "Lord Krishna seated on a carved stone seat in a palace hall, speaking; King Yudhishthira sitting before him with palms joined, listening.",
+   "move": "push",
+   "text": "இந்தக் கதையை முதல்ல சொன்னது யாரு தெரியுமா? கிருஷ்ணர். கேட்டது, தர்மபுத்திரர் யுதிஷ்டிரர்.",
+   "still": "B3-01"
+  },
+  {
+   "id": "B3-02",
+   "lines": [
+    114,
+    115
+   ],
+   "start": 433.33,
+   "end": 441.11,
+   "dur": 7.78,
+   "chars": [
+    "yudhishthira"
+   ],
+   "prompt": "Close view of King Yudhishthira's earnest face asking a question, lamplight on his crown.",
+   "move": "hold",
+   "text": "கிருஷ்ணா, இந்த ஏகாதசி எப்படி வந்துச்சு? ஏன் இவ்வளவு புனிதம்? கிருஷ்ணர் ஆரம்பிச்சார்.",
+   "still": "B3-02"
+  },
+  {
+   "id": "B3-03",
+   "lines": [
+    116,
+    116
+   ],
+   "start": 441.11,
+   "end": 445.03,
+   "dur": 3.92,
+   "chars": [
+    "krishna"
+   ],
+   "prompt": "Lord Krishna raising one hand as he begins a story, his eyes distant, a faint vision of an ancient world in the air behind him.",
+   "move": "push",
+   "text": "பார்த்தா, ரொம்ப காலத்துக்கு முன்னால, கிருத யுகத்துல…",
+   "still": "B3-03"
+  },
+  {
+   "id": "B3-04",
+   "lines": [
+    117,
+    118
+   ],
+   "start": 445.03,
+   "end": 453.51,
+   "dur": 8.48,
+   "chars": [
+    "talajangha"
+   ],
+   "prompt": "The giant asura king Talajangha on a black stone throne in a dark fortress, horned helmet, heavy jewels, a faint lotus-gold glow of Brahma's lineage behind him.",
+   "move": "tiltU",
+   "text": "தாலஜங்கன்னு ஒரு பெரிய அசுரன் இருந்தான். ஆச்சரியம் என்னன்னா, அவன் பிரம்மாவோட வம்சத்துலயே பிறந்தவன்.",
+   "still": "B3-04"
+  },
+  {
+   "id": "B3-05",
+   "lines": [
+    119,
+    120
+   ],
+   "start": 453.51,
+   "end": 456.94,
+   "dur": 3.43,
+   "chars": [
+    "talajangha",
+    "mura"
+   ],
+   "prompt": "The young asura Mura standing beside his father Talajangha, broad-shouldered, fierce, holding a sword, eyes burning.",
+   "move": "push",
+   "text": "அவனுக்கு ஒரு மகன். அவன் பேரு… முரன்.",
+   "still": "B3-05"
+  },
+  {
+   "id": "B3-06",
+   "lines": [
+    121,
+    122
+   ],
+   "start": 456.94,
+   "end": 463.99,
+   "dur": 7.05,
+   "chars": [],
+   "prompt": "The asura city of Chandravati on a dark plain: black fortress walls, crimson banners, fires burning on its towers under a stormy sky.",
+   "move": "panR",
+   "text": "முரன் வாழ்ந்த நகரம், சந்திராவதி. பெரிய பலம், பெரிய வீரம், தேவர்களுக்கு பயங்கரம்.",
+   "still": "B3-06"
+  },
+  {
+   "id": "B3-07",
+   "lines": [
+    123,
+    123
+   ],
+   "start": 463.99,
+   "end": 466.19,
+   "dur": 2.2,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura leading a huge asura army charging up through the clouds towards the golden gates of heaven, war banners flying.",
+   "move": "push",
+   "text": "ஒரு நாள், முரன் தன் படையோட சொர்க்கத்து மேல பாய்ஞ்சான்.",
+   "still": "B3-07"
+  },
+  {
+   "id": "B3-08",
+   "lines": [
+    124,
+    126
+   ],
+   "start": 466.19,
+   "end": 474.41,
+   "dur": 8.22,
+   "chars": [
+    "indra",
+    "mura"
+   ],
+   "prompt": "Indra thrown off his white elephant Airavata on a cloud battlefield, with the fire god Agni and the wind god Vayu falling beside him, Mura towering above them.",
+   "move": "pull",
+   "text": "இந்திரன் தோத்தான். வாயு தோத்தான். அக்னி தோத்தான்.",
+   "still": "B3-08"
+  },
+  {
+   "id": "B3-09",
+   "lines": [
+    127,
+    127
+   ],
+   "start": 474.41,
+   "end": 478.4,
+   "dur": 3.99,
+   "chars": [],
+   "prompt": "The devas fleeing down from the clouds of heaven, golden figures falling and scattering, broken chariots and parasols behind them.",
+   "move": "tiltD",
+   "text": "எல்லா தேவர்களையும், சொர்க்கத்துல இருந்து விரட்டி அடிச்சான்.",
+   "still": "B3-09"
+  },
+  {
+   "id": "B3-10",
+   "lines": [
+    128,
+    130
+   ],
+   "start": 478.4,
+   "end": 487.18,
+   "dur": 8.78,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura placing a crown on a new asura-chosen Indra seated on heaven's golden throne, Mura's hand heavy on the throne's back, smirking.",
+   "move": "push",
+   "text": "ஆனா அவன் அதோட நிக்கல. இதைக் கேளுங்க. முரன், தன் இஷ்டத்துக்கு ஒரு புது இந்திரனை சிம்மாசனத்துல உட்கார வச்சான்.",
+   "still": "B3-10"
+  },
+  {
+   "id": "B3-11",
+   "lines": [
+    131,
+    133
+   ],
+   "start": 487.18,
+   "end": 492.41,
+   "dur": 5.23,
+   "chars": [],
+   "prompt": "A row of strange new gods appointed by the asura: a new fire god, a new wind god, a new sea god, stiff and hollow-eyed, standing in heaven's hall.",
+   "move": "panR",
+   "text": "ஒரு புது அக்னி. ஒரு புது வாயு. ஒரு புது வருணன்.",
+   "still": "B3-11"
+  },
+  {
+   "id": "B3-12",
+   "lines": [
+    134,
+    135
+   ],
+   "start": 492.41,
+   "end": 501.78,
+   "dur": 9.37,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura with both arms raised, a newly made sun blazing between his hands and a new moon rising beside it, the sky turning a strange colour.",
+   "move": "tiltU",
+   "text": "அது மட்டும் இல்ல… ஒரு புது சூரியனையும், ஒரு புது சந்திரனையும் படைச்சான்! வானத்துல தொங்குற சூரியனே, அவன் கொடுத்தது.",
+   "still": "B3-12"
+  },
+  {
+   "id": "B3-13",
+   "lines": [
+    136,
+    136
+   ],
+   "start": 501.78,
+   "end": 506.76,
+   "dur": 4.98,
+   "chars": [],
+   "prompt": "The sun hanging in the sky with an asura's dark shadow-hand closing around it, the whole world below lit only through his fingers.",
+   "move": "push",
+   "text": "யோசிச்சுப் பாருங்க, உலகத்தோட ஒளியே ஒரு அசுரனோட கையில.",
+   "still": "B3-13"
+  },
+  {
+   "id": "B3-14",
+   "lines": [
+    137,
+    137
+   ],
+   "start": 506.76,
+   "end": 510.99,
+   "dur": 4.23,
+   "chars": [],
+   "prompt": "Heaven's sacred gardens and halls deserted: empty golden pavilions, dry lotus ponds, dead leaves blowing.",
+   "move": "panL",
+   "text": "சொர்க்கத்துல இருந்த புனித இடங்கள் எல்லாம், வெறிச்சோடிப் போச்சு.",
+   "still": "B3-14"
+  },
+  {
+   "id": "B3-15",
+   "lines": [
+    138,
+    140
+   ],
+   "start": 510.99,
+   "end": 525.1,
+   "dur": 14.11,
+   "chars": [
+    "indra"
+   ],
+   "prompt": "Indra and the devas, their crowns dull and their glow gone, wandering among ordinary villagers on a dusty earthly road, unnoticed.",
+   "move": "panR",
+   "text": "இந்திரனும் தேவர்களும் பூமிக்கு வந்து, சாதாரண மனுஷங்க நடுவுல அலைஞ்சாங்க. புராணம் ஒரு வரி சொல்லுது: அவங்க மனுஷங்க நடுவுல, ஒளியே இல்லாம இருந்தாங்க. சூரியனை இழந்த தேவர்கள்!",
+   "still": "B3-15"
+  },
+  {
+   "id": "B3-16",
+   "lines": [
+    141,
+    143
+   ],
+   "start": 525.1,
+   "end": 535.48,
+   "dur": 10.38,
+   "chars": [
+    "indra",
+    "shiva"
+   ],
+   "prompt": "Indra and the devas bowing before Lord Shiva seated on a rock in the snowy Kailasa mountains, Indra pleading with palms joined.",
+   "move": "push",
+   "text": "பயந்து, குழம்பி, எல்லாரும் சேர்ந்து சிவன் கிட்ட போனாங்க. இந்திரன் சிவன் கிட்ட எல்லாத்தையும் சொன்னான். மகாதேவா, சொர்க்கத்தை இழந்துட்டோம். என்ன பண்றது?",
+   "still": "B3-16"
+  },
+  {
+   "id": "B3-17",
+   "lines": [
+    144,
+    146
+   ],
+   "start": 535.48,
+   "end": 546.44,
+   "dur": 10.96,
+   "chars": [
+    "shiva"
+   ],
+   "prompt": "Lord Shiva calmly pointing far away across the sky towards a distant ocean where a soft blue-gold glow shines.",
+   "move": "hold",
+   "text": "சிவன் சொன்னார்: கருடக் கொடி ஏந்தினவர், உலகத்தோட காவலர்… அவர் இருக்கிற இடத்துக்குப் போங்க. அவர் உங்களைக் காப்பாத்துவார்.",
+   "still": "B3-17"
+  },
+  {
+   "id": "B3-18",
+   "lines": [
+    147,
+    148
+   ],
+   "start": 546.44,
+   "end": 553.87,
+   "dur": 7.43,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "The devas arriving at the shore of the milk ocean, where Lord Vishnu lies asleep on the coiled serpent Adisesha over the water.",
+   "move": "push",
+   "text": "தேவர்கள் விஷ்ணு இருக்கிற இடத்துக்குப் போனாங்க. அங்கே, தண்ணி மேல… விஷ்ணு தூங்கிட்டு இருந்தார்.",
+   "still": "B3-18"
+  },
+  {
+   "id": "B3-19",
+   "lines": [
+    149,
+    150
+   ],
+   "start": 553.87,
+   "end": 559.59,
+   "dur": 5.72,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Close view of Lord Vishnu's peaceful sleeping face, eyes closed, the serpent's hoods arched over him.",
+   "move": "hold",
+   "text": "இந்தக் கதையில விஷ்ணு தூங்குறது இது முதல் தடவை. கடைசி தடவை இல்ல.",
+   "still": "B3-19"
+  },
+  {
+   "id": "B3-20",
+   "lines": [
+    151,
+    154
+   ],
+   "start": 559.59,
+   "end": 572.15,
+   "dur": 12.56,
+   "chars": [
+    "indra"
+   ],
+   "prompt": "Indra kneeling at the water's edge, palms joined above his head, crying out, the other devas behind him bowed low.",
+   "move": "push",
+   "text": "இந்திரன் கை கூப்பி, கதறினான். தாமரைக் கண்ணா, மதுசூதனா, காப்பாத்துங்க! ஜனார்த்தனா, காப்பாத்துங்க, காப்பாத்துங்க! நீங்க தான் தாய், நீங்க தான் தந்தை, நீங்க தான் கதி.",
+   "still": "B3-20"
+  },
+  {
+   "id": "B3-21",
+   "lines": [
+    155,
+    156
+   ],
+   "start": 572.15,
+   "end": 576.61,
+   "dur": 4.46,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu's eyes opening, calm and luminous, as he slowly rises on one elbow on the serpent bed.",
+   "move": "push",
+   "text": "விஷ்ணு கண் திறந்தார். அவர் நாலு கேள்வி கேட்டார்.",
+   "still": "B3-21"
+  },
+  {
+   "id": "B3-22",
+   "lines": [
+    157,
+    160
+   ],
+   "start": 576.61,
+   "end": 588.34,
+   "dur": 11.73,
+   "chars": [
+    "vishnu",
+    "indra"
+   ],
+   "prompt": "Lord Vishnu seated upright, listening intently and asking, as Indra stands before him.",
+   "move": "hold",
+   "text": "அந்த அசுரன் எப்படிப்பட்டவன்? அவனோட பலம் என்ன? எங்கே இருக்கான்? அவன் கிட்ட இருக்கிற விலைமதிப்பில்லாத சக்தி என்ன?",
+   "still": "B3-22"
+  },
+  {
+   "id": "B3-23",
+   "lines": [
+    161,
+    162
+   ],
+   "start": 588.34,
+   "end": 596.53,
+   "dur": 8.19,
+   "chars": [
+    "indra"
+   ],
+   "prompt": "Indra describing the asura's power, a vision in the smoke behind him of the dark fortress city and a false sun.",
+   "move": "pull",
+   "text": "இந்திரன் தாலஜங்கனைப் பத்தி, முரனைப் பத்தி, சந்திராவதியைப் பத்தி, புது சூரியனைப் பத்தி… எல்லாம் சொன்னான். சுவாமி, இது சத்தியம், சத்தியம் மட்டும் தான்.",
+   "still": "B3-23"
+  },
+  {
+   "id": "B3-24",
+   "lines": [
+    163,
+    164
+   ],
+   "start": 596.53,
+   "end": 605.93,
+   "dur": 9.4,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu's face turning stern with anger, his discus Sudarshana beginning to spin and blaze on his finger.",
+   "move": "push",
+   "text": "விஷ்ணுவுக்குக் கோபம் வந்துச்சு. தேவர்களுக்கு பயம் காட்டுற அந்த அசுரனை… நானே அழிக்கிறேன்.",
+   "still": "B3-24"
+  },
+  {
+   "id": "B3-25",
+   "lines": [
+    165,
+    167
+   ],
+   "start": 605.93,
+   "end": 614.3,
+   "dur": 8.37,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu riding Garuda through the sky with the relieved devas following behind him towards a dark city on the horizon.",
+   "move": "panR",
+   "text": "தேவர்கள் முகத்துல நிம்மதி. விஷ்ணுவே களத்துல இறங்கிட்டார், இனிமே என்ன? எல்லாரும் சந்திராவதிக்குக் கிளம்பினாங்க.",
+   "still": "B3-25"
+  },
+  {
+   "id": "B3-26",
+   "lines": [
+    168,
+    170
+   ],
+   "start": 614.3,
+   "end": 627.94,
+   "dur": 13.64,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura standing alone outside Chandravati's walls, roaring at the sky, the devas scattering in every direction in fear.",
+   "move": "push",
+   "text": "நகரத்துக்கு வெளியே, முரன் நின்னுக்கிட்டு இருந்தான். திரும்பத் திரும்ப கர்ஜனை! அந்தக் கர்ஜனையைக் கேட்டதுமே, தேவர்கள் பத்து திசையிலயும் சிதறி ஓடினாங்க.",
+   "still": "B3-26"
+  },
+  {
+   "id": "B3-27",
+   "lines": [
+    171,
+    172
+   ],
+   "start": 627.94,
+   "end": 633.64,
+   "dur": 5.7,
+   "chars": [
+    "vishnu",
+    "mura"
+   ],
+   "prompt": "Lord Vishnu standing perfectly still on the battlefield as Mura points his sword at him and shouts.",
+   "move": "hold",
+   "text": "விஷ்ணு மட்டும் அசையல. முரன் விஷ்ணுவைப் பார்த்து கத்தினான்: நில்லு! நில்லு!",
+   "still": "B3-27"
+  },
+  {
+   "id": "B3-28",
+   "lines": [
+    173,
+    174
+   ],
+   "start": 633.64,
+   "end": 640.86,
+   "dur": 7.22,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Close view of Lord Vishnu's eyes red with anger, his bow drawn.",
+   "move": "push",
+   "text": "விஷ்ணுவோட கண்கள் கோபத்துல சிவந்தது. கெட்ட நடத்தை உள்ள அசுரனே… என் கையோட பலத்தைப் பார்.",
+   "still": "B3-28"
+  },
+  {
+   "id": "B3-29",
+   "lines": [
+    175,
+    176
+   ],
+   "start": 640.86,
+   "end": 647.38,
+   "dur": 6.52,
+   "chars": [],
+   "prompt": "A rain of shining arrows falling on an asura army, the asuras cowering with raised shields.",
+   "move": "tiltD",
+   "text": "அம்புகள் மழையா பொழிஞ்சுது. முரனோட முன்னால நின்ன அசுரர்கள் எல்லாம் பயத்துல நடுங்கினாங்க.",
+   "still": "B3-29"
+  },
+  {
+   "id": "B3-30",
+   "lines": [
+    177,
+    179
+   ],
+   "start": 647.38,
+   "end": 657.35,
+   "dur": 9.97,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "The Sudarshana discus flying in a blazing arc across the battlefield, cutting down rows of asuras in one sweep.",
+   "move": "panL",
+   "text": "அப்புறம் விஷ்ணு தன் சக்கரத்தை விட்டார். சுதர்சனம்! நூற்றுக்கணக்கான அசுரர்கள், ஒரே சுழற்சியில வெட்டுப்பட்டு விழுந்தாங்க.",
+   "still": "B3-30"
+  },
+  {
+   "id": "B3-31",
+   "lines": [
+    180,
+    181
+   ],
+   "start": 657.35,
+   "end": 662.34,
+   "dur": 4.99,
+   "chars": [],
+   "prompt": "A smoking battlefield after the slaughter, broken weapons and banners, silence.",
+   "move": "pull",
+   "text": "படை முழுக்க அழிஞ்சு போச்சு. போர் முடிஞ்சுதுன்னு எல்லாரும் நினைச்சாங்க.",
+   "still": "B3-31"
+  },
+  {
+   "id": "B3-32",
+   "lines": [
+    182,
+    184
+   ],
+   "start": 662.34,
+   "end": 671.25,
+   "dur": 8.91,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Through clearing smoke, a single figure still standing: Mura, bloodied but unbowed, sword in hand.",
+   "move": "push",
+   "text": "ஆனா புகை விலகினப்போ… ஒருத்தன் மட்டும் நின்னுக்கிட்டு இருந்தான். முரன்.",
+   "still": "B3-32"
+  },
+  {
+   "id": "B3-33",
+   "lines": [
+    185,
+    187
+   ],
+   "start": 671.25,
+   "end": 684.92,
+   "dur": 13.67,
+   "chars": [
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "Mura charging at Lord Vishnu again and again, a dark storm gathering above them both.",
+   "move": "push",
+   "text": "அவன் மட்டும் திரும்பத் திரும்ப சண்டைக்கு வந்துக்கிட்டே இருந்தான். அப்போ தான், யாருமே எதிர்பார்க்காத ஒண்ணு நடக்க ஆரம்பிச்சுது. அந்தப் போர்ல… விஷ்ணு தோக்கப் போறார்.",
+   "still": "B3-33"
+  },
+  {
+   "id": "B4-01",
+   "lines": [
+    188,
+    191
+   ],
+   "start": 684.92,
+   "end": 696.71,
+   "dur": 11.79,
+   "chars": [
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "An empty battlefield with only two figures facing each other: Mura on one side and Lord Vishnu on the other, wide and still.",
+   "move": "pull",
+   "text": "படை இல்ல, தளபதிகள் இல்ல, அசுரர்கள் இல்ல. போர்க்களத்துல இப்போ ரெண்டே பேர். ஒரு பக்கம், முரன். மறு பக்கம், விஷ்ணு.",
+   "still": "B4-01"
+  },
+  {
+   "id": "B4-02",
+   "lines": [
+    192,
+    195
+   ],
+   "start": 696.71,
+   "end": 707.94,
+   "dur": 11.23,
+   "chars": [
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "Mura and Lord Vishnu locked in hand-to-hand wrestling, arms gripping, without weapons.",
+   "move": "push",
+   "text": "தேவர்கள் எல்லாம் எப்போவோ ஓடிட்டாங்க. முரன் முன்னால வந்தான். அம்பு இல்ல, சக்கரம் இல்ல… கைக்குக் கை, நேருக்கு நேர் சண்டை. மல்யுத்தம் மாதிரி.",
+   "still": "B4-02"
+  },
+  {
+   "id": "B4-03",
+   "lines": [
+    196,
+    198
+   ],
+   "start": 707.94,
+   "end": 713.48,
+   "dur": 5.54,
+   "chars": [
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "The two still wrestling as the sky above them cycles from day to night to day, seasons passing over the battlefield.",
+   "move": "hold",
+   "text": "ஒரு நாள் போச்சு. ஒரு வருஷம் போச்சு. நூறு வருஷம் போச்சு.",
+   "still": "B4-03"
+  },
+  {
+   "id": "B4-04",
+   "lines": [
+    199,
+    201
+   ],
+   "start": 713.48,
+   "end": 723.79,
+   "dur": 10.31,
+   "chars": [
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "The duel seen from far above, tiny figures on a vast plain, the sky streaked with the passing of countless suns and moons.",
+   "move": "pull",
+   "text": "பத்ம புராணம் சொல்லுது… அந்தச் சண்டை ஆயிரம் தேவ வருஷங்கள் நடந்துச்சு. ஆயிரம் தேவ வருஷம்! நம்ம கணக்குல எத்தனை யுகமோ தெரியல.",
+   "still": "B4-04"
+  },
+  {
+   "id": "B4-05",
+   "lines": [
+    202,
+    202
+   ],
+   "start": 723.79,
+   "end": 726.72,
+   "dur": 2.93,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura's feet dug deep into the earth, not giving a single step, muscles straining.",
+   "move": "hold",
+   "text": "அந்த ஆயிரம் வருஷத்துல, முரன் ஒரு அடி கூட பின்வாங்கல.",
+   "still": "B4-05"
+  },
+  {
+   "id": "B4-06",
+   "lines": [
+    203,
+    206
+   ],
+   "start": 726.72,
+   "end": 738.64,
+   "dur": 11.92,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu's face thoughtful and weary mid-struggle, a faint vision of Brahma's lotus glowing behind Mura.",
+   "move": "push",
+   "text": "விஷ்ணு யோசிக்க ஆரம்பிச்சார். பிரம்மாவோட வம்சத்துல பிறந்தவன். பிரம்மாவோட தேஜஸ் இருக்கிறவன். இவனை எப்படி ஜெயிக்கிறது?",
+   "still": "B4-06"
+  },
+  {
+   "id": "B4-07",
+   "lines": [
+    207,
+    210
+   ],
+   "start": 738.64,
+   "end": 749.04,
+   "dur": 10.4,
+   "chars": [],
+   "prompt": "An ancient palm-leaf manuscript lit by a brass lamp, one line glowing gold on the leaf.",
+   "move": "push",
+   "text": "அப்போ, புராணம் ஒரு வரி சொல்லுது. அந்த வரியை நான் மாத்தாம சொல்றேன். விஷ்ணு தோற்கடிக்கப்பட்டார். ஆமாம்.",
+   "still": "B4-07"
+  },
+  {
+   "id": "B4-08",
+   "lines": [
+    211,
+    212
+   ],
+   "start": 749.04,
+   "end": 757.71,
+   "dur": 8.67,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu fallen to one knee on the battlefield, head bowed, discus lowered, defeated.",
+   "move": "pull",
+   "text": "உலகத்தைக் காக்கிறவர், சக்கரம் ஏந்தினவர், அசுரர்களை அழிக்கிறவர்… ஒரு அசுரன் கிட்ட தோத்தார்.",
+   "still": "B4-08"
+  },
+  {
+   "id": "B4-09",
+   "lines": [
+    213,
+    214
+   ],
+   "start": 757.71,
+   "end": 767.41,
+   "dur": 9.7,
+   "chars": [],
+   "prompt": "A temple wall carved with scenes of the gods, a devotee looking up at them in wonder in lamplight.",
+   "move": "panR",
+   "text": "இதைக் கேட்டதும் உங்களுக்கு ஆச்சரியமா இருக்கலாம். ஆனா நம்ம புராணங்கள் தங்கள் கடவுளைப் பத்தி, இப்படி வெளிப்படையா பேசுறது தான் அதோட அழகு.",
+   "still": "B4-09"
+  },
+  {
+   "id": "B4-10",
+   "lines": [
+    215,
+    216
+   ],
+   "start": 767.41,
+   "end": 774.32,
+   "dur": 6.91,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu walking away from the battlefield alone, tired, heading north, his back to the camera.",
+   "move": "pull",
+   "text": "களைச்சுப் போன விஷ்ணு, போர்க்களத்தை விட்டுட்டுக் கிளம்பினார். வடக்கு நோக்கி.",
+   "still": "B4-10"
+  },
+  {
+   "id": "B4-11",
+   "lines": [
+    217,
+    219
+   ],
+   "start": 774.32,
+   "end": 781.4,
+   "dur": 7.08,
+   "chars": [],
+   "prompt": "The Himalayas at dusk: snow peaks, a river valley far below, a small hermitage of sages among the pines.",
+   "move": "panL",
+   "text": "இமயமலை. பதரிகாசிரமம். இன்னைக்கு பத்ரிநாத்னு நாம சொல்ற இடத்தோட பக்கத்துல.",
+   "still": "B4-11"
+  },
+  {
+   "id": "B4-12",
+   "lines": [
+    220,
+    221
+   ],
+   "start": 781.4,
+   "end": 784.35,
+   "dur": 2.95,
+   "chars": [],
+   "prompt": "A great dark cave mouth in a snowy cliff, carved stone lions on either side of the entrance.",
+   "move": "push",
+   "text": "அங்கே ஒரு குகை இருந்துச்சு. அதோட பேரு… சிம்மவதி.",
+   "still": "B4-12"
+  },
+  {
+   "id": "B4-13",
+   "lines": [
+    222,
+    223
+   ],
+   "start": 784.35,
+   "end": 792.69,
+   "dur": 8.34,
+   "chars": [],
+   "prompt": "A finger tracing a line on an old palm-leaf manuscript by lamplight, as if marking something to remember.",
+   "move": "hold",
+   "text": "இந்த இடத்துல பத்ம புராணம் ஒரு சின்ன விவரம் சொல்லுது. அந்த விவரத்தை நினைவுல வச்சுக்கோங்க, கடைசில ரொம்ப முக்கியம்.",
+   "still": "B4-13"
+  },
+  {
+   "id": "B4-14",
+   "lines": [
+    224,
+    226
+   ],
+   "start": 792.69,
+   "end": 805.34,
+   "dur": 12.65,
+   "chars": [],
+   "prompt": "A cross-section view of the immensely long cave tunnel stretching deep into the mountain, with only one small doorway of light at its front.",
+   "move": "panR",
+   "text": "அந்தக் குகை, பன்னிரண்டு யோஜனை நீளம். ஆனா அதுக்கு… ஒரே ஒரு வாசல் தான். உள்ளே போக ஒரு வாசல், வெளியே வர அதே வாசல்.",
+   "still": "B4-14"
+  },
+  {
+   "id": "B4-15",
+   "lines": [
+    227,
+    227
+   ],
+   "start": 805.34,
+   "end": 808.77,
+   "dur": 3.43,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu stepping through the single doorway of the cave into darkness, seen from inside.",
+   "move": "push",
+   "text": "விஷ்ணு அந்த ஒரே வாசல் வழியா உள்ளே போனார்.",
+   "still": "B4-15"
+  },
+  {
+   "id": "B4-16",
+   "lines": [
+    228,
+    231
+   ],
+   "start": 808.77,
+   "end": 819.07,
+   "dur": 10.3,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu lying down to sleep deep inside the dark cave, eyes closing, a faint glow around him.",
+   "move": "push",
+   "text": "ஆயிரம் வருஷச் சண்டையோட களைப்பு. அந்த நீண்ட குகையோட இருட்டுல, படுத்தார். கண்களை மூடினார். விஷ்ணு தூங்கிட்டார்.",
+   "still": "B4-16"
+  },
+  {
+   "id": "B4-17",
+   "lines": [
+    232,
+    235
+   ],
+   "start": 819.07,
+   "end": 831.74,
+   "dur": 12.67,
+   "chars": [],
+   "prompt": "The world without a protector: a dim false sun over empty heavens and scattered devas sleeping on cold rocks.",
+   "move": "pull",
+   "text": "உலகத்தைக் காக்கிறவர் தூங்குறார். தேவர்கள் எங்கேயோ சிதறிக் கிடக்காங்க. சூரியனும் சந்திரனும் கூட அசுரன் கொடுத்தது. இப்போ உலகத்தைக் காக்க… யாருமே இல்ல.",
+   "still": "B4-17"
+  },
+  {
+   "id": "B4-18",
+   "lines": [
+    236,
+    238
+   ],
+   "start": 831.74,
+   "end": 839.51,
+   "dur": 7.77,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura kneeling on the battlefield studying Lord Vishnu's footprints leading north.",
+   "move": "push",
+   "text": "ஆனா முரன் விடல. போர்க்களத்துல விஷ்ணு மறைஞ்சதைப் பார்த்தான். அவனோட காலடித் தடத்தைப் பின்தொடர்ந்தான்.",
+   "still": "B4-18"
+  },
+  {
+   "id": "B4-19",
+   "lines": [
+    239,
+    239
+   ],
+   "start": 839.51,
+   "end": 844.11,
+   "dur": 4.6,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura striding through a snowstorm over the mountains, sword on his back.",
+   "move": "panL",
+   "text": "மலை தாண்டி, பனி தாண்டி, பதரிகாசிரமம் வந்தான்.",
+   "still": "B4-19"
+  },
+  {
+   "id": "B4-20",
+   "lines": [
+    240,
+    242
+   ],
+   "start": 844.11,
+   "end": 850.34,
+   "dur": 6.23,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura standing at the cave's single doorway, the darkness inside, silent.",
+   "move": "push",
+   "text": "சிம்மவதி குகையோட வாசல் முன்னால நின்னான். உள்ளே, இருட்டு. அமைதி.",
+   "still": "B4-20"
+  },
+  {
+   "id": "B4-21",
+   "lines": [
+    243,
+    245
+   ],
+   "start": 850.34,
+   "end": 860.57,
+   "dur": 10.23,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura creeping step by step down the long black tunnel, his face lit only by a faint glow ahead.",
+   "move": "push",
+   "text": "அந்த ஒரே வாசல் வழியா… முரன் உள்ளே நுழைஞ்சான். ஒவ்வொரு அடியா, மெதுவா நடந்தான். பன்னிரண்டு யோஜனை இருட்டு.",
+   "still": "B4-21"
+  },
+  {
+   "id": "B4-22",
+   "lines": [
+    246,
+    247
+   ],
+   "start": 860.57,
+   "end": 865.4,
+   "dur": 4.83,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "From Mura's view: Lord Vishnu asleep at the far end of the cave in a pool of soft light.",
+   "move": "push",
+   "text": "கடைசில, குகையோட ஆழத்துல… அவன் பார்த்தான். விஷ்ணு, தூங்கிக்கிட்டு இருக்கார்.",
+   "still": "B4-22"
+  },
+  {
+   "id": "B4-23",
+   "lines": [
+    248,
+    251
+   ],
+   "start": 865.4,
+   "end": 880.05,
+   "dur": 14.65,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Close view of Mura's face breaking into a cruel smile in the darkness.",
+   "move": "push",
+   "text": "முரனோட முகத்துல ஒரு சிரிப்பு. பயந்து ஓடி வந்து ஒளிஞ்சிருக்கான்! அசுரர்களுக்கு பயம் காட்டினவன், இப்போ என் கையில! இவனை நான் இப்போவே கொல்றேன்!",
+   "still": "B4-23"
+  },
+  {
+   "id": "B4-24",
+   "lines": [
+    252,
+    253
+   ],
+   "start": 880.05,
+   "end": 884.26,
+   "dur": 4.21,
+   "chars": [
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "Mura raising his sword high over the sleeping Lord Vishnu, who does not wake.",
+   "move": "tiltU",
+   "text": "அவன் கையை உயர்த்தினான். விஷ்ணு கண் விழிக்கல.",
+   "still": "B4-24"
+  },
+  {
+   "id": "B4-25",
+   "lines": [
+    254,
+    257
+   ],
+   "start": 884.26,
+   "end": 896.29,
+   "dur": 12.03,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "The cave's single doorway far behind Mura, a small square of light, the asura alone with his prey.",
+   "move": "pull",
+   "text": "குகையோட ஒரே வாசல், அவனுக்குப் பின்னால. தப்பிக்க வழியே இல்ல. யாரும் காப்பாத்த வரப் போறது இல்ல. அப்படித் தான் முரன் நினைச்சான்.",
+   "still": "B4-25"
+  },
+  {
+   "id": "B5-01",
+   "lines": [
+    258,
+    261
+   ],
+   "start": 896.29,
+   "end": 906.09,
+   "dur": 9.8,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Deep in the black cave, a golden light swelling out of the body of the sleeping Lord Vishnu, Mura's raised sword frozen in the foreground.",
+   "move": "push",
+   "text": "அந்த நிமிஷம்… குகையோட இருட்டுல ஒரு ஒளி. எங்கே இருந்து? தூங்கிட்டு இருந்த விஷ்ணுவோட உடம்புல இருந்து!",
+   "still": "B5-01"
+  },
+  {
+   "id": "B5-02",
+   "lines": [
+    262,
+    262
+   ],
+   "start": 906.09,
+   "end": 910.03,
+   "dur": 3.94,
+   "chars": [
+    "ekadasi",
+    "vishnu"
+   ],
+   "prompt": "A radiant goddess stepping out of the golden light beside the sleeping Lord Vishnu, her form taking shape.",
+   "move": "push",
+   "text": "அந்த ஒளியில இருந்து, ஒரு பெண் வெளியே வந்தா.",
+   "still": "B5-02"
+  },
+  {
+   "id": "B5-03",
+   "lines": [
+    263,
+    265
+   ],
+   "start": 910.03,
+   "end": 916.31,
+   "dur": 6.28,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi standing revealed, beautiful and serene, gold-crowned, her face calm and auspicious.",
+   "move": "tiltU",
+   "text": "பத்ம புராணம் அவளை இப்படி விவரிக்குது. அழகானவ. மங்களமானவ.",
+   "still": "B5-03"
+  },
+  {
+   "id": "B5-04",
+   "lines": [
+    266,
+    267
+   ],
+   "start": 916.31,
+   "end": 924.59,
+   "dur": 8.28,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi's many arms holding shining divine weapons: discus, bow, sword, trident, mace, glowing with Vishnu's light.",
+   "move": "panR",
+   "text": "கையில தெய்வீக அஸ்திரங்கள், தெய்வீக ஆயுதங்கள். விஷ்ணுவோட தேஜஸ்ல ஒரு பகுதியில இருந்து பிறந்தவ.",
+   "still": "B5-04"
+  },
+  {
+   "id": "B5-05",
+   "lines": [
+    268,
+    268
+   ],
+   "start": 924.59,
+   "end": 930.28,
+   "dur": 5.69,
+   "chars": [
+    "ekadasi",
+    "mura",
+    "vishnu"
+   ],
+   "prompt": "Ekadasi Devi standing between the sleeping Lord Vishnu and Mura with his raised sword, shielding Vishnu.",
+   "move": "hold",
+   "text": "அவ, தூங்குற விஷ்ணுவுக்கும், கை ஓங்கின முரனுக்கும் நடுவுல வந்து நின்னா.",
+   "still": "B5-05"
+  },
+  {
+   "id": "B5-06",
+   "lines": [
+    269,
+    272
+   ],
+   "start": 930.28,
+   "end": 940.08,
+   "dur": 9.8,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura stunned, eyes wide, glancing back over his shoulder at the cave's single doorway behind him.",
+   "move": "push",
+   "text": "முரன் திகைச்சுப் போனான். இவ யாரு? எங்கே இருந்து வந்தா? இந்தக் குகைக்கு ஒரே வாசல் தான், அது என் பின்னால இருக்கு!",
+   "still": "B5-06"
+  },
+  {
+   "id": "B5-07",
+   "lines": [
+    273,
+    275
+   ],
+   "start": 940.08,
+   "end": 947.83,
+   "dur": 7.75,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura laughing arrogantly, sword pointing at the goddess.",
+   "move": "push",
+   "text": "அப்புறம் சிரிச்சான். ஒரு பொண்ணா என்னோட சண்டை போடப் போறா? ஆயிரம் வருஷம் விஷ்ணுவையே ஜெயிச்சவன் நான்!",
+   "still": "B5-07"
+  },
+  {
+   "id": "B5-08",
+   "lines": [
+    276,
+    279
+   ],
+   "start": 947.83,
+   "end": 960.18,
+   "dur": 12.35,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Close view of Ekadasi Devi's eyes, fierce and eager for battle, a faint smile.",
+   "move": "push",
+   "text": "முரன் அவளை சண்டைக்குக் கூப்பிட்டான். பத்ம புராணம் ஒரு சின்ன வரி சேர்க்குது. அவளும் அதைத் தான் கேட்டா. அவளுக்கும் சண்டை தான் வேணும்!",
+   "still": "B5-08"
+  },
+  {
+   "id": "B5-09",
+   "lines": [
+    280,
+    282
+   ],
+   "start": 960.18,
+   "end": 966.65,
+   "dur": 6.47,
+   "chars": [
+    "ekadasi",
+    "mura"
+   ],
+   "prompt": "Ekadasi Devi and Mura clashing in the cave, sparks flying as she blocks his sword with her shield.",
+   "move": "panL",
+   "text": "சண்டை ஆரம்பிச்சுது. எல்லா வகையான போர்லயும் அவ திறமைசாலி. முரனோட ஒவ்வொரு அடியையும் தடுத்தா.",
+   "still": "B5-09"
+  },
+  {
+   "id": "B5-10",
+   "lines": [
+    283,
+    283
+   ],
+   "start": 966.65,
+   "end": 971.99,
+   "dur": 5.34,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura staggering backwards, sweating, his sword chipped, his feet slipping on the cave floor.",
+   "move": "pull",
+   "text": "ஆயிரம் வருஷம் விஷ்ணுவோட சண்டை போட்டவன், அவ முன்னால தடுமாறினான்.",
+   "still": "B5-10"
+  },
+  {
+   "id": "B5-11",
+   "lines": [
+    284,
+    285
+   ],
+   "start": 971.99,
+   "end": 977.91,
+   "dur": 5.92,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi taking one calm step forward, weapons lowered at her sides.",
+   "move": "push",
+   "text": "கடைசில, அவ ஒரு அடி முன்னால வந்தா. ஆயுதம் கூட உயர்த்தல.",
+   "still": "B5-11"
+  },
+  {
+   "id": "B5-12",
+   "lines": [
+    286,
+    288
+   ],
+   "start": 977.91,
+   "end": 985.98,
+   "dur": 8.07,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi uttering a single mighty sound, a shockwave of golden fire bursting from her across the cave.",
+   "move": "push",
+   "text": "அவ ஒரே ஒரு சத்தம் போட்டா… ஹூம்! அவ்வளவுதான். அந்த ஒரு ஹூம் சத்தத்துல…",
+   "still": "B5-12"
+  },
+  {
+   "id": "B5-13",
+   "lines": [
+    289,
+    291
+   ],
+   "start": 985.98,
+   "end": 993.79,
+   "dur": 7.81,
+   "chars": [
+    "mura"
+   ],
+   "prompt": "Mura crumbling into glowing ash mid-stride, his sword falling, his body breaking apart into embers.",
+   "move": "hold",
+   "text": "முரன், சாம்பலா விழுந்தான். ஆயிரம் தேவ வருஷம் விஷ்ணுவால ஜெயிக்க முடியாதவனை… ஒரு சத்தத்துல எரிச்சுட்டா!",
+   "still": "B5-13"
+  },
+  {
+   "id": "B5-14",
+   "lines": [
+    292,
+    292
+   ],
+   "start": 993.79,
+   "end": 997.72,
+   "dur": 3.93,
+   "chars": [],
+   "prompt": "Ash falling like rain through the dark cave in shafts of golden light.",
+   "move": "tiltD",
+   "text": "குகையில சாம்பல் மழை மாதிரி விழுந்துச்சு.",
+   "still": "B5-14"
+  },
+  {
+   "id": "B5-15",
+   "lines": [
+    293,
+    294
+   ],
+   "start": 997.72,
+   "end": 1002.6,
+   "dur": 4.88,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu opening his eyes and sitting up in the cave, ash drifting around him.",
+   "move": "push",
+   "text": "அப்போ தான், விஷ்ணு கண் விழிச்சார். எழுந்து உட்கார்ந்தார்.",
+   "still": "B5-15"
+  },
+  {
+   "id": "B5-16",
+   "lines": [
+    295,
+    297
+   ],
+   "start": 1002.6,
+   "end": 1010.07,
+   "dur": 7.47,
+   "chars": [
+    "vishnu",
+    "ekadasi"
+   ],
+   "prompt": "From Lord Vishnu's view: a heap of ash on the cave floor, and beside it the armed goddess standing calm.",
+   "move": "pull",
+   "text": "முன்னால, சாம்பல் குவியல். பக்கத்துல, ஆயுதம் ஏந்தின ஒரு பெண். விஷ்ணுவுக்கே ஆச்சரியம்.",
+   "still": "B5-16"
+  },
+  {
+   "id": "B5-17",
+   "lines": [
+    298,
+    299
+   ],
+   "start": 1010.07,
+   "end": 1018.81,
+   "dur": 8.74,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu looking amazed and gentle, one hand raised in wonder.",
+   "move": "hold",
+   "text": "என்னோட இந்தக் கொடூரமான எதிரியைக் கொன்னது யாரு? என் மேல இருந்த கருணையால, யாரோ ஒரு பெரிய காரியம் பண்ணியிருக்காங்க.",
+   "still": "B5-17"
+  },
+  {
+   "id": "B5-18",
+   "lines": [
+    300,
+    304
+   ],
+   "start": 1018.81,
+   "end": 1030.7,
+   "dur": 11.89,
+   "chars": [
+    "ekadasi",
+    "vishnu"
+   ],
+   "prompt": "Ekadasi Devi bowing respectfully before the seated Lord Vishnu, explaining, the ash heap between them.",
+   "move": "hold",
+   "text": "அந்தப் பெண் பதில் சொன்னா. சுவாமி, இவன் தேவர்களை, கந்தர்வர்களை, யக்ஷர்களை, இந்திரனையே ஜெயிச்சு சொர்க்கத்துல இருந்து விரட்டினவன். நீங்க தூங்கிட்டு இருந்தீங்க. இவன் உங்களைத் துரத்தி வந்தான். நீங்க தூங்கும்போது, இவன் மூணு உலகத்தையும் அழிச்சுடுவான்னு நினைச்சேன். அதனால தான் கொன்னேன்.",
+   "still": "B5-18"
+  },
+  {
+   "id": "B5-18b",
+   "lines": [
+    300,
+    304
+   ],
+   "start": 1030.7,
+   "end": 1042.6,
+   "dur": 11.9,
+   "chars": [
+    "ekadasi",
+    "vishnu"
+   ],
+   "prompt": "Closer, different angle on the same moment: Ekadasi Devi bowing respectfully before the seated Lord Vishnu, explaining, the ash heap between them.",
+   "move": "push",
+   "text": "அந்தப் பெண் பதில் சொன்னா. சுவாமி, இவன் தேவர்களை, கந்தர்வர்களை, யக்ஷர்களை, இந்திரனையே ஜெயிச்சு சொர்க்கத்துல இருந்து விரட்டினவன். நீங்க தூங்கிட்டு இருந்தீங்க. இவன் உங்களைத் துரத்தி வந்தான். நீங்க தூங்கும்போது, இவன் மூணு உலகத்தையும் அழிச்சுடுவான்னு நினைச்சேன். அதனால தான் கொன்னேன்.",
+   "still": "B5-18b"
+  },
+  {
+   "id": "B5-19",
+   "lines": [
+    305,
+    307
+   ],
+   "start": 1042.6,
+   "end": 1052.68,
+   "dur": 10.08,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu leaning forward to ask, his face full of curiosity, soft golden light on him.",
+   "move": "push",
+   "text": "விஷ்ணு அவளைப் பார்த்துக் கேட்டார். இந்தக் கதையோட மிக முக்கியமான கேள்வி இது. என்னையே ஜெயிச்சவனை… நீ எப்படி ஜெயிச்ச?",
+   "still": "B5-19"
+  },
+  {
+   "id": "B5-20",
+   "lines": [
+    308,
+    311
+   ],
+   "start": 1052.68,
+   "end": 1061.31,
+   "dur": 8.63,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi with palms joined and head bowed humbly, answering simply.",
+   "move": "push",
+   "text": "அவளோட பதில், ரொம்ப சின்னது. சுவாமி, உங்க அருளால தான். அவ்வளவுதான். பெருமை இல்ல, கர்வம் இல்ல.",
+   "still": "B5-20"
+  },
+  {
+   "id": "B5-21",
+   "lines": [
+    312,
+    315
+   ],
+   "start": 1061.31,
+   "end": 1075.93,
+   "dur": 14.62,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu smiling with joy, his hand raised in blessing, sages and devas rejoicing in the clouds behind.",
+   "move": "pull",
+   "text": "விஷ்ணுவுக்கு ரொம்ப சந்தோஷம். மூணு உலகத்துலயும் முனிவர்களும் தேவர்களும் மகிழ்ந்து போயிருக்காங்க. உன் மனசுக்குப் பிடிச்சதைக் கேள். தேவர்களுக்கே கிடைக்காத வரமா இருந்தாலும், தர்றேன்.",
+   "still": "B5-21"
+  },
+  {
+   "id": "B5-22",
+   "lines": [
+    316,
+    319
+   ],
+   "start": 1075.93,
+   "end": 1090.61,
+   "dur": 14.68,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi raising three fingers with a wise smile.",
+   "move": "push",
+   "text": "அப்போ அவ ஒரு புத்திசாலித்தனமான காரியம் பண்ணினா. உடனே வரம் கேக்கல. சுவாமி, நீங்க சொன்னது சத்தியம்னா… அதை மூணு தடவை சொல்லுங்க. கடவுள் கிட்டயே, மூணு தடவை சத்தியம் வாங்குறா!",
+   "still": "B5-22"
+  },
+  {
+   "id": "B5-23",
+   "lines": [
+    320,
+    322
+   ],
+   "start": 1090.61,
+   "end": 1099.78,
+   "dur": 9.17,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu laughing and raising his right hand three times in solemn promise, light flaring with each oath.",
+   "move": "hold",
+   "text": "விஷ்ணு சிரிச்சார். சத்தியமா சொல்றேன். சத்தியமா சொல்றேன். சத்தியமா சொல்றேன். இனிமே இந்த வாக்கு பொய்யாகாது.",
+   "still": "B5-23"
+  },
+  {
+   "id": "B5-24",
+   "lines": [
+    323,
+    325
+   ],
+   "start": 1099.78,
+   "end": 1109.33,
+   "dur": 9.55,
+   "chars": [],
+   "prompt": "A vision of heaven's treasures floating in golden clouds: a jewelled throne, a pot of nectar, celestial palaces.",
+   "move": "panR",
+   "text": "இப்போ அவ தன் வரத்தைக் கேட்டா. யோசிச்சுப் பாருங்க, எதுவும் கேட்கலாம். சொர்க்கம், சிம்மாசனம், அமிர்தம்… எதுவும்.",
+   "still": "B5-24"
+  },
+  {
+   "id": "B5-25",
+   "lines": [
+    326,
+    328
+   ],
+   "start": 1109.33,
+   "end": 1120.12,
+   "dur": 10.79,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi speaking her wish, her hand extended over a vision of holy rivers and pilgrims below.",
+   "move": "pull",
+   "text": "அவ கேட்டது இது தான். நான் எல்லாப் புண்ணிய தீர்த்தங்களுக்கும் மேலானவளா இருக்கணும். எல்லாக் கஷ்டங்களையும் போக்குறவளா இருக்கணும்.",
+   "still": "B5-25"
+  },
+  {
+   "id": "B5-26",
+   "lines": [
+    329,
+    330
+   ],
+   "start": 1120.12,
+   "end": 1132.86,
+   "dur": 12.74,
+   "chars": [],
+   "prompt": "Ordinary devotees of every age keeping a fast on earth, an old man eating a single simple meal, all bathed in a soft golden glow from above.",
+   "move": "panL",
+   "text": "என் நாள்ல, பக்தியோட விரதம் இருக்கிறவங்களுக்கு… எல்லா நலமும் கிடைக்கணும். முழு விரதம் இருக்க முடியாதவங்க, ஒரு வேளை சாப்பிட்டாலும் கூட, அவங்களுக்கும் செல்வம், தர்மம், கடைசில மோட்சம்.",
+   "still": "B5-26"
+  },
+  {
+   "id": "B5-27",
+   "lines": [
+    331,
+    333
+   ],
+   "start": 1132.86,
+   "end": 1142.71,
+   "dur": 9.85,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi looking down with compassion at the people of the earth, her arms open over them.",
+   "move": "pull",
+   "text": "கவனிச்சீங்களா? அவ தனக்குன்னு எதுவுமே கேக்கல. அவ கேட்டது எல்லாம்… நமக்காக.",
+   "still": "B5-27"
+  },
+  {
+   "id": "B5-28",
+   "lines": [
+    334,
+    337
+   ],
+   "start": 1142.71,
+   "end": 1154.99,
+   "dur": 12.28,
+   "chars": [
+    "vishnu",
+    "ekadasi"
+   ],
+   "prompt": "Lord Vishnu placing his hand on Ekadasi Devi's head in blessing, light passing from him into her.",
+   "move": "push",
+   "text": "விஷ்ணு சொன்னார்: நீ சொன்னது எல்லாம் நடக்கும். உன்னை நான் என் சக்தியாவே பார்க்கிறேன். உன் நாள்ல விரதம் இருக்கிறவனோட எதிரியை நீ அழிப்ப. அவனுக்கு உயர்ந்த இடத்தைக் கொடுப்ப.",
+   "still": "B5-28"
+  },
+  {
+   "id": "B5-29",
+   "lines": [
+    338,
+    339
+   ],
+   "start": 1154.99,
+   "end": 1162.89,
+   "dur": 7.9,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi standing in full glory, eleven small lamps glowing in an arc above her.",
+   "move": "tiltU",
+   "text": "இன்னைல இருந்து உன் பேரு… ஏகாதசி. அப்படித் தான், ஒரு தேதியா இல்லாம, ஒரு தேவியா… ஏகாதசி பிறந்தா.",
+   "still": "B5-29"
+  },
+  {
+   "id": "B5-30",
+   "lines": [
+    340,
+    345
+   ],
+   "start": 1162.89,
+   "end": 1176.31,
+   "dur": 13.42,
+   "chars": [],
+   "prompt": "Two lamps side by side on a temple step under the night sky, one beside a waning moon, one beside a waxing moon.",
+   "move": "panR",
+   "text": "இங்கே ஒரு விஷயத்தை நேர்மையா சொல்லணும். பத்ம புராணம் இந்தக் கதையை மார்கசீர்ஷ மாசத்தோட தேய்பிறை ஏகாதசியில வைக்குது. அதுக்கு உற்பத்தி ஏகாதசின்னு பேரு… பிறந்த ஏகாதசி. அது வைகுண்ட ஏகாதசிக்கு முன்னால வர்ற ஒரு தேய்பிறை ஏகாதசி. அதுக்கு அடுத்த அத்தியாயமே, வளர்பிறை ஏகாதசியைப் பேசுது. அதோட பேரு, மோட்சதா… மோட்சம் தருகிறவள்.",
+   "still": "B5-30"
+  },
+  {
+   "id": "B5-30b",
+   "lines": [
+    340,
+    345
+   ],
+   "start": 1176.31,
+   "end": 1189.73,
+   "dur": 13.42,
+   "chars": [],
+   "prompt": "Closer, different angle on the same moment: Two lamps side by side on a temple step under the night sky, one beside a waning moon, one beside a waxing moon.",
+   "move": "panL",
+   "text": "இங்கே ஒரு விஷயத்தை நேர்மையா சொல்லணும். பத்ம புராணம் இந்தக் கதையை மார்கசீர்ஷ மாசத்தோட தேய்பிறை ஏகாதசியில வைக்குது. அதுக்கு உற்பத்தி ஏகாதசின்னு பேரு… பிறந்த ஏகாதசி. அது வைகுண்ட ஏகாதசிக்கு முன்னால வர்ற ஒரு தேய்பிறை ஏகாதசி. அதுக்கு அடுத்த அத்தியாயமே, வளர்பிறை ஏகாதசியைப் பேசுது. அதோட பேரு, மோட்சதா… மோட்சம் தருகிறவள்.",
+   "still": "B5-30b"
+  },
+  {
+   "id": "B5-31",
+   "lines": [
+    346,
+    348
+   ],
+   "start": 1189.73,
+   "end": 1204.16,
+   "dur": 14.43,
+   "chars": [],
+   "prompt": "The Srirangam temple at dawn on Vaikunta Ekadasi, crowds of Tamil devotees in festival dress, the great gopuram glowing.",
+   "move": "push",
+   "text": "நம்ம தமிழ் வைணவ மரபுல, முரன் கதையை வைகுண்ட ஏகாதசி அன்னைக்கு தான் சொல்றாங்க. இது தான் முதல் ஏகாதசின்னு கொண்டாடுறாங்க. பிறந்த நாள் ஒண்ணு, மோட்சம் தர்ற நாள் இன்னொண்ணு… ரெண்டும் ஒரே தேவி தான்.",
+   "still": "B5-31"
+  },
+  {
+   "id": "B5-32",
+   "lines": [
+    349,
+    352
+   ],
+   "start": 1204.16,
+   "end": 1219.56,
+   "dur": 15.4,
+   "chars": [
+    "vishnu",
+    "ekadasi"
+   ],
+   "prompt": "Inside the cave again: the sleeping Lord Vishnu with the goddess's golden light rising from within him.",
+   "move": "hold",
+   "text": "இப்போ, குகைக்குத் திரும்புவோம். விஷ்ணு தூங்கினார். உலகத்தைக் காக்க யாருமே இல்லன்னு முரன் நினைச்சான். ஆனா காப்பாத்தினது, விஷ்ணுவுக்குள்ள இருந்தே வந்த ஒரு சக்தி.",
+   "still": "B5-32"
+  },
+  {
+   "id": "B5-33",
+   "lines": [
+    353,
+    354
+   ],
+   "start": 1219.56,
+   "end": 1224.9,
+   "dur": 5.34,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu asleep, a protective golden glow over the whole sleeping world around him.",
+   "move": "pull",
+   "text": "கடவுள் தூங்கும்போது உலகத்தை யார் காப்பாத்துவா? இது தான் பதில்.",
+   "still": "B5-33"
+  },
+  {
+   "id": "B5-34",
+   "lines": [
+    355,
+    358
+   ],
+   "start": 1224.9,
+   "end": 1239.03,
+   "dur": 14.13,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu asleep on the serpent on a dark primordial ocean before creation, a lotus rising from his navel, a goddess-light beginning to glow out of him.",
+   "move": "pull",
+   "text": "ஆனா ஒரு ஆச்சரியமான விஷயம் சொல்லட்டுமா? இது முதல் தடவை இல்ல. இதுக்கு ரொம்ப முன்னால… உலகமே படைக்கப்படறதுக்கு முன்னால… இன்னொரு தேவி, தூங்குற விஷ்ணுவோட உடம்புல இருந்து வெளியே வந்திருக்கா.",
+   "still": "B5-34"
+  },
+  {
+   "id": "B5-35",
+   "lines": [
+    359,
+    360
+   ],
+   "start": 1239.03,
+   "end": 1248.2,
+   "dur": 9.17,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Two giant asura silhouettes looming from the primordial dark waters, a golden doorway glowing faintly far behind them.",
+   "move": "push",
+   "text": "அந்தக் கதையில ரெண்டு அசுரர்கள். அந்த ரெண்டு பேருக்காக தான், வைகுண்ட வாசல் முதல்ல திறந்ததுன்னு கோவில் மரபு சொல்லுது.",
+   "still": "B5-35"
+  },
+  {
+   "id": "B5-36",
+   "lines": [
+    361,
+    364
+   ],
+   "start": 1248.2,
+   "end": 1263.22,
+   "dur": 15.02,
+   "chars": [
+    "ambarisha",
+    "durvasa"
+   ],
+   "prompt": "A king on a palace terrace with palms joined, a fierce old sage arriving at the gate, a single cup of water on a stone step between them.",
+   "move": "push",
+   "text": "ஆனா அந்தக் கதைக்கு முன்னால, ஏகாதசியோட சக்தியை ஒரு மனுஷன் சோதிச்சுப் பார்த்த கதை. ஒரு ராஜா. கோபக்கார முனிவர் ஒருத்தர். அப்புறம்… ஒரு மடக்குத் தண்ணீர்.",
+   "still": "B5-36"
+  },
+  {
+   "id": "B6-01",
+   "lines": [
+    365,
+    366
+   ],
+   "start": 1263.22,
+   "end": 1270.62,
+   "dur": 7.4,
+   "chars": [],
+   "prompt": "An old illustrated palm-leaf manuscript of the Bhagavatam open on a wooden stand, a brass lamp beside it.",
+   "move": "push",
+   "text": "இந்தக் கதை பாகவதத்துல வருது. ஏகாதசியைப் பத்தி சொல்லப்படுற கதைகள்லயே, ரொம்பப் பிரபலமான கதை.",
+   "still": "B6-01"
+  },
+  {
+   "id": "B6-02",
+   "lines": [
+    367,
+    369
+   ],
+   "start": 1270.62,
+   "end": 1280.18,
+   "dur": 9.56,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha on a high palace balcony overlooking a vast kingdom of seven islands, armies and treasure below.",
+   "move": "pull",
+   "text": "அம்பரீஷன்னு ஒரு ராஜா. ஏழு தீவுகள் உள்ள பூமி முழுக்க அவனோட ஆட்சி. அளவில்லாத செல்வம், அளவில்லாத படை.",
+   "still": "B6-02"
+  },
+  {
+   "id": "B6-03",
+   "lines": [
+    370,
+    371
+   ],
+   "start": 1280.18,
+   "end": 1289.29,
+   "dur": 9.11,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha seated simply in prayer, eyes closed, his crown set aside, the riches around him faded like a dream.",
+   "move": "push",
+   "text": "ஆனா பாகவதம் சொல்லுது: அவன் அதை எல்லாம் ஒரு கனவு மாதிரி தான் பார்த்தான். அவனோட மனசு முழுக்க, விஷ்ணு மட்டும் தான்.",
+   "still": "B6-03"
+  },
+  {
+   "id": "B6-04",
+   "lines": [
+    372,
+    372
+   ],
+   "start": 1289.29,
+   "end": 1296.28,
+   "dur": 6.99,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha humbly sweeping the stone floor of a Vishnu temple with his own hands.",
+   "move": "panR",
+   "text": "கண் விஷ்ணுவோட கோவிலைப் பார்க்க, காது அவரோட கதையைக் கேட்க, கை அவரோட கோவிலைச் சுத்தம் பண்ண.",
+   "still": "B6-04"
+  },
+  {
+   "id": "B6-05",
+   "lines": [
+    373,
+    377
+   ],
+   "start": 1296.28,
+   "end": 1311.46,
+   "dur": 15.18,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "The blazing Sudarshana discus hovering protectively above King Ambarisha's palace like a guardian.",
+   "move": "tiltU",
+   "text": "இந்த பக்தியைப் பார்த்து, விஷ்ணு அம்பரீஷனுக்கு ஒரு பரிசு கொடுத்தார். ஒரு காவல்காரன். யாரு தெரியுமா? தன்னோட சுதர்சன சக்கரத்தையே! ஒரு சாதாரண ராஜாவுக்கு, கடவுளோட சக்கரம் காவல்.",
+   "still": "B6-05"
+  },
+  {
+   "id": "B6-06",
+   "lines": [
+    378,
+    378
+   ],
+   "start": 1311.46,
+   "end": 1313.48,
+   "dur": 2.02,
+   "chars": [],
+   "prompt": "The Sudarshana discus glowing quietly on a pedestal in the palace shrine.",
+   "move": "hold",
+   "text": "இதை நினைவுல வச்சுக்கோங்க.",
+   "still": "B6-06"
+  },
+  {
+   "id": "B6-07",
+   "lines": [
+    379,
+    381
+   ],
+   "start": 1313.48,
+   "end": 1327.54,
+   "dur": 14.06,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha and his queen keeping a fast through the night before a lamp, thin and serene, the moon passing overhead.",
+   "move": "panL",
+   "text": "அம்பரீஷனும் அவனோட ராணியும் ஒரு பெரிய விரதம் எடுத்தாங்க. ஒரு வருஷம் முழுக்க, ஒவ்வொரு ஏகாதசி துவாதசியும் விரதம். கடைசியா, கார்த்திகை மாசத்துல, தொடர்ந்து மூணு ராத்திரி விரதம்.",
+   "still": "B6-07"
+  },
+  {
+   "id": "B6-08",
+   "lines": [
+    382,
+    383
+   ],
+   "start": 1327.54,
+   "end": 1334.48,
+   "dur": 6.94,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha bathing in the Yamuna river at dawn, then pouring milk over a Vishnu idol in a grand ritual.",
+   "move": "push",
+   "text": "விரதம் முடிக்கிற துவாதசி நாள். யமுனையில குளிச்சு, விஷ்ணுவுக்கு பெரிய அபிஷேகம் பண்ணினான்.",
+   "still": "B6-08"
+  },
+  {
+   "id": "B6-09",
+   "lines": [
+    384,
+    385
+   ],
+   "start": 1334.48,
+   "end": 1340.56,
+   "dur": 6.08,
+   "chars": [],
+   "prompt": "Endless herds of white cows with gold-tipped horns and silver hooves being gifted in a vast palace courtyard.",
+   "move": "panR",
+   "text": "அறுபது கோடி பசுக்களை தானம் கொடுத்தான்! கொம்புல தங்கம், குளம்புல வெள்ளி.",
+   "still": "B6-09"
+  },
+  {
+   "id": "B6-10",
+   "lines": [
+    386,
+    388
+   ],
+   "start": 1340.56,
+   "end": 1348.77,
+   "dur": 8.21,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha about to sit down before a banana leaf meal after feeding the priests.",
+   "move": "push",
+   "text": "அந்தணர்களுக்கு விருந்து போட்டு முடிச்சான். இப்போ, அவன் விரதத்தை முடிக்க வேண்டிய நேரம். சாப்பிட உட்காரப் போறான்…",
+   "still": "B6-10"
+  },
+  {
+   "id": "B6-11",
+   "lines": [
+    389,
+    392
+   ],
+   "start": 1348.77,
+   "end": 1360.84,
+   "dur": 12.07,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "The fierce old sage Durvasa appearing in the palace gateway, matted hair, staff in hand, eyes burning.",
+   "move": "push",
+   "text": "அப்போ வாசல்ல ஒருத்தர் வந்து நின்னார். துர்வாசர். உலகத்துலயே கோபத்துக்குப் பேர் போன முனிவர். அவரோட சாபம் இதுவரை தப்பினதே இல்ல.",
+   "still": "B6-11"
+  },
+  {
+   "id": "B6-12",
+   "lines": [
+    393,
+    394
+   ],
+   "start": 1360.84,
+   "end": 1368.22,
+   "dur": 7.38,
+   "chars": [
+    "ambarisha",
+    "durvasa"
+   ],
+   "prompt": "King Ambarisha rushing forward and touching Durvasa's feet in welcome.",
+   "move": "hold",
+   "text": "அம்பரீஷன் எழுந்து ஓடிப்போய், அவர் காலைத் தொட்டு வணங்கினான். சுவாமி, என் கூட சாப்பிடணும்.",
+   "still": "B6-12"
+  },
+  {
+   "id": "B6-13",
+   "lines": [
+    395,
+    397
+   ],
+   "start": 1368.22,
+   "end": 1376.51,
+   "dur": 8.29,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "Durvasa walking away down the river steps towards the Yamuna, his back turned.",
+   "move": "pull",
+   "text": "துர்வாசர் சொன்னார்: சரி, யமுனையில குளிச்சுட்டு வர்றேன். போனார். போனவர், வரல.",
+   "still": "B6-13"
+  },
+  {
+   "id": "B6-14",
+   "lines": [
+    398,
+    402
+   ],
+   "start": 1376.51,
+   "end": 1385.12,
+   "dur": 8.61,
+   "chars": [],
+   "prompt": "A water clock in a brass bowl slowly sinking, the shadow on a palace sundial moving, time running out.",
+   "move": "push",
+   "text": "நேரம் போயிட்டே இருக்கு. இங்கே தான் பிரச்சனை. துவாதசி முடியுறதுக்குள்ள விரதத்தை முடிக்கணும், இல்லன்னா விரதம் வீண். துவாதசி முடிய, இன்னும் அரை முகூர்த்தம் தான் இருக்கு. அதாவது… இருபத்தி நாலு நிமிஷம்!",
+   "still": "B6-14"
+  },
+  {
+   "id": "B6-14b",
+   "lines": [
+    398,
+    402
+   ],
+   "start": 1385.12,
+   "end": 1393.72,
+   "dur": 8.6,
+   "chars": [],
+   "prompt": "Closer, different angle on the same moment: A water clock in a brass bowl slowly sinking, the shadow on a palace sundial moving, time running out.",
+   "move": "pull",
+   "text": "நேரம் போயிட்டே இருக்கு. இங்கே தான் பிரச்சனை. துவாதசி முடியுறதுக்குள்ள விரதத்தை முடிக்கணும், இல்லன்னா விரதம் வீண். துவாதசி முடிய, இன்னும் அரை முகூர்த்தம் தான் இருக்கு. அதாவது… இருபத்தி நாலு நிமிஷம்!",
+   "still": "B6-14b"
+  },
+  {
+   "id": "B6-15",
+   "lines": [
+    403,
+    406
+   ],
+   "start": 1393.72,
+   "end": 1404.89,
+   "dur": 11.17,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha torn between two choices, seated before his untouched meal, deep in thought.",
+   "move": "hold",
+   "text": "அம்பரீஷனோட முன்னால ரெண்டு வழி. சாப்பிட்டா, விருந்தாளியை அவமானப்படுத்தின பாவம். சாப்பிடலன்னா, விரதம் உடைஞ்ச பாவம். என்ன பண்றது?",
+   "still": "B6-15"
+  },
+  {
+   "id": "B6-16",
+   "lines": [
+    407,
+    408
+   ],
+   "start": 1404.89,
+   "end": 1409.64,
+   "dur": 4.75,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha consulting a group of learned priests in a palace hall.",
+   "move": "panR",
+   "text": "அந்தணர்களைக் கூப்பிட்டுக் கேட்டான். அப்புறம் ஒரு முடிவுக்கு வந்தான்.",
+   "still": "B6-16"
+  },
+  {
+   "id": "B6-17",
+   "lines": [
+    409,
+    411
+   ],
+   "start": 1409.64,
+   "end": 1421.85,
+   "dur": 12.21,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "Close view of King Ambarisha's hand lifting a small cup of water to his lips.",
+   "move": "push",
+   "text": "கொஞ்சம் தண்ணீர் மட்டும் குடிக்கிறேன். தண்ணீர் குடிச்சா, விரதம் முடிஞ்ச மாதிரியும் ஆச்சு, சாப்பிடாத மாதிரியும் ஆச்சு. ஒரு மடக்குத் தண்ணீர் குடிச்சான்.",
+   "still": "B6-17"
+  },
+  {
+   "id": "B6-18",
+   "lines": [
+    412,
+    412
+   ],
+   "start": 1421.85,
+   "end": 1426.33,
+   "dur": 4.48,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha seated with eyes closed in prayer, waiting at the palace gate.",
+   "move": "hold",
+   "text": "விஷ்ணுவை நினைச்சுக்கிட்டு, துர்வாசருக்காகக் காத்திருந்தான்.",
+   "still": "B6-18"
+  },
+  {
+   "id": "B6-19",
+   "lines": [
+    413,
+    415
+   ],
+   "start": 1426.33,
+   "end": 1439.46,
+   "dur": 13.13,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "Durvasa returning, stopping in the doorway, his eyes narrowing as he senses what happened.",
+   "move": "push",
+   "text": "துர்வாசர் திரும்பி வந்தார். வந்த உடனே, தன் ஞானக் கண்ணால, நடந்ததைத் தெரிஞ்சுக்கிட்டார். என்னைச் சாப்பிடக் கூப்பிட்டுட்டு, நீ முன்னாலயே சாப்பிட்டியா!",
+   "still": "B6-19"
+  },
+  {
+   "id": "B6-20",
+   "lines": [
+    416,
+    417
+   ],
+   "start": 1439.46,
+   "end": 1446.75,
+   "dur": 7.29,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "Durvasa trembling with rage, tearing a lock of matted hair from his head.",
+   "move": "push",
+   "text": "கோபத்துல அவரோட உடம்பே நடுங்குது. தன் தலையில இருந்து ஒரு சடை முடியைப் பிடுங்கினார்.",
+   "still": "B6-20"
+  },
+  {
+   "id": "B6-21",
+   "lines": [
+    418,
+    420
+   ],
+   "start": 1446.75,
+   "end": 1455.18,
+   "dur": 8.43,
+   "chars": [],
+   "prompt": "A terrifying fiery female demon bursting out of the flung lock of hair, sword in hand, the ground cracking under her steps.",
+   "move": "tiltU",
+   "text": "அதுல இருந்து ஒரு பயங்கரமான பெண் பூதம் கிளம்பிச்சு. கையில வாள், உடம்பு முழுக்க நெருப்பு. அவ நடக்க நடக்க, பூமியே அதிருது.",
+   "still": "B6-21"
+  },
+  {
+   "id": "B6-22",
+   "lines": [
+    421,
+    424
+   ],
+   "start": 1455.18,
+   "end": 1468.06,
+   "dur": 12.88,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha standing perfectly still, palms joined, as the fire demon rushes at him.",
+   "move": "hold",
+   "text": "நேரா அம்பரீஷனை நோக்கிப் பாய்ஞ்சா. அம்பரீஷன் என்ன பண்ணினான்? ஒண்ணுமே பண்ணல. பாகவதம் சொல்லுது: ராஜா தன் இடத்தை விட்டு ஒரு அங்குலம் கூட அசையல.",
+   "still": "B6-22"
+  },
+  {
+   "id": "B6-23",
+   "lines": [
+    425,
+    427
+   ],
+   "start": 1468.06,
+   "end": 1480.72,
+   "dur": 12.66,
+   "chars": [],
+   "prompt": "The Sudarshana discus whirling in and burning the fire demon away in a single flash.",
+   "move": "push",
+   "text": "ஆனா அவனுக்குக் காவலா ஒருத்தர் இருக்காரே. சுதர்சனம் சுழன்று வந்துச்சு. அந்தப் பூதத்தை, நெருப்பு பாம்பை எரிக்கிற மாதிரி, ஒரு நொடியில எரிச்சுது.",
+   "still": "B6-23"
+  },
+  {
+   "id": "B6-24",
+   "lines": [
+    428,
+    430
+   ],
+   "start": 1480.72,
+   "end": 1486.51,
+   "dur": 5.79,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "The blazing discus turning in mid-air towards Durvasa, whose face falls in horror.",
+   "move": "push",
+   "text": "அப்புறம் சக்கரம் திரும்புச்சு. துர்வாசர் பக்கம்! இப்போ தான் வேடிக்கை ஆரம்பம்.",
+   "still": "B6-24"
+  },
+  {
+   "id": "B6-25",
+   "lines": [
+    431,
+    433
+   ],
+   "start": 1486.51,
+   "end": 1497.44,
+   "dur": 10.93,
+   "chars": [
+    "durvasa"
+   ],
+   "prompt": "Durvasa fleeing across the sky, over mountains and oceans, the flaming discus close behind him.",
+   "move": "panL",
+   "text": "துர்வாசர் ஓட ஆரம்பிச்சார். மேரு மலையோட குகைக்குள்ள ஓடினார், சக்கரம் பின்னாலயே. வானம், பூமி, பாதாளம், ஏழு கடல்… எங்கே ஓடினாலும் சக்கரம் பின்னாலயே.",
+   "still": "B6-25"
+  },
+  {
+   "id": "B6-26",
+   "lines": [
+    434,
+    436
+   ],
+   "start": 1497.44,
+   "end": 1510.85,
+   "dur": 13.41,
+   "chars": [
+    "durvasa",
+    "brahma"
+   ],
+   "prompt": "Durvasa begging the four-faced Lord Brahma on his lotus, Brahma shaking his heads and turning away.",
+   "move": "hold",
+   "text": "கடைசில பிரம்மா கிட்ட ஓடினார்: காப்பாத்துங்க! பிரம்மா சொன்னார்: விஷ்ணு ஒரு புருவத்தை அசைச்சா, என் உலகமே அழிஞ்சு போகும். என்னால முடியாது. கதவு மூடியாச்சு.",
+   "still": "B6-26"
+  },
+  {
+   "id": "B6-27",
+   "lines": [
+    437,
+    439
+   ],
+   "start": 1510.85,
+   "end": 1522.88,
+   "dur": 12.03,
+   "chars": [
+    "durvasa",
+    "shiva"
+   ],
+   "prompt": "Durvasa kneeling before Lord Shiva on snowy Kailasa, Shiva gently refusing, pointing elsewhere.",
+   "move": "hold",
+   "text": "கைலாசத்துக்கு ஓடினார்: சிவனே, காப்பாத்துங்க! சிவன் சொன்னார்: குழந்தை, அவரை எதிர்க்க எங்க யாராலயும் முடியாது. அவர் கிட்டயே போ. இன்னொரு கதவும் மூடியாச்சு.",
+   "still": "B6-27"
+  },
+  {
+   "id": "B6-28",
+   "lines": [
+    440,
+    441
+   ],
+   "start": 1522.88,
+   "end": 1528.7,
+   "dur": 5.82,
+   "chars": [
+    "durvasa",
+    "vishnu"
+   ],
+   "prompt": "Durvasa throwing himself at Lord Vishnu's feet in shining Vaikuntha, the discus hovering behind him.",
+   "move": "push",
+   "text": "கடைசில, வைகுண்டத்துக்கே ஓடினார். விஷ்ணுவோட காலுல விழுந்தார்.",
+   "still": "B6-28"
+  },
+  {
+   "id": "B6-29",
+   "lines": [
+    442,
+    445
+   ],
+   "start": 1528.7,
+   "end": 1536.76,
+   "dur": 8.06,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu with one hand on his heart, speaking gently, his face full of love for his devotees.",
+   "move": "push",
+   "text": "அப்போ விஷ்ணு சொன்ன பதில், பாகவதத்தோட மிகப் பிரபலமான வரிகள்ல ஒண்ணு. அந்தணரே, நான் என் பக்தர்களோட கட்டுப்பாட்டுல இருக்கேன். எனக்குன்னு சுதந்திரமே இல்ல. என் இதயத்தை அவங்க ஜெயிச்சுட்டாங்க.",
+   "still": "B6-29"
+  },
+  {
+   "id": "B6-29b",
+   "lines": [
+    442,
+    445
+   ],
+   "start": 1536.76,
+   "end": 1544.82,
+   "dur": 8.06,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Closer, different angle on the same moment: Lord Vishnu with one hand on his heart, speaking gently, his face full of love for his devotees.",
+   "move": "pull",
+   "text": "அப்போ விஷ்ணு சொன்ன பதில், பாகவதத்தோட மிகப் பிரபலமான வரிகள்ல ஒண்ணு. அந்தணரே, நான் என் பக்தர்களோட கட்டுப்பாட்டுல இருக்கேன். எனக்குன்னு சுதந்திரமே இல்ல. என் இதயத்தை அவங்க ஜெயிச்சுட்டாங்க.",
+   "still": "B6-29b"
+  },
+  {
+   "id": "B6-30",
+   "lines": [
+    446,
+    447
+   ],
+   "start": 1544.82,
+   "end": 1553.99,
+   "dur": 9.17,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu pointing back towards the earth, towards a tiny distant palace.",
+   "move": "pull",
+   "text": "உங்களுக்கு மன்னிப்பு வேணும்னா… அம்பரீஷன் கிட்டயே போய்க் கேளுங்க. கடவுளே சொல்லிட்டார், என்னால முடியாது, என் பக்தன் கிட்ட போ!",
+   "still": "B6-30"
+  },
+  {
+   "id": "B6-31",
+   "lines": [
+    448,
+    449
+   ],
+   "start": 1553.99,
+   "end": 1563.98,
+   "dur": 9.99,
+   "chars": [
+    "durvasa",
+    "ambarisha"
+   ],
+   "prompt": "Durvasa clutching King Ambarisha's feet, the king shocked and humble.",
+   "move": "push",
+   "text": "துர்வாசர் ஓடி வந்து, அம்பரீஷனோட காலைப் பிடிச்சார். சாபம் கொடுத்த முனிவர், சாபம் வாங்க வேண்டியவனோட காலுல.",
+   "still": "B6-31"
+  },
+  {
+   "id": "B6-32",
+   "lines": [
+    450,
+    450
+   ],
+   "start": 1563.98,
+   "end": 1568.14,
+   "dur": 4.16,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha with palms joined praying to the discus, which slows and goes calm and dim.",
+   "move": "hold",
+   "text": "அம்பரீஷன் சுதர்சனத்தை வேண்டினான், சக்கரம் அமைதியாச்சு.",
+   "still": "B6-32"
+  },
+  {
+   "id": "B6-33",
+   "lines": [
+    451,
+    457
+   ],
+   "start": 1568.14,
+   "end": 1580.11,
+   "dur": 11.97,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "King Ambarisha seated alone at the palace gate through changing seasons, only a cup of water beside him, waiting a whole year.",
+   "move": "hold",
+   "text": "இப்போ, இந்தக் கதையோட கடைசி வரியைக் கேளுங்க. துர்வாசர் ஓடிட்டு இருந்த நேரம் எவ்வளவு தெரியுமா? ஒரு முழு வருஷம்! அந்த ஒரு வருஷம் முழுக்க, அம்பரீஷன் என்ன பண்ணினான்? சாப்பிடல. விருந்தாளி வராம சாப்பிட மாட்டேன்னு, தண்ணீர் மட்டும் குடிச்சுக் காத்திருந்தான். ஒரு வருஷம், தண்ணீர் மட்டும்!",
+   "still": "B6-33"
+  },
+  {
+   "id": "B6-33b",
+   "lines": [
+    451,
+    457
+   ],
+   "start": 1580.11,
+   "end": 1592.08,
+   "dur": 11.97,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "Closer, different angle on the same moment: King Ambarisha seated alone at the palace gate through changing seasons, only a cup of water beside him, waiting a whole year.",
+   "move": "push",
+   "text": "இப்போ, இந்தக் கதையோட கடைசி வரியைக் கேளுங்க. துர்வாசர் ஓடிட்டு இருந்த நேரம் எவ்வளவு தெரியுமா? ஒரு முழு வருஷம்! அந்த ஒரு வருஷம் முழுக்க, அம்பரீஷன் என்ன பண்ணினான்? சாப்பிடல. விருந்தாளி வராம சாப்பிட மாட்டேன்னு, தண்ணீர் மட்டும் குடிச்சுக் காத்திருந்தான். ஒரு வருஷம், தண்ணீர் மட்டும்!",
+   "still": "B6-33b"
+  },
+  {
+   "id": "B6-34",
+   "lines": [
+    458,
+    459
+   ],
+   "start": 1592.08,
+   "end": 1598.33,
+   "dur": 6.25,
+   "chars": [
+    "ambarisha",
+    "durvasa"
+   ],
+   "prompt": "King Ambarisha serving food to Durvasa first, the sage moved and blessing him.",
+   "move": "push",
+   "text": "துர்வாசர் திரும்பி வந்ததும், முதல்ல அவருக்கு விருந்து போட்டான். அப்புறம் தான், தான் சாப்பிட்டான்.",
+   "still": "B6-34"
+  },
+  {
+   "id": "B6-35",
+   "lines": [
+    460,
+    461
+   ],
+   "start": 1598.33,
+   "end": 1603.43,
+   "dur": 5.1,
+   "chars": [
+    "ambarisha"
+   ],
+   "prompt": "Close view of King Ambarisha's patient, peaceful face in soft light.",
+   "move": "hold",
+   "text": "ஏகாதசி கொடுக்கிற சக்தி, சக்கரம் இல்ல. அந்தப் பொறுமை தான்.",
+   "still": "B6-35"
+  },
+  {
+   "id": "B6-36",
+   "lines": [
+    462,
+    464
+   ],
+   "start": 1603.43,
+   "end": 1615.79,
+   "dur": 12.36,
+   "chars": [
+    "vaikhanasa"
+   ],
+   "prompt": "King Vaikhanasa waking from a nightmare, a vision of his father suffering in a hellish fiery sea.",
+   "move": "push",
+   "text": "இதே மாதிரி, பத்ம புராணத்துல வைகானசன்னு இன்னொரு ராஜாவோட கதை. ஒரு ராத்திரி கனவுல, தன் அப்பாவை நரகத்துல பார்த்தான். மகனே, இந்த நரகக் கடல்ல இருந்து எங்களைக் காப்பாத்துனு அப்பா அழுதார்.",
+   "still": "B6-36"
+  },
+  {
+   "id": "B6-37",
+   "lines": [
+    465,
+    466
+   ],
+   "start": 1615.79,
+   "end": 1630.0,
+   "dur": 14.21,
+   "chars": [
+    "vaikhanasa"
+   ],
+   "prompt": "King Vaikhanasa bowing before the sage Parvata in a forest hermitage, the sage advising him.",
+   "move": "hold",
+   "text": "பர்வதர்னு ஒரு முனிவர் சொன்னார்: உன் அப்பா பண்ண ஒரு பழைய தப்பு தான் காரணம். மார்கசீர்ஷ வளர்பிறை ஏகாதசி விரதம் இரு. அதோட புண்ணியத்தை அவருக்குக் கொடு.",
+   "still": "B6-37"
+  },
+  {
+   "id": "B6-38",
+   "lines": [
+    467,
+    469
+   ],
+   "start": 1630.0,
+   "end": 1641.07,
+   "dur": 11.07,
+   "chars": [
+    "vaikhanasa"
+   ],
+   "prompt": "King Vaikhanasa offering water and the merit of his fast; flowers raining from the sky as his father's soul rises in light.",
+   "move": "tiltU",
+   "text": "வைகானசன் அப்படியே பண்ணினான். புண்ணியத்தைக் கொடுத்த அந்த நிமிஷமே, வானத்துல இருந்து பூமழை. மேல இருந்து அப்பாவோட குரல்: மகனே, நல்லா இரு, நல்லா இரு!",
+   "still": "B6-38"
+  },
+  {
+   "id": "B6-39",
+   "lines": [
+    470,
+    471
+   ],
+   "start": 1641.07,
+   "end": 1650.93,
+   "dur": 9.86,
+   "chars": [],
+   "prompt": "The gates of hell opening and souls walking out into light.",
+   "move": "push",
+   "text": "நரகத்தோட கதவு திறந்துச்சு, ஒரு மகனோட ஒரு நாள் விரதத்தால. பாவிகளுக்கு திறந்தது, ஒரு முனிவருக்குத் திறந்தது, ஒரு அப்பாவுக்குத் திறந்தது.",
+   "still": "B6-39"
+  },
+  {
+   "id": "B6-40",
+   "lines": [
+    472,
+    473
+   ],
+   "start": 1650.93,
+   "end": 1658.79,
+   "dur": 7.86,
+   "chars": [],
+   "prompt": "The great golden Vaikuntha doorway glowing alone in darkness, waiting.",
+   "move": "push",
+   "text": "ஆனா வைகுண்ட வாசல்? அது திறந்தது… விஷ்ணுவோட எதிரிகளுக்கு.",
+   "still": "B6-40"
+  },
+  {
+   "id": "B7-01",
+   "lines": [
+    474,
+    477
+   ],
+   "start": 1658.79,
+   "end": 1670.86,
+   "dur": 12.07,
+   "chars": [],
+   "prompt": "An empty dark void before creation: no sun, no moon, no land, only faint swirling mist and stars fading.",
+   "move": "pull",
+   "text": "இப்போ, காலத்துல ரொம்பப் பின்னால போவோம். முரனுக்கு முன்னால. அம்பரீஷனுக்கு முன்னால. சூரியன், சந்திரன், பூமி… எதுவுமே இல்லாத நேரம்.",
+   "still": "B7-01"
+  },
+  {
+   "id": "B7-02",
+   "lines": [
+    478,
+    479
+   ],
+   "start": 1670.86,
+   "end": 1677.29,
+   "dur": 6.43,
+   "chars": [],
+   "prompt": "A boundless primordial ocean under a black sky, waves stretching to every horizon.",
+   "move": "panR",
+   "text": "ஒரு யுகம் முடிஞ்சு, உலகமே ஒரு பெருங்கடலா மாறியிருக்கு. எங்கே பார்த்தாலும் தண்ணீர்.",
+   "still": "B7-02"
+  },
+  {
+   "id": "B7-03",
+   "lines": [
+    480,
+    481
+   ],
+   "start": 1677.29,
+   "end": 1684.92,
+   "dur": 7.63,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu asleep on the many-hooded serpent Adisesha floating on the endless dark ocean.",
+   "move": "push",
+   "text": "அந்தத் தண்ணீர் மேல, ஆதிசேஷன் மேல… விஷ்ணு தூங்கிட்டு இருக்கார். மறுபடியும் தூங்குற விஷ்ணு!",
+   "still": "B7-03"
+  },
+  {
+   "id": "B7-04",
+   "lines": [
+    482,
+    483
+   ],
+   "start": 1684.92,
+   "end": 1691.61,
+   "dur": 6.69,
+   "chars": [
+    "vishnu",
+    "brahma"
+   ],
+   "prompt": "A lotus stalk rising from Lord Vishnu's navel, and on the open lotus the four-faced Lord Brahma seated.",
+   "move": "tiltU",
+   "text": "அவரோட நாபியில இருந்து ஒரு தாமரை. அந்தத் தாமரை மேல, பிரம்மா உட்கார்ந்திருக்கார்.",
+   "still": "B7-04"
+  },
+  {
+   "id": "B7-05",
+   "lines": [
+    484,
+    484
+   ],
+   "start": 1691.61,
+   "end": 1696.34,
+   "dur": 4.73,
+   "chars": [],
+   "prompt": "An illuminated old manuscript page of the Devi Mahatmyam with a goddess painted in its border, lit by a lamp.",
+   "move": "push",
+   "text": "இதெல்லாம் மார்க்கண்டேய புராணத்துல, தேவி மகாத்மியத்தோட முதல் அத்தியாயம்.",
+   "still": "B7-05"
+  },
+  {
+   "id": "B7-06",
+   "lines": [
+    485,
+    487
+   ],
+   "start": 1696.34,
+   "end": 1704.75,
+   "dur": 8.41,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Two huge dark asuras, Madhu and Kaitabha, rising out of the ocean beside the sleeping Vishnu's ear, born full-grown and roaring.",
+   "move": "tiltU",
+   "text": "அப்போ, விஷ்ணுவோட காதோட அடியில இருந்து, ரெண்டு அசுரர்கள் பிறந்தாங்க. மது. கைடபன்.",
+   "still": "B7-06"
+  },
+  {
+   "id": "B7-07",
+   "lines": [
+    488,
+    489
+   ],
+   "start": 1704.75,
+   "end": 1711.06,
+   "dur": 6.31,
+   "chars": [
+    "madhu",
+    "kaitabha",
+    "brahma"
+   ],
+   "prompt": "Madhu and Kaitabha looking up hungrily at Brahma on the lotus, reaching towards him.",
+   "move": "push",
+   "text": "பிறந்த உடனேயே அவங்க கண்ணுல பட்டது… தாமரை மேல பிரம்மா. இவனைக் கொல்லணும்!",
+   "still": "B7-07"
+  },
+  {
+   "id": "B7-08",
+   "lines": [
+    490,
+    493
+   ],
+   "start": 1711.06,
+   "end": 1721.88,
+   "dur": 10.82,
+   "chars": [
+    "brahma",
+    "vishnu"
+   ],
+   "prompt": "Brahma trembling on his lotus, looking down at the sleeping Lord Vishnu below.",
+   "move": "tiltD",
+   "text": "பிரம்மா நடுங்கிப் போனார். கீழே பார்த்தார், விஷ்ணு தூங்கிட்டு இருக்கார். எழுப்பணும். ஆனா எப்படி?",
+   "still": "B7-08"
+  },
+  {
+   "id": "B7-09",
+   "lines": [
+    494,
+    497
+   ],
+   "start": 1721.88,
+   "end": 1730.32,
+   "dur": 8.44,
+   "chars": [
+    "yoganidra",
+    "vishnu"
+   ],
+   "prompt": "A dreamlike veiled goddess of sleep, Yoga Nidra, made of soft starry darkness, resting over the closed eyes of Lord Vishnu.",
+   "move": "push",
+   "text": "விஷ்ணுவைத் தூங்க வச்சிருக்கிறது யாரு? ஒரு தேவி. யோக நித்திரை… தூக்கமே ஒரு தேவியா. அவ, விஷ்ணுவோட கண்கள்ல குடியிருந்தா.",
+   "still": "B7-09"
+  },
+  {
+   "id": "B7-10",
+   "lines": [
+    498,
+    501
+   ],
+   "start": 1730.32,
+   "end": 1745.87,
+   "dur": 15.55,
+   "chars": [
+    "brahma"
+   ],
+   "prompt": "Brahma on the lotus with palms joined, singing a hymn upwards, glowing syllables of light rising from him.",
+   "move": "pull",
+   "text": "பிரம்மா அந்தத் தேவியைப் புகழ்ந்து பாடினார். நீயே சுவாஹா, நீயே ஸ்வதா. உலகத்தைப் படைக்கிறவனையே, காக்கிறவனையே, தூங்க வச்சவ நீ. இந்த ரெண்டு அசுரர்களையும் மயக்கு. விஷ்ணுவை எழுப்பு.",
+   "still": "B7-10"
+  },
+  {
+   "id": "B7-11",
+   "lines": [
+    502,
+    504
+   ],
+   "start": 1745.87,
+   "end": 1761.5,
+   "dur": 15.63,
+   "chars": [
+    "yoganidra",
+    "vishnu"
+   ],
+   "prompt": "The goddess of sleep flowing out of Lord Vishnu's eyes, face, arms and heart as streams of starry light, gathering into a tall figure above him.",
+   "move": "tiltU",
+   "text": "அப்போ, அந்தத் தேவி வெளியே வந்தா. விஷ்ணுவோட கண்கள்ல இருந்து, வாயில இருந்து, மூக்குல இருந்து, கைகள்ல இருந்து, இதயத்துல இருந்து, மார்பில இருந்து. தூங்குற விஷ்ணுவோட உடம்புல இருந்து, ஒரு தேவி வெளியே வர்றா.",
+   "still": "B7-11"
+  },
+  {
+   "id": "B7-12",
+   "lines": [
+    505,
+    508
+   ],
+   "start": 1761.5,
+   "end": 1770.49,
+   "dur": 8.99,
+   "chars": [
+    "ekadasi",
+    "yoganidra"
+   ],
+   "prompt": "Split composition: on one side Ekadasi Devi emerging from the sleeping Vishnu in a cave, on the other the goddess of sleep rising from Vishnu on the ocean, mirrored.",
+   "move": "hold",
+   "text": "ஞாபகம் இருக்கா? அதே மாதிரி தான், சிம்மவதி குகையில ஏகாதசி வந்தா. ரெண்டு தடவையும், கடவுள் தூங்கும்போது, அவருக்குள்ள இருந்தே ஒரு சக்தி எழுந்துச்சு. இது எந்த நூலும் சொல்லாத ஒப்பீடு, நான் கவனிச்சது. ஆனா ரெண்டு கதையும் நூல்ல இருக்கிறது தான்.",
+   "still": "B7-12"
+  },
+  {
+   "id": "B7-12b",
+   "lines": [
+    505,
+    508
+   ],
+   "start": 1770.49,
+   "end": 1779.48,
+   "dur": 8.99,
+   "chars": [
+    "ekadasi",
+    "yoganidra"
+   ],
+   "prompt": "Closer, different angle on the same moment: Split composition: on one side Ekadasi Devi emerging from the sleeping Vishnu in a cave, on the other the goddess of sleep rising from Vishnu on the ocean, mirrored.",
+   "move": "push",
+   "text": "ஞாபகம் இருக்கா? அதே மாதிரி தான், சிம்மவதி குகையில ஏகாதசி வந்தா. ரெண்டு தடவையும், கடவுள் தூங்கும்போது, அவருக்குள்ள இருந்தே ஒரு சக்தி எழுந்துச்சு. இது எந்த நூலும் சொல்லாத ஒப்பீடு, நான் கவனிச்சது. ஆனா ரெண்டு கதையும் நூல்ல இருக்கிறது தான்.",
+   "still": "B7-12b"
+  },
+  {
+   "id": "B7-13",
+   "lines": [
+    509,
+    511
+   ],
+   "start": 1779.48,
+   "end": 1789.46,
+   "dur": 9.98,
+   "chars": [
+    "vishnu",
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Lord Vishnu awake and rising on the ocean to face Madhu and Kaitabha, their eyes red with rage.",
+   "move": "push",
+   "text": "தேவி விலகினதும், விஷ்ணு கண் விழிச்சார். எழுந்தார். முன்னால, கோபத்துல சிவந்த கண்களோட, மதுவும் கைடபனும்.",
+   "still": "B7-13"
+  },
+  {
+   "id": "B7-14",
+   "lines": [
+    512,
+    515
+   ],
+   "start": 1789.46,
+   "end": 1798.94,
+   "dur": 9.48,
+   "chars": [
+    "vishnu",
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Lord Vishnu wrestling the two giant asuras bare-handed on the churning ocean, waves exploding around them.",
+   "move": "panL",
+   "text": "போர் ஆரம்பம். ஆயுதம் இல்ல, கைகளால மட்டும். எத்தனை வருஷம் தெரியுமா? ஐயாயிரம் வருஷம்!",
+   "still": "B7-14"
+  },
+  {
+   "id": "B7-15",
+   "lines": [
+    516,
+    519
+   ],
+   "start": 1798.94,
+   "end": 1807.43,
+   "dur": 8.49,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Madhu and Kaitabha laughing proudly, arms crossed, offering a boon to Vishnu.",
+   "move": "push",
+   "text": "ரெண்டு அசுரர்களும் தங்கள் பலத்துல வெறிச்சுப் போனாங்க. அப்போ தான் இந்தக் கதையோட வேடிக்கையான தருணம். அசுரர்கள் விஷ்ணுவைப் பார்த்து சொன்னாங்க: உன் சண்டை எங்களுக்குப் பிடிச்சிருக்கு. ஏதாவது வரம் கேளு, தர்றோம்! கடவுளுக்கே வரம் கொடுக்கிற அசுரர்கள்!",
+   "still": "B7-15"
+  },
+  {
+   "id": "B7-15b",
+   "lines": [
+    516,
+    519
+   ],
+   "start": 1807.43,
+   "end": 1815.93,
+   "dur": 8.5,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Closer, different angle on the same moment: Madhu and Kaitabha laughing proudly, arms crossed, offering a boon to Vishnu.",
+   "move": "pull",
+   "text": "ரெண்டு அசுரர்களும் தங்கள் பலத்துல வெறிச்சுப் போனாங்க. அப்போ தான் இந்தக் கதையோட வேடிக்கையான தருணம். அசுரர்கள் விஷ்ணுவைப் பார்த்து சொன்னாங்க: உன் சண்டை எங்களுக்குப் பிடிச்சிருக்கு. ஏதாவது வரம் கேளு, தர்றோம்! கடவுளுக்கே வரம் கொடுக்கிற அசுரர்கள்!",
+   "still": "B7-15b"
+  },
+  {
+   "id": "B7-16",
+   "lines": [
+    520,
+    521
+   ],
+   "start": 1815.93,
+   "end": 1826.41,
+   "dur": 10.48,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu with a calm, knowing smile, speaking quietly.",
+   "move": "push",
+   "text": "விஷ்ணு அமைதியா சொன்னார். அப்படியா? சரி. நீங்க ரெண்டு பேரும் என் கையால சாகணும். அது தான் என் வரம்.",
+   "still": "B7-16"
+  },
+  {
+   "id": "B7-17",
+   "lines": [
+    522,
+    525
+   ],
+   "start": 1826.41,
+   "end": 1837.69,
+   "dur": 11.28,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "The two asuras looking around in alarm at the endless ocean, whispering to each other with a cunning plan.",
+   "move": "panR",
+   "text": "அசுரர்கள் திகைச்சுப் போனாங்க. வாக்குக் கொடுத்தாச்சு, மாத்த முடியாது. சுத்திப் பார்த்தாங்க, உலகம் முழுக்க தண்ணீர் தான். ஒரு தந்திரம் யோசிச்சாங்க.",
+   "still": "B7-17"
+  },
+  {
+   "id": "B7-18",
+   "lines": [
+    526,
+    527
+   ],
+   "start": 1837.69,
+   "end": 1847.11,
+   "dur": 9.42,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Madhu and Kaitabha grinning slyly, gesturing at the water everywhere.",
+   "move": "hold",
+   "text": "சரி. ஆனா, தண்ணீர் இல்லாத நிலத்துல தான் எங்களைக் கொல்லணும். எங்கேயும் நிலமே இல்லையே, தப்பிச்சுட்டோம்னு நினைச்சாங்க.",
+   "still": "B7-18"
+  },
+  {
+   "id": "B7-19",
+   "lines": [
+    528,
+    530
+   ],
+   "start": 1847.11,
+   "end": 1860.33,
+   "dur": 13.22,
+   "chars": [
+    "vishnu",
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Lord Vishnu grown vast, his thighs spread like dry land over the ocean, the two asuras laid upon his lap, the discus raised.",
+   "move": "pull",
+   "text": "விஷ்ணு சொன்னார்: அப்படியே ஆகட்டும். தேவி பாகவதம் சொல்லுது: விஷ்ணு தன் தொடைகளை, தண்ணீர் மேல நிலமா விரிச்சார். அவங்களை அந்தத் தொடை மேல வச்சு, சக்கரத்தால முடிச்சார்.",
+   "still": "B7-19"
+  },
+  {
+   "id": "B7-20",
+   "lines": [
+    531,
+    532
+   ],
+   "start": 1860.33,
+   "end": 1866.13,
+   "dur": 5.8,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Close view of Lord Vishnu's lap as an island of land over the water, golden light on it.",
+   "move": "hold",
+   "text": "தண்ணீர் இல்லாத நிலம்… கடவுளோட மடியே! இது வரைக்கும் புராணம்.",
+   "still": "B7-20"
+  },
+  {
+   "id": "B7-21",
+   "lines": [
+    533,
+    536
+   ],
+   "start": 1866.13,
+   "end": 1874.89,
+   "dur": 8.76,
+   "chars": [],
+   "prompt": "The Srirangam temple at night lit by lamps, an old priest telling a story to listening devotees.",
+   "move": "push",
+   "text": "இங்கிருந்து வர்றது, கோவில் மரபு சொல்ற கதை. எந்தப் புராணத்துலயும் இந்த வரிகளை நான் கண்டுபிடிக்கல. அதனால, கோவில் மரபுன்னே சொல்றேன். கோவில் கதைகள்ல, அந்த ரெண்டு அசுரர்கள் மது கைடபர் தான்னு சொல்றாங்க.",
+   "still": "B7-21"
+  },
+  {
+   "id": "B7-21b",
+   "lines": [
+    533,
+    536
+   ],
+   "start": 1874.89,
+   "end": 1883.65,
+   "dur": 8.76,
+   "chars": [],
+   "prompt": "Closer, different angle on the same moment: The Srirangam temple at night lit by lamps, an old priest telling a story to listening devotees.",
+   "move": "pull",
+   "text": "இங்கிருந்து வர்றது, கோவில் மரபு சொல்ற கதை. எந்தப் புராணத்துலயும் இந்த வரிகளை நான் கண்டுபிடிக்கல. அதனால, கோவில் மரபுன்னே சொல்றேன். கோவில் கதைகள்ல, அந்த ரெண்டு அசுரர்கள் மது கைடபர் தான்னு சொல்றாங்க.",
+   "still": "B7-21b"
+  },
+  {
+   "id": "B7-22",
+   "lines": [
+    537,
+    541
+   ],
+   "start": 1883.65,
+   "end": 1891.93,
+   "dur": 8.28,
+   "chars": [
+    "madhu",
+    "kaitabha",
+    "vishnu"
+   ],
+   "prompt": "The two dying asuras lying on Lord Vishnu's lap, their anger gone, faces peaceful, looking up at him.",
+   "move": "push",
+   "text": "சாகுற அந்தக் கடைசி நிமிஷம். விஷ்ணுவோட மடியில கிடக்குற ரெண்டு அசுரர்கள். ஐயாயிரம் வருஷம் அவரோட சண்டை போட்டவங்க. அவங்க கண்ணுல இப்போ கோபம் இல்ல. கடவுளோட மடியில, கடவுளோட கையால சாகுறோம்… இதை விட வேற என்ன வேணும்?",
+   "still": "B7-22"
+  },
+  {
+   "id": "B7-22b",
+   "lines": [
+    537,
+    541
+   ],
+   "start": 1891.93,
+   "end": 1900.21,
+   "dur": 8.28,
+   "chars": [
+    "madhu",
+    "kaitabha",
+    "vishnu"
+   ],
+   "prompt": "Closer, different angle on the same moment: The two dying asuras lying on Lord Vishnu's lap, their anger gone, faces peaceful, looking up at him.",
+   "move": "pull",
+   "text": "சாகுற அந்தக் கடைசி நிமிஷம். விஷ்ணுவோட மடியில கிடக்குற ரெண்டு அசுரர்கள். ஐயாயிரம் வருஷம் அவரோட சண்டை போட்டவங்க. அவங்க கண்ணுல இப்போ கோபம் இல்ல. கடவுளோட மடியில, கடவுளோட கையால சாகுறோம்… இதை விட வேற என்ன வேணும்?",
+   "still": "B7-22b"
+  },
+  {
+   "id": "B7-23",
+   "lines": [
+    542,
+    544
+   ],
+   "start": 1900.21,
+   "end": 1909.98,
+   "dur": 9.77,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "The two asuras raising joined palms weakly in a last prayer.",
+   "move": "hold",
+   "text": "அவங்க ஒரு கடைசி வேண்டுகோள் வச்சாங்களாம். சுவாமி, எங்களுக்கும் உங்க வைகுண்டத்துல இடம் வேணும். எதிரிகள், சொர்க்கம் கேக்குறாங்க.",
+   "still": "B7-23"
+  },
+  {
+   "id": "B7-24",
+   "lines": [
+    545,
+    547
+   ],
+   "start": 1909.98,
+   "end": 1921.39,
+   "dur": 11.41,
+   "chars": [
+    "vishnu",
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Lord Vishnu opening a great golden northern doorway of Vaikuntha, the two asuras walking through it into light.",
+   "move": "push",
+   "text": "விஷ்ணு மறுக்கல. வைகுண்டத்தோட வடக்கு வாசலைத் திறந்தார். அவருக்கு எதிரா ஐயாயிரம் வருஷம் சண்டை போட்டவங்க, அந்த வாசல் வழியா உள்ளே போனாங்க.",
+   "still": "B7-24"
+  },
+  {
+   "id": "B7-25",
+   "lines": [
+    548,
+    552
+   ],
+   "start": 1921.39,
+   "end": 1931.12,
+   "dur": 9.73,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Lord Vishnu raising his hand in blessing over the golden doorway, a vision of future devotees walking through it.",
+   "move": "pull",
+   "text": "அப்போ அவங்க இன்னொண்ணும் கேட்டாங்களாம். எங்க கதையைக் கேக்கிறவங்களுக்கும்… இந்த நாள்ல, இந்த வாசல் வழியா நீங்க வெளியே வர்றதைப் பார்க்கிறவங்களுக்கும்… வைகுண்டம் கிடைக்கணும். விஷ்ணு சொன்னார்: அப்படியே ஆகட்டும்.",
+   "still": "B7-25"
+  },
+  {
+   "id": "B7-25b",
+   "lines": [
+    548,
+    552
+   ],
+   "start": 1931.12,
+   "end": 1940.84,
+   "dur": 9.72,
+   "chars": [
+    "vishnu"
+   ],
+   "prompt": "Closer, different angle on the same moment: Lord Vishnu raising his hand in blessing over the golden doorway, a vision of future devotees walking through it.",
+   "move": "push",
+   "text": "அப்போ அவங்க இன்னொண்ணும் கேட்டாங்களாம். எங்க கதையைக் கேக்கிறவங்களுக்கும்… இந்த நாள்ல, இந்த வாசல் வழியா நீங்க வெளியே வர்றதைப் பார்க்கிறவங்களுக்கும்… வைகுண்டம் கிடைக்கணும். விஷ்ணு சொன்னார்: அப்படியே ஆகட்டும்.",
+   "still": "B7-25b"
+  },
+  {
+   "id": "B8-01",
+   "lines": [
+    553,
+    555
+   ],
+   "start": 1940.84,
+   "end": 1952.84,
+   "dur": 12.0,
+   "chars": [],
+   "prompt": "Srirangam temple during the twenty-day festival: decorated halls, oil lamps, banners, crowds, the great gopuram.",
+   "move": "panR",
+   "text": "அதனால தான், இன்னைக்கும் ஸ்ரீரங்கத்துல இருபது நாள் திருவிழா. பகல் பத்து, அப்புறம் ராப் பத்து. ராப் பத்தோட முதல் நாள் தான், வைகுண்ட ஏகாதசி.",
+   "still": "B8-01"
+  },
+  {
+   "id": "B8-02",
+   "lines": [
+    556,
+    557
+   ],
+   "start": 1952.84,
+   "end": 1962.73,
+   "dur": 9.89,
+   "chars": [],
+   "prompt": "Araiyar temple singers in tall caps performing sacred songs with cymbals and gestures in a pillared mandapam.",
+   "move": "push",
+   "text": "அந்த இருபது நாளும், அரையர்கள் ஆழ்வார்களோட நாலாயிரம் பாசுரங்களைப் பாடி, ஆடி நடிக்கிறாங்க. அரையர் சேவை.",
+   "still": "B8-02"
+  },
+  {
+   "id": "B8-03",
+   "lines": [
+    558,
+    558
+   ],
+   "start": 1962.73,
+   "end": 1967.18,
+   "dur": 4.45,
+   "chars": [],
+   "prompt": "Srirangam island seen from above between two rivers at dawn, the temple glowing like heaven on earth.",
+   "move": "pull",
+   "text": "ஸ்ரீரங்கத்தையே பூலோக வைகுண்டம்னு கொண்டாடுறாங்க.",
+   "still": "B8-03"
+  },
+  {
+   "id": "B8-04",
+   "lines": [
+    559,
+    560
+   ],
+   "start": 1967.18,
+   "end": 1972.92,
+   "dur": 5.74,
+   "chars": [],
+   "prompt": "Pre-dawn: the festival idol of Lord Ranganatha in a glittering diamond armour carried out of the inner sanctum by priests under a parasol.",
+   "move": "push",
+   "text": "ஏகாதசி அன்னைக்கு, விடியற்காலை. நம்பெருமாள், வைர அங்கியோட, கருவறையில இருந்து புறப்படுறார்.",
+   "still": "B8-04"
+  },
+  {
+   "id": "B8-05",
+   "lines": [
+    561,
+    562
+   ],
+   "start": 1972.92,
+   "end": 1978.99,
+   "dur": 6.07,
+   "chars": [],
+   "prompt": "The northern Paramapada doorway swinging open in lamplight, the idol procession passing through towards the thousand-pillared hall.",
+   "move": "push",
+   "text": "வடக்குப் பக்கம், பரமபத வாசல் திறக்குது. அந்த வாசல் வழியா, ஆயிரங்கால் மண்டபத்துக்கு வர்றார்.",
+   "still": "B8-05"
+  },
+  {
+   "id": "B8-06",
+   "lines": [
+    563,
+    563
+   ],
+   "start": 1978.99,
+   "end": 1986.25,
+   "dur": 7.26,
+   "chars": [],
+   "prompt": "An immense crowd of devotees walking through the same doorway behind the procession, hands joined.",
+   "move": "panL",
+   "text": "அவருக்குப் பின்னால, லட்சக்கணக்கான பேர் அதே வாசல் வழியா நடக்குறாங்க.",
+   "still": "B8-06"
+  },
+  {
+   "id": "B8-07",
+   "lines": [
+    564,
+    565
+   ],
+   "start": 1986.25,
+   "end": 1992.59,
+   "dur": 6.34,
+   "chars": [],
+   "prompt": "Pilgrims at the Tirumala temple passing through the golden Vaikunta gateway at dawn, faces lifted, calling out.",
+   "move": "push",
+   "text": "திருமலையில, வைகுண்ட துவாரம் வழியா பக்தர்கள் நடக்குறாங்க. ரங்கா! ரங்கா!",
+   "still": "B8-07"
+  },
+  {
+   "id": "B8-08",
+   "lines": [
+    566,
+    567
+   ],
+   "start": 1992.59,
+   "end": 2001.21,
+   "dur": 8.62,
+   "chars": [],
+   "prompt": "Every kind of person in the crowd at the open doorway: old, young, rich, poor, a weary man with a scarred face, all walking through.",
+   "move": "hold",
+   "text": "அந்தக் கூட்டத்துல நல்லவங்களும் இருக்காங்க, தப்பு பண்ணவங்களும் இருக்காங்க. வாசல் யாரையும் நிறுத்துறது இல்ல.",
+   "still": "B8-08"
+  },
+  {
+   "id": "B8-09",
+   "lines": [
+    568,
+    569
+   ],
+   "start": 2001.21,
+   "end": 2008.99,
+   "dur": 7.78,
+   "chars": [
+    "ekadasi",
+    "yoganidra"
+   ],
+   "prompt": "Montage panel: two goddesses of light rising from a sleeping Vishnu, in the cave and on the ocean.",
+   "move": "pull",
+   "text": "இப்போ, கதையைத் திரும்பிப் பாருங்க. தூங்குற கடவுளுக்காக, ஒரு தேவி எழுந்தா… ரெண்டு தடவை.",
+   "still": "B8-09"
+  },
+  {
+   "id": "B8-10",
+   "lines": [
+    570,
+    570
+   ],
+   "start": 2008.99,
+   "end": 2012.07,
+   "dur": 3.08,
+   "chars": [
+    "ekadasi"
+   ],
+   "prompt": "Ekadasi Devi standing over the freed souls rising from hell.",
+   "move": "tiltU",
+   "text": "அழுற பாவிகளுக்காக, கடவுளே ஒரு நாளா மாறினார்.",
+   "still": "B8-10"
+  },
+  {
+   "id": "B8-11",
+   "lines": [
+    571,
+    571
+   ],
+   "start": 2012.07,
+   "end": 2016.33,
+   "dur": 4.26,
+   "chars": [
+    "ambarisha",
+    "durvasa"
+   ],
+   "prompt": "King Ambarisha lifting the kneeling Durvasa up, forgiving him.",
+   "move": "hold",
+   "text": "சாபம் கொடுத்த முனிவரை, அவன் சாபம் கொடுத்த ராஜாவே காப்பாத்தினான்.",
+   "still": "B8-11"
+  },
+  {
+   "id": "B8-12",
+   "lines": [
+    572,
+    572
+   ],
+   "start": 2016.33,
+   "end": 2023.46,
+   "dur": 7.13,
+   "chars": [
+    "vaikhanasa"
+   ],
+   "prompt": "A father's soul rising from fire to light as his son prays below.",
+   "move": "tiltU",
+   "text": "நரகத்துல இருந்த அப்பாவுக்கு, ஒரு மகனோட விரதம் கதவைத் திறந்துச்சு.",
+   "still": "B8-12"
+  },
+  {
+   "id": "B8-13",
+   "lines": [
+    573,
+    575
+   ],
+   "start": 2023.46,
+   "end": 2037.76,
+   "dur": 14.3,
+   "chars": [
+    "madhu",
+    "kaitabha"
+   ],
+   "prompt": "Madhu and Kaitabha walking through the golden doorway into Vaikuntha.",
+   "move": "push",
+   "text": "சண்டை போட்ட எதிரிகளுக்கு, சொர்க்க வாசலே திறந்துச்சு. எல்லாக் கதையிலயும் ஒரே விஷயம். தன்னைத் தானே காப்பாத்திக்க முடியாத நேரத்துல தான், காப்பு வருது.",
+   "still": "B8-13"
+  },
+  {
+   "id": "B8-14",
+   "lines": [
+    576,
+    577
+   ],
+   "start": 2037.76,
+   "end": 2045.02,
+   "dur": 7.26,
+   "chars": [],
+   "prompt": "Dissolve between the single dark doorway of the Simhavati cave and the glowing Paramapada doorway of the temple, the same shape.",
+   "move": "push",
+   "text": "ஒரே ஒரு வாசல் இருந்த குகையில ஆரம்பிச்ச கதை… வருஷத்துல ஒரே ஒரு நாள் திறக்கற வாசல்ல முடியுது.",
+   "still": "B8-14"
+  },
+  {
+   "id": "B8-15",
+   "lines": [
+    578,
+    579
+   ],
+   "start": 2045.02,
+   "end": 2051.21,
+   "dur": 6.19,
+   "chars": [],
+   "prompt": "The golden Paramapada doorway wide open, light pouring out onto an empty threshold.",
+   "move": "push",
+   "text": "அந்த வாசல் யாருக்கும் மூடாதுன்னு சொல்றாங்க. அவரோட சண்டை போட்டவங்களுக்குக் கூட.",
+   "still": "B8-15"
+  },
+  {
+   "id": "B8-16",
+   "lines": [
+    580,
+    582
+   ],
+   "start": 2051.21,
+   "end": 2065.83,
+   "dur": 14.62,
+   "chars": [],
+   "prompt": "A Tamil family at home at dawn lighting a lamp, a grandmother telling the story to children.",
+   "move": "hold",
+   "text": "இந்த ஞாயிற்றுக்கிழமை, டிசம்பர் இருபது, வைகுண்ட ஏகாதசி. நீங்க விரதம் இருந்தாலும் இல்லாட்டியும், இந்தக் கதையை யாருக்காவது சொல்லுங்க. கோவில் மரபுப்படி, கதையைக் கேக்கிறதே ஒரு வரம் தானே.",
+   "still": "B8-16"
+  },
+  {
+   "id": "B8-17",
+   "lines": [
+    583,
+    585
+   ],
+   "start": 2065.83,
+   "end": 2077.63,
+   "dur": 11.8,
+   "chars": [
+    "andal"
+   ],
+   "prompt": "A young girl in a temple garden at dawn holding a flower garland, about to place it on her own head, a Tulsi plant beside her, seen from behind.",
+   "move": "push",
+   "text": "அடுத்த வாரம், மார்கழியோட இன்னொரு கதை. கடவுளுக்குச் சூட்ட வேண்டிய மாலையை, முதல்ல தானே சூடிப் பார்த்த ஒரு பொண்ணு. ஆண்டாள்.",
+   "still": "B8-17"
+  }
+ ],
+ "new_characters": {
+  "papa": "Papa Purusha, personified sin: dark smoky man-shaped figure, red ember eyes, not a god, no crown",
+  "yama": "Yama, lord of death: dark green-blue skin, buffalo mount, noose, stern but just",
+  "shiva": "Lord Shiva: ash-grey blue skin, matted locks with crescent moon and Ganga, third eye, tiger skin, trident",
+  "krishna": "Lord Krishna: dark blue skin, peacock feather crown, yellow silk, flute at waist, gentle",
+  "yudhishthira": "King Yudhishthira: wheat-brown skin, simple gold crown, white and gold royal dress, calm bearded face",
+  "talajangha": "Talajangha, asura king: towering, dark skin, horned iron helmet, heavy black jewels, no divine glow",
+  "vaikhanasa": "King Vaikhanasa: young king, brown skin, modest crown, saffron silk",
+  "yoganidra": "Yoga Nidra, goddess of cosmic sleep: veiled figure of starry night-blue darkness, soft silver glow, eyes half-closed",
+  "andal": "Andal: young Tamil girl, side knot hair bun (kondai) with flowers, green silk pavadai, only ever seen from behind or in profile"
+ }
+}
