@@ -55,6 +55,7 @@ def main():
     ap.add_argument("--pod", required=True); ap.add_argument("--shots", required=True); ap.add_argument("--refs", required=True)
     ap.add_argument("--style-frame", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--ids", nargs="*"); ap.add_argument("--seed", type=int, default=1234); ap.add_argument("--suffix", default="")
+    ap.add_argument("--queue-only", action="store_true", help="queue the shots and exit; fetch later")
     a = ap.parse_args()
     base = f"https://{a.pod}-8188.proxy.runpod.net"; out = Path(a.out); (out / "png").mkdir(parents=True, exist_ok=True)
     shots = json.load(open(a.shots, encoding="utf8"))["shots"]
@@ -71,6 +72,7 @@ def main():
         pid = json.loads(call(base, "/prompt", json.dumps({"prompt": graph(s["prompt"], a.seed, [ref(r) for r in s["refs"]], name)}).encode()))["prompt_id"]
         queued[pid] = name
     print(f"queued {len(queued)} of {len(shots)} (seed {a.seed})", flush=True)
+    if a.queue_only: return
     t0 = time.time(); log = []
     while queued:
         time.sleep(5)
