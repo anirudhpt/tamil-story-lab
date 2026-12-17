@@ -1,4 +1,5 @@
 import subprocess,re,sys,json
+SRC=json.load(open('/home/user/tamil-story-lab/data/h3/vaikunta_final_still_sources.json'))
 from PIL import Image
 W,H,FPS=1280,720,24
 ci,cn=int(sys.argv[1]),int(sys.argv[2])
@@ -38,5 +39,15 @@ for k in range(a,b):
         ff.stdin.write(dec[:m*W*H*3])
         print(ci,k,sid,'anim',m,'of',n,flush=True)
     else:
-        still_frames(im,bw,bh,n,k,'move')
+        # full 3:2 still, 16:9 window anchored near the top so heads are never cut; gentle 5% move
+        full=Image.open(f'/home/user/tamil-story-lab/data/h3/{SRC[sid]}/{sid}.jpg').convert('RGB')
+        S=1408; full=full.resize((S,round(full.height*S/full.width)),Image.BILINEAR); fh=full.height
+        for j in range(n):
+            q=j/max(n-1,1); q=q*q*(3-2*q)
+            z=1.0+0.05*q if k%2==0 else 1.05-0.05*q
+            w=S/z; h=w*9/16
+            if h>fh: h=fh; w=h*16/9
+            dx=(k%3-1)*0.015*S*q
+            x0=max(0,min(S-w,(S-w)/2+dx)); y0=0.15*(fh-h)
+            ff.stdin.write(full.crop((int(x0),int(y0),int(x0+w),int(y0+h))).resize((W,H),Image.BILINEAR).tobytes())
 ff.stdin.close(); ff.wait(); print('done',ci,flush=True)
