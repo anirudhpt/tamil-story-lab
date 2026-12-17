@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Round 3: the 28 stills that still failed the rubric after redo2 (12-17).
+"""Round 3: the 28 stills (plus 11 found at full size, R3b) that still failed the rubric after redo2 (12-17).
 
   python tsl/h3/redo_round3.py OUT.json
 
@@ -12,7 +12,7 @@ Patterns and fixes (see /mnt/project-files/step5_vaikunta/vaikunta_redo2_review.
 """
 import json, sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from redo_rubric import R, build, SLEEP, NOPEOPLE
+from redo_rubric import R, build, SLEEP, NOPEOPLE, ONE
 
 FLOOR = SLEEP.replace("on the coils of the great many-hooded serpent Adisesha", "on the cave floor")
 ONEV = "There is ONLY ONE Lord Vishnu in the whole picture, the sleeping one; no second blue figure, no standing Vishnu."
@@ -50,11 +50,29 @@ R3 = {
  "B8-12": ("An old father's glowing soul (grey beard, white cloth) rising out of a fire pit into golden light; his son King Vaikhanasa kneels in prayer on the ground beside the fire, outside it.", ["vaikhanasa"], [], ["The son is NOT in the fire. The father looks older than the son."]),
 }
 
+CLOTHED = "Everyone is fully clothed: women wear a saree and blouse covering the chest; demons wear a tiger-skin cloth around the hips covering them front and back. No nudity, no bare breasts, no bare buttocks."
+
+# 11 stills that passed the redo2 contact-sheet check but failed the full-size re-check (12-17)
+R3b = {
+ "B2-11": ("The southern side of Yama's realm: a deep red glow, smoke and fire, and a crowd of grey suffering souls, men in loincloths and women in grey sarees, reaching upward in torment.", [], [], ["No king, no crowned figure, no lamp.", CLOTHED]),
+ "B2-24": ("A tender image: Ekadasi Devi as a protective mother, her golden light falling over devotees of every age, men in dhotis and women in sarees, kneeling around her feet.", ["ekadasi"], [], [EK8, CLOTHED]),
+ "B3-07": ("Mura leading a huge army of horned, dark-skinned asura demons charging up through the clouds towards the golden gates of heaven, war banners flying.", [], ["mura"], [NOCROWN.format("Every asura soldier"), NOCROWN.format("Mura"), "Bare horned heads only; there is no gold on any head."]),
+ "B4-02": ("Side view: Mura and Lord Vishnu locked in bare-handed wrestling, no weapons at all.", ["vishnu"], ["mura"], ["Lord Vishnu has EXACTLY FOUR ARMS, all four clearly visible: his front two hands grip Mura's forearms, his back two arms are raised high and empty.", "Mura has exactly two arms gripping Vishnu's shoulders. Every hand clearly belongs to one arm.", NOCROWN.format("Mura")]),
+ "B4-03": ("The two still wrestling bare-handed, locked together, as the sky above them cycles from day to night, seasons passing over the battlefield.", ["vishnu"], ["mura"], ["Lord Vishnu has EXACTLY FOUR ARMS, all four clearly visible: front two hands grip Mura, back two arms raised empty. No weapons.", NOCROWN.format("Mura")]),
+ "B5-28": ("Lord Vishnu placing his lower right hand on Ekadasi Devi's head in blessing, light passing from him into her.", ["vishnu", "ekadasi"], [], ["Vishnu: lower right hand on her head, upper right hand the discus, upper left hand the conch, lower left hand the mace. Exactly four hands.", EK8]),
+ "B6-08": ("King Ambarisha at dawn pouring milk from a pot held in his two hands over a small black-stone idol of Lord Vishnu, a river behind.", ["ambarisha"], [], [ONE("King Ambarisha"), "The idol is Lord Vishnu: dark stone, FOUR arms holding discus, conch, mace and lotus, tall crown, no moustache. It does not look like the king.", "He is the only person."]),
+ "B6-21": ("A terrifying fiery female demon, a woman made of fire with long flaming hair and a woman's face, wearing a flaming red saree and armour, bursting out of a flung lock of hair, sword in hand, the ground cracking.", [], [], ["She is a woman, fully covered by her saree and armour; no bare chest.", "No other people."]),
+ "B7-05": ("An illuminated old palm-leaf manuscript page with a small goddess painted in its border in a red saree and blouse, lit by a lamp.", [], [], ["Only the small painted goddess in the border, two arms, fully clothed. No other figures. No readable letters."]),
+ "B7-24": ("Madhu and Kaitabha, seen from the side, walking through a great open golden doorway into light, Lord Vishnu beside the door holding it open.", [], ["vishnu", "madhu", "kaitabha"], [CLOTHED, "Exactly four arms on Vishnu."]),
+ "B8-13": ("Madhu and Kaitabha, seen from a three-quarter back view, walking side by side through a golden doorway into Vaikuntha's light.", [], ["madhu", "kaitabha"], [CLOTHED, "Both wear knee-length tiger-skin cloths that cover their hips and backsides completely."]),
+}
+R3.update(R3b)
+
 if __name__ == "__main__":
     R.update(R3)
     ns = json.load(open("config/h3/vaikunta_h3_image_shots_redo2.json", encoding="utf8"))
     by = {s["id"]: s for s in ns["shots"]}
     ns["shots"] = [build(by[i], i) for i in R3]
-    ns["note"] = "rubric redo round 3 (12-17): 28 stills that still failed after redo2; tsl/h3/redo_round3.py"
+    ns["note"] = "rubric redo round 3 (12-17): 28 redo2 fails + 11 full-size re-check fails (39); tsl/h3/redo_round3.py"
     json.dump(ns, open(sys.argv[1], "w", encoding="utf8"), ensure_ascii=False, indent=1)
     print(len(ns["shots"]))
