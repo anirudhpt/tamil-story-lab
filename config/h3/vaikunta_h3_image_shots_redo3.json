@@ -1,0 +1,298 @@
+{
+ "model": "MiniMax-H3-Image bf16",
+ "steps": 6,
+ "cfg": 1.0,
+ "sampler": "euler",
+ "scheduler": "simple",
+ "render": "5024x3360",
+ "output": "1536x1024",
+ "style_frame": "the S5 Ekadasi varnished frame (s5-ekadasi) from vaikunta_style_varnish",
+ "shots": [
+  {
+   "id": "B1-10",
+   "start": 66.52,
+   "end": 74.89,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: In a dark cave, Lord Vishnu lies asleep on the stone floor; above his body a golden light rises and in it appears a radiant golden-skinned goddess in a crimson saree with eight arms. Lord Vishnu is LYING DOWN ASLEEP, stretched out on his side on the cave floor, his EYES FIRMLY CLOSED, head resting on one arm, completely still; he is NOT sitting up, NOT standing, NOT awake. There is ONLY ONE Lord Vishnu in the whole picture, the sleeping one; no second blue figure, no standing Vishnu. The goddess has golden skin, not blue. Ekadasi has EXACTLY EIGHT ARMS and every one of her eight hands holds one weapon: sword, bow, arrow, trident, discus, conch, lotus, shield. No empty hands, no joined palms, no gesture. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B2-07",
+   "start": 201.64,
+   "end": 212.63,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Out of swirling cosmic darkness, Papa Purusha, the embodiment of sin, takes form: a huge hunched smoky black figure with glowing ember eyes, alone in the void. Papa Purusha is the ONLY figure. No gods, no temples, no other people. Papa Purusha is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. Papa Purusha, the personified spirit of sin: a hunched man-shaped figure with exactly two arms, made of thick dark smoke and soot, glowing ember-red eyes, a sly frightened face, cracked charcoal skin with faint red embers underneath, thin clawed hands, bare bald head with no crown, ragged black loincloth. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "papa"
+   ]
+  },
+  {
+   "id": "B2-18b",
+   "start": 319.87,
+   "end": 328.0,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Closer: Papa Purusha alone and frightened, mid-run, looking back over his shoulder. Papa Purusha is the only figure. Papa Purusha is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. Papa Purusha, the personified spirit of sin: a hunched man-shaped figure with exactly two arms, made of thick dark smoke and soot, glowing ember-red eyes, a sly frightened face, cracked charcoal skin with faint red embers underneath, thin clawed hands, bare bald head with no crown, ragged black loincloth. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "papa"
+   ]
+  },
+  {
+   "id": "B2-21",
+   "start": 347.62,
+   "end": 353.56,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing exactly this: Close-up on a green banana leaf with a heap of white cooked rice; a tiny wisp of dark smoke shaped like a little hunched man slips down into the rice. No full-size people, no human, god or demon figures anywhere in the picture. The smoke figure is tiny, smaller than a finger. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B3-28",
+   "start": 633.64,
+   "end": 640.86,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Side profile close-up of Lord Vishnu drawing a great bow with an arrow, his eyes red with anger. Strict side profile; only his front two arms are visible, drawing the bow. No other arms, no discus, no conch. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B4-05",
+   "start": 723.79,
+   "end": 726.72,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing exactly this: Low close-up of only the legs and feet of a black-skinned demon dug deep into cracked earth, straining. Only two black legs and feet in the picture, nothing above the knees. No other people. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B4-07",
+   "start": 738.64,
+   "end": 749.04,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing exactly this: A single blank dry palm leaf lying beside one brass lamp, a streak of golden light glowing across the leaf. No people, no human, god or demon figures anywhere in the picture. The leaf is completely blank: no letters, no marks, no lines of writing. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B4-08",
+   "start": 749.04,
+   "end": 757.71,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Lord Vishnu fallen to one knee on the battlefield, head bowed, defeated, his discus resting on the ground beside him. Exactly one discus in the picture, on the ground. Exactly four arms. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B4-13",
+   "start": 784.35,
+   "end": 792.69,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing exactly this: Extreme close-up of one fingertip touching a blank dry palm leaf in lamplight. Only one hand, no faces. The leaf is completely blank: no letters, no marks. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B4-22",
+   "start": 860.57,
+   "end": 865.4,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Looking down a long dark cave tunnel: at the far end, small in the frame, Lord Vishnu lies asleep in a pool of soft light. Lord Vishnu is LYING DOWN ASLEEP, stretched out on his side on the cave floor, his EYES FIRMLY CLOSED, head resting on one arm, completely still; he is NOT sitting up, NOT standing, NOT awake. Lord Vishnu is the ONLY figure in the picture; nothing in the foreground. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B5-01",
+   "start": 896.29,
+   "end": 906.09,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Deep in the black cave Lord Vishnu lies asleep on the floor and golden light swells out of his body; in the foreground the black-skinned horned demon Mura raises a sword. Lord Vishnu is LYING DOWN ASLEEP, stretched out on his side on the cave floor, his EYES FIRMLY CLOSED, head resting on one arm, completely still; he is NOT sitting up, NOT standing, NOT awake. There is ONLY ONE Lord Vishnu in the whole picture, the sleeping one; no second blue figure, no standing Vishnu. The attacker is Mura: charcoal-black skin, ram horns, tusks, not blue. Mura is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. The asura Mura, a hulking monstrous demon with exactly two arms, rough charcoal-black stone skin, bulging red eyes, long curved tusks and bared fangs, two thick ram horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, wild matted black hair at the back, heavy pot belly, skull necklace, tiger-skin loincloth. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "mura"
+   ]
+  },
+  {
+   "id": "B5-02",
+   "start": 906.09,
+   "end": 910.03,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: A radiant golden-skinned eight-armed goddess stepping out of golden light beside Lord Vishnu, who lies asleep on the cave floor. Lord Vishnu is LYING DOWN ASLEEP, stretched out on his side on the cave floor, his EYES FIRMLY CLOSED, head resting on one arm, completely still; he is NOT sitting up, NOT standing, NOT awake. There is ONLY ONE Lord Vishnu in the whole picture, the sleeping one; no second blue figure, no standing Vishnu. The goddess has golden skin and a crimson saree. Ekadasi has EXACTLY EIGHT ARMS and every one of her eight hands holds one weapon: sword, bow, arrow, trident, discus, conch, lotus, shield. No empty hands, no joined palms, no gesture. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B5-05",
+   "start": 924.59,
+   "end": 930.28,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: In the cave, the golden-skinned eight-armed goddess Ekadasi stands with her back to Lord Vishnu, who lies asleep on the floor behind her, and faces the black horned demon Mura who raises his sword. Lord Vishnu is LYING DOWN ASLEEP, stretched out on his side on the cave floor, his EYES FIRMLY CLOSED, head resting on one arm, completely still; he is NOT sitting up, NOT standing, NOT awake. There is ONLY ONE Lord Vishnu in the whole picture, the sleeping one; no second blue figure, no standing Vishnu. Three figures only: the sleeping Vishnu, the golden goddess, the black demon. The goddess has golden skin, eight arms each holding a weapon, a crimson saree. Mura is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. The asura Mura, a hulking monstrous demon with exactly two arms, rough charcoal-black stone skin, bulging red eyes, long curved tusks and bared fangs, two thick ram horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, wild matted black hair at the back, heavy pot belly, skull necklace, tiger-skin loincloth. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "mura"
+   ]
+  },
+  {
+   "id": "B5-06",
+   "start": 930.28,
+   "end": 940.08,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Mura stunned, eyes wide, glancing back over his shoulder at the cave's single doorway behind him. Mura is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. The asura Mura, a hulking monstrous demon with exactly two arms, rough charcoal-black stone skin, bulging red eyes, long curved tusks and bared fangs, two thick ram horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, wild matted black hair at the back, heavy pot belly, skull necklace, tiger-skin loincloth. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "mura"
+   ]
+  },
+  {
+   "id": "B5-14",
+   "start": 993.79,
+   "end": 997.72,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing exactly this: Grey ash falling like rain through a dark empty cave in shafts of golden light, an empty stone floor. No people, no human, god or demon figures anywhere in the picture. Nothing lying on the floor except ash. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B5-20",
+   "start": 1052.68,
+   "end": 1061.31,
+   "refs": [
+    "char-ekadasi.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Ekadasi Devi bowing her head humbly, eyes lowered, answering softly. Ekadasi has EXACTLY EIGHT ARMS and every one of her eight hands holds one weapon: sword, bow, arrow, trident, discus, conch, lotus, shield. No empty hands, no joined palms, no gesture. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The ekadasi shown in <Picture 1> is <Subject 1>, fully preserved in identity: Ekadasi Devi, a radiant young warrior goddess with warm golden skin and EXACTLY EIGHT ARMS (four on each side, no more), gold crown, crimson silk saree with gold border, calm fierce eyes, a ring of flames behind her. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B5-22",
+   "start": 1075.93,
+   "end": 1090.61,
+   "refs": [
+    "char-ekadasi.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Close-up of Ekadasi Devi's face and shoulders with a wise, knowing smile. Head and shoulders only; her hands are out of frame. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The ekadasi shown in <Picture 1> is <Subject 1>, fully preserved in identity: Ekadasi Devi, a radiant young warrior goddess with warm golden skin and EXACTLY EIGHT ARMS (four on each side, no more), gold crown, crimson silk saree with gold border, calm fierce eyes, a ring of flames behind her. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B5-25",
+   "start": 1109.33,
+   "end": 1120.12,
+   "refs": [
+    "char-ekadasi.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Ekadasi Devi standing on a cliff, looking down with compassion at holy rivers far below where tiny pilgrims bathe. Ekadasi has EXACTLY EIGHT ARMS and every one of her eight hands holds one weapon: sword, bow, arrow, trident, discus, conch, lotus, shield. No empty hands, no joined palms, no gesture. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The ekadasi shown in <Picture 1> is <Subject 1>, fully preserved in identity: Ekadasi Devi, a radiant young warrior goddess with warm golden skin and EXACTLY EIGHT ARMS (four on each side, no more), gold crown, crimson silk saree with gold border, calm fierce eyes, a ring of flames behind her. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B5-32",
+   "start": 1204.16,
+   "end": 1219.56,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Inside the cave: Lord Vishnu alone, lying asleep on the cave floor, a golden light rising from within his body. Lord Vishnu is LYING DOWN ASLEEP, stretched out on his side on the cave floor, his EYES FIRMLY CLOSED, head resting on one arm, completely still; he is NOT sitting up, NOT standing, NOT awake. Lord Vishnu is the only figure; no other face or body. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B6-20",
+   "start": 1439.46,
+   "end": 1446.75,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: The sage Durvasa trembling with rage, tearing a lock of matted hair from his topknot with his right hand, his left hand on his staff. Durvasa is NO crown, NO helmet, NO band, NO jewel on the head. Only his grey matted topknot. Exactly two hands. The sage Durvasa, a very old gaunt hermit with exactly two arms, pale wheat-brown skin smeared with white ash, three horizontal white ash lines on his forehead, a long white beard, grey matted hair coiled high in a topknot, sunken cheeks, bony bare chest with sacred thread and rudraksha beads, ochre loincloth. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "durvasa"
+   ]
+  },
+  {
+   "id": "B7-01",
+   "start": 1658.79,
+   "end": 1670.86,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing exactly this: Pure darkness before creation: an empty black void with faint swirling mist and a few fading stars. No people, no human, god or demon figures anywhere in the picture. No buildings, no temple, no moon, no sun, no land. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B7-10",
+   "start": 1730.32,
+   "end": 1745.87,
+   "refs": [
+    "char-brahma.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Lord Brahma on a pink lotus singing a hymn upward, his front two hands joined, golden light rising from him. Front two hands joined; back two hands hold a rosary and a lotus flower. Exactly four arms. No books, no leaves, no letters. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The brahma shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Brahma, an elderly creator god with golden skin, FOUR bearded faces each with a gold crown, EXACTLY FOUR ARMS (no more), white and saffron silk. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  },
+  {
+   "id": "B7-13",
+   "start": 1779.48,
+   "end": 1789.46,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Side view: Lord Vishnu rising up from the serpent on the dark ocean to face Madhu and Kaitabha, who charge at him across the waves. Vishnu seen in side profile; only two of his arms are visible, his fists raised. Exactly three figures. Neither demon wears a crown. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. The asura Madhu, a tall lean sinewy demon with exactly two arms, charcoal-black stone skin, a long pointed black beard, bulging red eyes, tusks, two curved horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, bone ornaments. The asura Kaitabha, a short broad pot-bellied demon with exactly two arms, dark red-brown stone skin, no beard, a wide fanged grin, bulging yellow eyes, one thick horn in the middle of a bald bare scalp with no crown, bone ornaments. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "madhu",
+    "kaitabha"
+   ]
+  },
+  {
+   "id": "B7-14",
+   "start": 1789.46,
+   "end": 1798.94,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Wide side view: Lord Vishnu grappling the two giant asuras on the churning ocean, waves exploding. Vishnu's front two hands grip the demons' shoulders; his back two arms are raised empty. Every hand clearly belongs to one arm. No weapons. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. The asura Madhu, a tall lean sinewy demon with exactly two arms, charcoal-black stone skin, a long pointed black beard, bulging red eyes, tusks, two curved horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, bone ornaments. The asura Kaitabha, a short broad pot-bellied demon with exactly two arms, dark red-brown stone skin, no beard, a wide fanged grin, bulging yellow eyes, one thick horn in the middle of a bald bare scalp with no crown, bone ornaments. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "madhu",
+    "kaitabha"
+   ]
+  },
+  {
+   "id": "B7-18",
+   "start": 1837.69,
+   "end": 1847.11,
+   "refs": [],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Madhu and Kaitabha grinning slyly, gesturing at the water everywhere. Kaitabha is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. Madhu is completely bald with NO crown, NO helmet, NO band, NO jewel on the head. The asura Madhu, a tall lean sinewy demon with exactly two arms, charcoal-black stone skin, a long pointed black beard, bulging red eyes, tusks, two curved horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, bone ornaments. The asura Kaitabha, a short broad pot-bellied demon with exactly two arms, dark red-brown stone skin, no beard, a wide fanged grin, bulging yellow eyes, one thick horn in the middle of a bald bare scalp with no crown, bone ornaments. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "madhu",
+    "kaitabha"
+   ]
+  },
+  {
+   "id": "B7-19",
+   "start": 1847.11,
+   "end": 1860.33,
+   "refs": [
+    "char-vishnu.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Lord Vishnu grown vast as a mountain, seated, his thighs spread like land over the ocean, two tiny asuras lying on his lap, the discus raised in his upper right hand. Exactly four arms: discus, conch, and two hands resting on his knees. The asuras are tiny. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vishnu shown in <Picture 1> is <Subject 1>, fully preserved in identity: Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. The asura Madhu, a tall lean sinewy demon with exactly two arms, charcoal-black stone skin, a long pointed black beard, bulging red eyes, tusks, two curved horns on a completely bald bare scalp with no crown, no helmet and no headwear of any kind, bone ornaments. The asura Kaitabha, a short broad pot-bellied demon with exactly two arms, dark red-brown stone skin, no beard, a wide fanged grin, bulging yellow eyes, one thick horn in the middle of a bald bare scalp with no crown, bone ornaments. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "madhu",
+    "kaitabha"
+   ]
+  },
+  {
+   "id": "B8-09",
+   "start": 2001.21,
+   "end": 2008.99,
+   "refs": [
+    "char-ekadasi.jpg",
+    "char-yoganidra.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: Montage in two halves: left, the golden eight-armed goddess Ekadasi rising out of golden light from Lord Vishnu asleep in a cave; right, the night-blue goddess Yoga Nidra rising from Lord Vishnu asleep on the ocean. Ekadasi has EXACTLY EIGHT ARMS and every one of her eight hands holds one weapon: sword, bow, arrow, trident, discus, conch, lotus, shield. No empty hands, no joined palms, no gesture. Yoga Nidra has exactly two arms. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The ekadasi shown in <Picture 1> is <Subject 1>, fully preserved in identity: Ekadasi Devi, a radiant young warrior goddess with warm golden skin and EXACTLY EIGHT ARMS (four on each side, no more), gold crown, crimson silk saree with gold border, calm fierce eyes, a ring of flames behind her. The yoganidra shown in <Picture 2> is <Subject 2>, fully preserved in identity: Yoga Nidra, the goddess of cosmic sleep, with exactly two arms: skin and flowing veil the deep night-blue of a starry sky with tiny glittering stars, dreamy half-closed eyes, a thin silver crescent crown, a soft silver glow. Lord Vishnu, a serene youthful god with EXACTLY FOUR ARMS (two on each side, no more), skin the deep vivid indigo-blue of a monsoon cloud, tall gold kireeta crown, white and red U-shaped namam on the forehead, gold necklaces, armlets and earrings, yellow silk pitambara dhoti. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": [
+    "vishnu"
+   ]
+  },
+  {
+   "id": "B8-12",
+   "start": 2016.33,
+   "end": 2023.46,
+   "refs": [
+    "char-vaikhanasa.jpg"
+   ],
+   "prompt": "The image is a wide cinematic 3:2 frame showing this exact moment of the story, which decides the pose, action, expression, camera angle and setting: An old father's glowing soul (grey beard, white cloth) rising out of a fire pit into golden light; his son King Vaikhanasa kneels in prayer on the ground beside the fire, outside it. The son is NOT in the fire. The father looks older than the son. The character reference pictures fix ONLY each character's identity (face, skin colour, hair and headwear, costume); do NOT copy their sheet pose, their hand positions or the plain background. The vaikhanasa shown in <Picture 1> is <Subject 1>, fully preserved in identity: King Vaikhanasa, a young devout king with exactly two arms, warm brown skin, a thin moustache, a modest gold crown, saffron silk with a gold border, a tulsi bead necklace, a worried tender face. No writing of any kind. A finished, varnished devotional painting, like the same chalk-and-charcoal painting after a coat of warm oil varnish: the hand-made texture, visible strokes and paper grain are still there, but colours are rich, deep and saturated, the way oiled wood glows next to raw wood. Warm deep tones: burnt sienna, amber, deep ochre, rich crimson, deep indigo-blue, glowing antique gold, velvety near-black shadows; strong contrast and depth, no washed-out or faded areas, no grey haze. The characters are the clear focus: fully finished and polished, crisp readable faces with defined eyes and expressions, gleaming gold ornaments and crowns, solid sculpted bodies like polished temple bronze and stone, sharp silhouettes against the background. The background stays looser and more painterly with chalk texture and carved Dravidian temple architecture, so the figures pop. Warm golden light. It is still a painting, not a photo and not glossy 3D.",
+   "dropped": []
+  }
+ ],
+ "note": "rubric redo round 3 (12-17): 28 stills that still failed after redo2; tsl/h3/redo_round3.py"
+}
