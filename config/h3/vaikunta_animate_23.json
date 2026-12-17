@@ -1,0 +1,232 @@
+[
+ {
+  "id": "B1-04",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The great carved temple door slowly swings open; brilliant golden light spreads through the widening gap and washes over the crowd, whose joined palms stay still above their heads. The crowd stays exactly as many people as in the first frame.",
+  "camera": "a slow push-in towards the opening door",
+  "frame": "data/h3/vaikunta_stills/B1-04.jpg",
+  "shot_start": 23.61,
+  "shot_dur": 7.82
+ },
+ {
+  "id": "B1-10",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "Golden light pulses and swells around the radiant goddess as she rises out of the glow above the sleeping Lord Vishnu; her eight arms stay eight; Vishnu stays asleep with eyes closed. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a slow push-in",
+  "frame": "data/h3/vaikunta_stills_redo3/B1-10.jpg",
+  "shot_start": 66.52,
+  "shot_dur": 8.37
+ },
+ {
+  "id": "B1-12",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The cosmic ocean waves roll gently, the serpent Adisesha's hoods sway slightly, and the dawn glow brightens across the sky. Lord Vishnu lies still, peacefully reclining. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a very slow drift to the right",
+  "frame": "data/h3/vaikunta_stills/B1-12.jpg",
+  "shot_start": 82.19,
+  "shot_dur": 7.98
+ },
+ {
+  "id": "B2-02",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The water of the temple tank ripples gently, the moon's reflection shimmers, thin clouds drift slowly across the night sky. The gopuram and the moons stay fixed.",
+  "camera": "a very slow tilt down from the sky to the water",
+  "frame": "data/h3/vaikunta_stills/B2-02.jpg",
+  "shot_start": 131.11,
+  "shot_dur": 9.68
+ },
+ {
+  "id": "B2-16",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The luminous freed souls float slowly upward towards the light, robes and glow trailing gently; the light above brightens. No new figures appear.",
+  "camera": "a slow tilt up following the rising souls",
+  "frame": "data/h3/vaikunta_stills/B2-16.jpg",
+  "shot_start": 292.72,
+  "shot_dur": 13.48
+ },
+ {
+  "id": "B2-21",
+  "t0": 0.0,
+  "t1": 5.94,
+  "desc": "The dark shadow figure of Papa Purusha shrinks and slips down into the heap of cooked rice on the banana leaf until only a faint shadow remains; steam rises softly from the rice.",
+  "camera": "a slow push-in on the rice",
+  "frame": "data/h3/vaikunta_stills_redo3/B2-21.jpg",
+  "shot_start": 347.62,
+  "shot_dur": 5.94
+ },
+ {
+  "id": "B3-08",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "Mura takes one heavy step forward and tightens his grip on his sword, the clouds churn around the fallen gods, the fire god's flames flicker; the fallen gods stay on the ground, stunned. Everyone keeps exactly two arms.",
+  "camera": "a slow pull-back",
+  "frame": "data/h3/vaikunta_stills/B3-08.jpg",
+  "shot_start": 466.19,
+  "shot_dur": 8.22
+ },
+ {
+  "id": "B3-12",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The newly made sun between Mura's raised hands blazes brighter and pulses with fire; the sky behind ripples with strange colour; Mura's hair and loincloth stir in a hot wind. Mura keeps exactly two arms.",
+  "camera": "a slow push-in",
+  "frame": "data/h3/vaikunta_stills_redo2/B3-12.jpg",
+  "shot_start": 492.41,
+  "shot_dur": 9.37
+ },
+ {
+  "id": "B3-21",
+  "t0": 0.0,
+  "t1": 4.46,
+  "desc": "Lord Vishnu's eyes slowly open, calm and luminous, and he lifts his head slightly; a soft golden glow grows around him. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a slow push-in on his face",
+  "frame": "data/h3/vaikunta_stills/B3-21.jpg",
+  "shot_start": 572.15,
+  "shot_dur": 4.46
+ },
+ {
+  "id": "B3-30",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The blazing Sudarshana discus spins fast and streaks across the battlefield in a fiery arc, the asura ranks below are thrown back by the blast of light. Lord Vishnu keeps exactly four arms the whole time. The asuras wear no crowns.",
+  "camera": "a slow pan following the discus",
+  "frame": "data/h3/vaikunta_stills_redo2/B3-30.jpg",
+  "shot_start": 647.38,
+  "shot_dur": 9.97
+ },
+ {
+  "id": "B4-01",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "A tense standoff: the fiery discus spins on Lord Vishnu's raised finger, dust blows across the empty ground between them, Mura's hand tightens on his sword and his chest heaves; neither moves forward. Lord Vishnu keeps exactly four arms the whole time. Mura keeps exactly two arms.",
+  "camera": "a very slow push-in between the two",
+  "frame": "data/h3/vaikunta_stills/B4-01.jpg",
+  "shot_start": 684.92,
+  "shot_dur": 11.79
+ },
+ {
+  "id": "B4-19",
+  "t0": 0.0,
+  "t1": 4.6,
+  "desc": "Mura strides steadily forward through the snowstorm, heavy snow blowing across the frame, his hair and loincloth whipping in the wind. Mura keeps exactly two arms.",
+  "camera": "the camera tracks back slowly as he walks towards it",
+  "frame": "data/h3/vaikunta_stills_redo2/B4-19.jpg",
+  "shot_start": 839.51,
+  "shot_dur": 4.6
+ },
+ {
+  "id": "B4-24",
+  "t0": 0.0,
+  "t1": 4.21,
+  "desc": "Mura slowly raises his sword even higher, his snarl widening; the oil lamp flame flickers. Lord Vishnu stays completely still and asleep with his eyes closed and does not move at all. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a slow tilt up along the raised sword",
+  "frame": "data/h3/vaikunta_stills/B4-24.jpg",
+  "shot_start": 880.05,
+  "shot_dur": 4.21
+ },
+ {
+  "id": "B5-01",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "A golden light swells out of the body of the sleeping Lord Vishnu, growing brighter and filling the dark cave; Vishnu stays asleep with eyes closed; Mura's raised sword stays frozen in the foreground. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a slow push-in",
+  "frame": "data/h3/vaikunta_stills_redo3/B5-01.jpg",
+  "shot_start": 896.29,
+  "shot_dur": 9.8
+ },
+ {
+  "id": "B5-12",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "Ekadasi Devi's mouth opens in one mighty sound and a ring-shaped shockwave of golden fire bursts out from her across the cave, her hair and garments blown back. She keeps exactly eight arms.",
+  "camera": "a hold, then a slight shake as the shockwave hits",
+  "frame": "data/h3/vaikunta_stills/B5-12.jpg",
+  "shot_start": 977.91,
+  "shot_dur": 8.07
+ },
+ {
+  "id": "B5-13",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "Mura's legs and body crumble into glowing embers and ash that float up and drift away, his sword slips from his hand and falls; he stays mid-stride as he breaks apart. Mura keeps exactly two arms.",
+  "camera": "a slow push-in",
+  "frame": "data/h3/vaikunta_stills/B5-13.jpg",
+  "shot_start": 985.98,
+  "shot_dur": 7.81
+ },
+ {
+  "id": "B5-15",
+  "t0": 0.0,
+  "t1": 4.88,
+  "desc": "Lord Vishnu slowly opens his eyes, calm and luminous; ash drifts down gently around him; the lamp flame flickers. He stays seated in the same pose. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a slow push-in on his face",
+  "frame": "data/h3/vaikunta_stills/B5-15.jpg",
+  "shot_start": 997.72,
+  "shot_dur": 4.88
+ },
+ {
+  "id": "B6-21",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The fiery female demon steps forward out of the flames, sword raised, fire roaring around her, the ground cracking under her step. She is fully clothed and keeps exactly two arms.",
+  "camera": "a slow pull-back as she advances",
+  "frame": "data/h3/vaikunta_stills_redo3/B6-21.jpg",
+  "shot_start": 1446.75,
+  "shot_dur": 8.43
+ },
+ {
+  "id": "B6-25",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The sage Durvasa runs and flies across the sky in terror, his robe and beard streaming, the flaming discus spinning fast close behind him. He keeps exactly two arms.",
+  "camera": "a fast pan following him",
+  "frame": "data/h3/vaikunta_stills/B6-25.jpg",
+  "shot_start": 1486.51,
+  "shot_dur": 10.93
+ },
+ {
+  "id": "B6-38",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "Flowers keep raining gently from the sky, water pours steadily from the king's golden pot, and the glowing soul above rises slowly upward into the light. The king keeps exactly two arms.",
+  "camera": "a slow tilt up following the rising soul",
+  "frame": "data/h3/vaikunta_stills_redo2/B6-38.jpg",
+  "shot_start": 1630.0,
+  "shot_dur": 11.07
+ },
+ {
+  "id": "B7-11",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "Streams of starry light flow out of the sleeping Lord Vishnu and gather into the tall glowing goddess of sleep above him; the light swirls softly. Vishnu stays asleep. Lord Vishnu keeps exactly four arms the whole time.",
+  "camera": "a slow tilt up from Vishnu to the goddess",
+  "frame": "data/h3/vaikunta_stills/B7-11.jpg",
+  "shot_start": 1745.87,
+  "shot_dur": 15.63
+ },
+ {
+  "id": "B7-24",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The great golden northern doorway opens wider and light pours through; the two asuras walk slowly through the doorway into the light. Lord Vishnu keeps exactly four arms the whole time. No new people appear.",
+  "camera": "a slow push-in towards the doorway",
+  "frame": "data/h3/vaikunta_stills_redo3/B7-24.jpg",
+  "shot_start": 1909.98,
+  "shot_dur": 11.41
+ },
+ {
+  "id": "B8-05",
+  "t0": 0.0,
+  "t1": 6.0,
+  "desc": "The great carved northern doorway swings slowly open in lamplight, lamp flames flicker, and the procession moves slowly forward through it. No new people appear.",
+  "camera": "a slow push-in through the doorway",
+  "frame": "data/h3/vaikunta_stills/B8-05.jpg",
+  "shot_start": 1972.92,
+  "shot_dur": 6.07
+ }
+]

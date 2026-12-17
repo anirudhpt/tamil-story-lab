@@ -27,7 +27,8 @@ from pathlib import Path
 import requests
 
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-W, H, FPS = 768, 1344, 24   # tamil-story-lab: vertical 9:16 Reel
+import os
+W, H, FPS = (1344, 768, 24) if os.environ.get("H3_LANDSCAPE") else (768, 1344, 24)   # vertical 9:16 Reel; H3_LANDSCAPE=1 for 16:9 long-form
 
 
 def frames_for(dur):  # H3 grid: 17k+5 frames at 24 fps, at least the shot's length
@@ -128,9 +129,9 @@ def worker(url, q, a, style, log):
         try:
             anchor = Path(a.out) / "anchors" / f"{sid}.png"
             anchor.parent.mkdir(parents=True, exist_ok=True)
-            src = Path(a.frames) / f"{shot.get('start', sid)}.png"   # a shot may start from another shot's keyframe (B40 from B01)
-            # centre-crop the first frame to 9:16 and scale to the H3 size
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", f"crop=ih*{W}/{H}:ih,scale={W}:{H}", str(anchor)], check=True)
+            src = Path(shot["frame"]) if shot.get("frame") else Path(a.frames) / f"{shot.get('start', sid)}.png"   # a shot may start from another shot's keyframe (B40 from B01)
+            # scale to cover the H3 size, then centre-crop
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", str(anchor)], check=True)
             for k in range(4):  # the upload can also meet an empty proxy error page
                 try:
                     with open(anchor, "rb") as f:
@@ -166,7 +167,7 @@ def main():
         want = set(a.only.split(","))
         shots = [s for s in shots if s["id"] in want]
     Path(a.out).mkdir(parents=True, exist_ok=True)
-    todo = [s for s in shots if not (Path(a.out) / (f"{s['id']}_{a.tag}.mp4" if a.tag else f"{s['id']}.mp4")).exists() and (Path(a.frames) / f"{s['id']}.png").exists()]
+    todo = [s for s in shots if not (Path(a.out) / (f"{s['id']}_{a.tag}.mp4" if a.tag else f"{s['id']}.mp4")).exists() and (Path(s["frame"]) if s.get("frame") else Path(a.frames) / f"{s['id']}.png").exists()]
     q = queue.Queue()
     for s in sorted(todo, key=lambda s: s["t0"] - s["t1"]):  # longest first
         q.put(s)
