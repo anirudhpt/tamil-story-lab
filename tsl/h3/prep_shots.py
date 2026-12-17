@@ -18,6 +18,7 @@ DROP_WORDS = ["silhouette", "asleep", "sleeping", "lying", "slumber", "distant",
 
 def split(prompt):
     ms = list(SUBJ.finditer(prompt)); st = prompt.find(STYLE)
+    if st < 0: st = prompt.find("No writing of any kind")
     head = prompt[:ms[0].start()] if ms else prompt[:st]
     subs = []
     for i, m in enumerate(ms):
