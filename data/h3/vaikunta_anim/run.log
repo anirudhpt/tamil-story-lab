@@ -1,0 +1,35 @@
+15:51:21 vaik-anim-1: no COMMUNITY H100: [{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndDeplo
+15:51:22 started vaik-anim-1 491tbachtmi8ul SECURE $4.39/h
+15:51:23 vaik-anim-2: no COMMUNITY H100: [{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndDeplo
+15:51:24 vaik-anim-2: no SECURE H100: [{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndDeplo
+15:56:38 vaik-anim-1 ready after 5 min
+15:56:38 rendering on 1 pod(s), 105 min left in the budget
+15:56:38 23 shot(s) on 1 pod(s)
+15:59:28 B1-04 ok 158 frames in 169s on 491tba
+16:01:00 B1-10 ok 158 frames in 92s on 491tba
+16:02:31 B1-12 ok 158 frames in 91s on 491tba
+16:04:01 B2-02 ok 158 frames in 90s on 491tba
+16:05:29 B2-16 ok 158 frames in 89s on 491tba
+16:07:02 B3-08 ok 158 frames in 93s on 491tba
+16:08:40 B3-12 ok 158 frames in 98s on 491tba
+16:10:24 B3-30 ok 158 frames in 105s on 491tba
+16:12:16 B4-01 ok 158 frames in 112s on 491tba
+16:13:47 B5-01 ok 158 frames in 91s on 491tba
+16:15:19 B5-12 ok 158 frames in 92s on 491tba
+16:16:55 B5-13 ok 158 frames in 96s on 491tba
+16:18:23 B6-21 ok 158 frames in 87s on 491tba
+16:19:53 B6-25 ok 158 frames in 91s on 491tba
+16:21:28 B6-38 ok 158 frames in 95s on 491tba
+16:23:03 B7-11 ok 158 frames in 95s on 491tba
+16:24:37 B7-24 ok 158 frames in 94s on 491tba
+16:26:07 B8-05 ok 158 frames in 90s on 491tba
+16:27:50 B2-21 ok 158 frames in 103s on 491tba
+16:28:59 B5-15 ok 124 frames in 69s on 491tba
+16:30:08 B4-19 ok 124 frames in 69s on 491tba
+16:31:31 B3-21 ok 124 frames in 84s on 491tba
+16:32:37 B4-24 ok 124 frames in 66s on 491tba
+16:32:37 done
+16:32:38 terminated vaik-anim-1 491tbachtmi8ul
+16:32:49 pods of this run still listed: 0; balance $8.24
+16:32:49 clips: 23 in C:\Users\ani\Downloads\vaikunta_h3_work\tsl\out\h3\vaikunta_anim; wall time 41 min
+EXIT 0
